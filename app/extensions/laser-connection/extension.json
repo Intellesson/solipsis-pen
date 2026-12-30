@@ -1,0 +1,20 @@
+{
+  "id": "laser-connection",
+  "name": "Laser Connection",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.1.0",
+  "description": "Talks to a laser over USB, for extensions that need to ask it something or move it. It never turns the laser on.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Lists the COM ports; each machine keeps its own port, board and baud rate",
+    "Speaks to GRBL boards; other kinds plug in as extensions",
+    "Position, limit switches and settings, read as they change",
+    "Moves in short steps, so the head stops soon after you do",
+    "Turns the laser off before every move",
+    "Nothing leaves this computer"
+  ]
+}

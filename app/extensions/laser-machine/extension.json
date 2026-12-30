@@ -1,0 +1,19 @@
+{
+  "id": "laser-machine",
+  "name": "Laser Bed & Machines",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "The space your laser can reach and how the machine is set up. Sheets take the size of the bed, a 400 mm square until you change it.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Bed width and height in Properties, with nothing selected",
+    "Sheets the size of the bed follow it when it changes",
+    "Extensions > Lasercutting > Sheet to Bed sizes any sheet to it",
+    "Window > Laser keeps a profile for each machine you use",
+    "Origin corner, travel speed, acceleration and what the output adds"
+  ]
+}

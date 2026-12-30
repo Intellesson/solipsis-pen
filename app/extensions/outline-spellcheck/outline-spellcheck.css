@@ -1,0 +1,31 @@
+.outline-spellcheck {
+  position: fixed; top: 90px; right: 560px; z-index: 50;
+  width: calc(330rem / 12); padding: 12px 14px;
+  border: 1px solid #111; border-radius: 6px;
+  background: var(--bg); color: var(--text);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+.outline-spellcheck h2 { margin: 0 0 8px; font-size: calc(13rem / 12); cursor: move; user-select: none; }
+.outline-spellcheck [hidden] { display: none !important; }
+.outline-spellcheck label { display: grid; grid-template-columns: calc(80rem / 12) 1fr; align-items: center; margin: 6px 0; }
+.outline-spellcheck label.osc-check { display: flex; gap: 6px; }
+.outline-spellcheck label select { width: 100%; box-sizing: border-box; }
+.osc-status, .osc-sugg { min-height: 1.2em; margin: 6px 0; color: var(--muted); font-size: calc(11.5rem / 12); }
+.osc-sugg { color: var(--text); }
+.osc-list { max-height: min(calc(300rem / 12), 45vh); overflow-y: auto; border: 1px solid #151515; background: var(--field, #2a2a2a); }
+.outline-spellcheck .osc-row {
+  display: grid; grid-template-columns: calc(122rem / 12) 1fr; align-items: center; gap: 0 8px;
+  width: 100%; padding: 4px 6px; border: 0; border-radius: 0; background: none; color: var(--text); text-align: left;
+}
+.osc-row canvas { grid-row: span 2; max-width: 100%; border-radius: 2px; background: #fff; }
+.osc-row b, .osc-row span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.osc-row span { color: var(--muted); font-size: calc(11rem / 12); }
+.outline-spellcheck .osc-row:hover { background: #3a3a3a; }
+.outline-spellcheck .osc-row.picked { background: #3d4f66; }
+.outline-spellcheck .buttons { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; margin-top: 8px; }
+.outline-spellcheck .buttons button { padding: 2px 10px; border: 1px solid #151515; border-radius: 3px; background: #454545; }
+.outline-spellcheck .buttons button:hover:not(:disabled) { background: #505050; }
+.outline-spellcheck .buttons button:disabled { opacity: 0.45; }
+.outline-spellcheck .buttons button.default { background: var(--accent); color: #fff; }
+.osc-squiggle { fill: none; stroke: #e0281e; stroke-width: 1.4; stroke-linejoin: round; pointer-events: none; }
+.osc-picked { fill: none; stroke: #e0281e; stroke-width: 1.5; pointer-events: none; }

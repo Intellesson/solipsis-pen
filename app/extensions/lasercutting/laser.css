@@ -1,0 +1,23 @@
+/* What the panels of this medium share. */
+.lz-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(5rem / 12) calc(12rem / 12); }
+.lz-field { display: flex; align-items: center; gap: calc(5rem / 12); min-width: 0; color: var(--muted); }
+.lz-field > span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lz-field input[type="number"] { flex: none; width: calc(56rem / 12); }
+.lz-field input[type="text"], .lz-field select { flex: none; width: calc(112rem / 12); }
+.lz-field select { padding-right: calc(20rem / 12); text-overflow: ellipsis; }
+.lz-field input[type="checkbox"] { flex: none; margin: 0; }
+.lz-field em { flex: none; min-width: calc(24rem / 12); font-style: normal; font-size: calc(10.5rem / 12); }
+.lz-field.lz-own > span { color: var(--text); }
+.lz-field.lz-wide { grid-column: 1 / -1; flex-direction: column; align-items: stretch; }
+.lz-field textarea { resize: vertical; padding: calc(4rem / 12) calc(5rem / 12); border: 1px solid #151515; border-radius: 2px; background: var(--field); color: var(--text); font: calc(11rem / 12)/1.45 Consolas, monospace; user-select: text; }
+.lz-field textarea:focus { outline: 1px solid var(--accent); outline-offset: -1px; }
+.lz-form input[type="number"] { appearance: textfield; }
+.lz-form input[type="number"]::-webkit-inner-spin-button { display: none; }
+#properties .lz-form { column-gap: calc(10rem / 12); }
+#properties .lz-field { gap: calc(4rem / 12); }
+#properties .lz-field input[type="number"] { width: calc(46rem / 12); }
+#properties .lz-field em { min-width: 0; }
+.lz-top { display: flex; align-items: center; gap: calc(6rem / 12); margin-bottom: calc(8rem / 12); }
+.lz-top select { flex: 1; min-width: 0; }
+.lz-buttons { display: flex; flex-wrap: wrap; gap: calc(5rem / 12); margin-top: calc(9rem / 12); }
+.lz-rule { height: 1px; margin: calc(9rem / 12) 0; background: var(--line); }

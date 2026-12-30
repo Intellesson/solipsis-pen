@@ -1,0 +1,18 @@
+{
+  "id": "super-saver",
+  "name": "Super Saver",
+  "category": "Files",
+  "version": "1.0.0",
+  "description": "One window for everything unsaved, in place of a question for each document.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Comes up when you close with several documents unsaved, or with Close All",
+    "Save or Don't Save for each one, or for all of them at once",
+    "New documents are named there and go into one folder",
+    "Saves documents behind the front one without loading them, for when memory is short",
+    "File > Super Saver: the same without closing"
+  ]
+}

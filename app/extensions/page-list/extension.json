@@ -1,0 +1,17 @@
+{
+  "id": "page-list",
+  "name": "Page List",
+  "category": "Pages",
+  "version": "1.0.0",
+  "description": "Hold the pointer over a document's tab, or a document in a chain, for a list of its pages to go straight to.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Hold over a document tab for a second: its pages drop down, and a click goes to one",
+    "The same on each document in a chain's bar, opening the document if need be",
+    "Pages with only a number show as a grid, named ones as a list",
+    "The document's path heads the list, in place of the tooltip"
+  ]
+}

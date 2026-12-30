@@ -1,0 +1,15 @@
+{
+  "id": "format-png",
+  "name": "PNG Export",
+  "category": "File Formats",
+  "version": "1.0.0",
+  "description": "Exports artboards as PNG pictures, at any scale, on a transparent or white background.",
+  "icon": "icon.svg",
+  "features": [
+    "Exports artboards as PNG pictures",
+    "Any scale, on a transparent or white background"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js"
+}

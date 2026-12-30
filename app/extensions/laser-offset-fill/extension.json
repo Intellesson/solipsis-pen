@@ -1,0 +1,17 @@
+{
+  "id": "laser-offset-fill",
+  "name": "Offset Fill",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "The Offset Fill cut mode: engraves an area with outlines set one inside the other, instead of sweeping across it.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Interval between the outlines",
+    "Quicker than Fill for rings, frames and lettering",
+    "From the outside in, or the inside out"
+  ]
+}

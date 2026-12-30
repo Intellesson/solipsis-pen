@@ -1,0 +1,25 @@
+/* Rulers, guides and the grid (index.js). The rulers sit beside #stage,
+   which moves over to make room, so they never cover the artwork. */
+#stage-column.rg-on { position: relative; }
+#stage-column.rg-on > #stage { margin: calc(16rem / 12) 0 0 calc(16rem / 12); }
+.rg-ruler, .rg-corner { position: absolute; display: none; background: #323232; z-index: 3; user-select: none; touch-action: none; overflow: hidden; }
+#stage-column.rg-on .rg-ruler, #stage-column.rg-on .rg-corner { display: block; }
+.rg-ruler canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; color: #c8c8c8; border: 0 solid #8a8a8a; } /* the numbers, the marks (index.js) */
+.rg-h { border-bottom: 1px solid var(--line); box-sizing: border-box; }
+.rg-v { border-right: 1px solid var(--line); box-sizing: border-box; }
+.rg-corner { border: solid var(--line); border-width: 0 1px 1px 0; box-sizing: border-box; cursor: crosshair; }
+.rg-corner::before, .rg-corner::after { content: ""; position: absolute; background: #9a9a9a; }
+.rg-corner::before { left: 25%; right: 25%; top: 50%; height: 1px; }
+.rg-corner::after { top: 25%; bottom: 25%; left: 50%; width: 1px; }
+.rg-mark { position: absolute; background: #e8e8e8; pointer-events: none; }
+.rg-h .rg-mark { top: 0; bottom: 0; width: 1px; }
+.rg-v .rg-mark { left: 0; right: 0; height: 1px; }
+
+.rg-guide { stroke: #4affff; stroke-width: 1; fill: none; }
+.rg-guide.hover { stroke-width: 2; }
+.rg-guide.moving { stroke-dasharray: 4 3; }
+.rg-origin { stroke: #4affff; stroke-width: 1; stroke-dasharray: 3 3; fill: none; }
+
+#rg-grid path { fill: none; vector-effect: non-scaling-stroke; stroke-width: 1; }
+#rg-grid .minor { stroke: rgba(128, 128, 128, 0.28); }
+#rg-grid .major { stroke: rgba(128, 128, 128, 0.7); }

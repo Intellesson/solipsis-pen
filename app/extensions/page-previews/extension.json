@@ -1,0 +1,19 @@
+{
+  "id": "page-previews",
+  "name": "Page Previews",
+  "category": "Medium",
+  "version": "1.0.0",
+  "description": "A medium for looking a document over: its finished pages side by side, as they will print, with nothing to edit by accident. Click a page to go to it.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["medium"],
+  "icon": "icon.svg",
+  "features": [
+    "Every page as it will print: trimmed, with its parent page and page number, and no guides",
+    "Facing pages shown together as spreads",
+    "Click a page to go back to the canvas there",
+    "A slider, or Ctrl and the wheel, for the size",
+    "Follows the document in front, along a chain too"
+  ]
+}

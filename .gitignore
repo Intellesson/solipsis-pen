@@ -1,0 +1,15 @@
+# Dependencies (run `npm ci` to recreate)
+node_modules/
+
+# Build output: packaged app and installers, and the native helper (npm run native).
+dist/
+native/build/
+
+# Local runtime noise
+*.log
+.DS_Store
+
+# Speech recognition for voice calls: whisper.cpp and its model (downloaded, not ours).
+native/whisper/
+# Speech for voice calls: Piper and its voices (downloaded, not ours).
+native/piper/

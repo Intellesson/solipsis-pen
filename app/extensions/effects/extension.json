@@ -1,0 +1,21 @@
+{
+  "id": "effects",
+  "name": "Effects",
+  "category": "Drawing",
+  "version": "1.0.0",
+  "description": "The Effect menu with live effects that stay editable: drop shadows, glows, feathering, blur and round corners, the Effects panel to tick them on and off with their settings beside them, and the Appearance panel to see and reorder them.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Effect > Stylize: Drop Shadow…, Feather…, Inner Glow…, Outer Glow…, Round Corners…",
+    "Effect > Blur > Gaussian Blur…",
+    "Apply Last Effect (Shift+Ctrl+E) and Last Effect… (Alt+Shift+Ctrl+E)",
+    "Live previews in every dialog; effects stay editable on the object or group",
+    "Window > Effects: every effect with a tick box, and its settings beside it, drawn as they change",
+    "Shadows that came in as pictures can be ticked off and on too",
+    "Window > Appearance (Shift+F6): stroke, fill, opacity and the effects in order; click to edit, eye to hide, × to delete, drag to reorder",
+    "Drawn the same on the canvas and in every export; Round Corners goes to .ai as real paths and Object > Expand Appearance makes them real"
+  ]
+}

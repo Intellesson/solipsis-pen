@@ -1,0 +1,18 @@
+{
+  "id": "opentype",
+  "name": "OpenType",
+  "category": "Type",
+  "version": "1.0.0",
+  "description": "The OpenType panel: ligatures, alternates, ordinals, fractions, figure styles and positions from the font's own OpenType features.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Type > OpenType (Alt+Shift+Ctrl+T)",
+    "Standard and Discretionary Ligatures, Contextual and Stylistic Alternates, Swash, Titling, Ordinals and Fractions",
+    "Figure: Tabular Lining, Proportional Oldstyle, Proportional Lining, Tabular Oldstyle",
+    "Position: Superscript, Subscript, Numerator, Denominator",
+    "Each is offered only when the font has it, and goes on the letters selected with the Type tool or on whole type objects"
+  ]
+}

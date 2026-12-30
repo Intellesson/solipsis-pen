@@ -1,0 +1,25 @@
+{
+  "id": "web-layout",
+  "name": "Web Layout",
+  "category": "Medium",
+  "version": "1.0.0",
+  "description": "A medium in which the artboards are one web page at different screen sizes (Medium > Web Layout). Draw the page, see it at each size, and export the CSS, a list of what is where, and the pictures, to build the page from.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["medium"],
+  "icon": "icon.svg",
+  "features": [
+    "A board per screen size, with a bar to go between them",
+    "Any width and height you type, and your own list of sizes",
+    "An edit at one size is made at the others too, refitted to their width",
+    "Isolate a size to change it without changing the rest",
+    "Pages have a width and no fixed height: they grow as things are drawn below",
+    "Add Size copies the page to another width and refits it",
+    "Shapes linked across sizes: wording, colours and effects change at every size, places and sizes stay their own",
+    "What each shape is on the page: heading, button, link, menu, picture and more",
+    "Pins: left, center, right or stretch",
+    "Exports layout.css, layout.md, the images and a picture of every size",
+    "A web_layout tool for agents"
+  ]
+}

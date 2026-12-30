@@ -1,0 +1,16 @@
+{
+  "id": "format-svg",
+  "name": "SVG",
+  "category": "File Formats",
+  "version": "1.0.0",
+  "description": "Opens and places SVG files, and exports artboards as SVG.",
+  "icon": "icon.svg",
+  "features": [
+    "Opens SVG files as editable artwork, or places them in a document",
+    "Exports each artboard as an SVG file",
+    "Lets agents insert SVG markup as artwork"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js"
+}

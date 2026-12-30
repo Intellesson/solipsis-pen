@@ -1,0 +1,19 @@
+{
+  "id": "updates",
+  "name": "Updates",
+  "category": "Interface",
+  "version": "1.0.0",
+  "description": "Downloads new versions in the background and puts them in when you restart.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Looks for a new version when the app starts and every six hours",
+    "Restart to Update appears in the status bar once one is ready",
+    "Goes in by itself the next time you close the app",
+    "Extensions > Updates > Check Now",
+    "Extensions > Updates > Update Automatically: turn it off to update only when you ask",
+    "Every download is checked before it is used"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "navigator",
+  "name": "Navigator",
+  "category": "View",
+  "version": "1.0.0",
+  "description": "The Navigator panel: a thumbnail of the document with the visible area marked, to pan and zoom from.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Navigator, in the dock beside Info",
+    "A thumbnail of every artboard (the side shown, in Print Pages) with the visible area as a red box",
+    "Drag the box to pan; click elsewhere to move the view there",
+    "Zoom slider with − and + and the zoom as a percentage"
+  ]
+}

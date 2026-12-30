@@ -1,0 +1,19 @@
+{
+  "id": "lasercutting",
+  "name": "Lasercutting",
+  "category": "Medium",
+  "version": "1.0.0",
+  "description": "A medium in which the artboards are sheets of material to cut and engrave (Extensions > Medium > Lasercutting). It turns the artwork into a laser job; everything else about the job is an extension of its own.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["medium"],
+  "icon": "icon.svg",
+  "features": [
+    "Artboards become sheets, sized in millimetres",
+    "Reads fills, strokes, type, pictures, clips, repeats, envelopes, blends and tracings",
+    "Cut modes, colour layers, materials, machines and outputs each plug in",
+    "Any part can be turned off, copied, changed or replaced without touching the rest",
+    "White is bare material: it is never cut or engraved"
+  ]
+}

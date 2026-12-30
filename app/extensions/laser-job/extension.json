@@ -1,0 +1,21 @@
+{
+  "id": "laser-job",
+  "name": "Run Job",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "Sends the job straight to the laser over USB and runs it.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["laser-connection", "laser-gcode", "laser-machine"],
+  "icon": "icon.svg",
+  "features": [
+    "Begin Job cuts, engraves and scores in one go, and asks before the laser turns on",
+    "Finds the laser by itself when only one is plugged in",
+    "Move the head, set the origin and frame the job, laser off",
+    "Pause, Resume and Stop, with the time left",
+    "Takes the laser's own full power, so percentages are right",
+    "A laser it can't talk to: the agent can write an extension for it"
+  ]
+}

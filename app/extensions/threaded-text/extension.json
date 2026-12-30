@@ -1,0 +1,17 @@
+{
+  "id": "threaded-text",
+  "name": "Threaded Text",
+  "category": "Type",
+  "version": "1.0.0",
+  "description": "Threaded area type: type that doesn't fit flows on from one frame into the next, and editing in any frame reflows the rest.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "In and out ports on selected area type, a red plus where there is overflow",
+    "Click the out port with the Selection tool, then click area type or a closed path, or drag a new frame, to thread the overflow into it",
+    "Type > Threaded Text > Create, Release Selection and Remove Threading",
+    "Each frame is ordinary area type with its share of the words, so copies, undo, .ai and the app without this extension all see what shows"
+  ]
+}

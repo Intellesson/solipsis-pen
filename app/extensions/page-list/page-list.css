@@ -1,0 +1,10 @@
+.page-list { position: fixed; z-index: 60; min-width: calc(150rem / 12); max-width: calc(300rem / 12); max-height: 70vh; display: flex; flex-direction: column; background: #3a3a3a; border: 1px solid #1a1a1a; border-radius: 0 0 5px 5px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5); user-select: none; }
+.page-list-path { flex: none; padding: calc(5rem / 12) calc(10rem / 12); border-bottom: 1px solid #1f1f1f; color: var(--muted); font-size: calc(10.5rem / 12); overflow-wrap: anywhere; }
+.page-list-rows { min-height: 0; overflow-y: auto; padding: calc(4rem / 12); scrollbar-width: thin; }
+.page-list-rows.grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: calc(2rem / 12); }
+.page-list-row { display: flex; gap: calc(8rem / 12); width: 100%; padding: calc(4rem / 12) calc(8rem / 12); border: 0; border-radius: 3px; background: none; color: var(--text); font: inherit; text-align: left; font-variant-numeric: tabular-nums; }
+.grid .page-list-row { justify-content: center; min-width: calc(38rem / 12); }
+.page-list-row span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); }
+.page-list-row.current { background: var(--bg-deep); font-weight: 700; }
+.page-list-row:hover, .page-list-row:focus-visible { background: var(--accent); color: #fff; outline: none; }
+.page-list-row:hover span { color: #fff; }

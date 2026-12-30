@@ -1,0 +1,21 @@
+{
+  "id": "emergency-downsize",
+  "name": "Emergency Downsize",
+  "category": "Performance",
+  "version": "1.0.0",
+  "description": "Opens files too large for the computer by making their pictures and densest paths smaller, in a copy.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Offers itself when a file is too big for the memory left, or memory runs short while one opens",
+    "Offers itself for a file that stopped the app last time",
+    "Open Downsized… and Downsize This Document, in the Extensions menu",
+    "Pictures finer than 300, 150 or 72 ppi at the size they are used are made smaller, and very dense paths lighter",
+    "Always an untitled copy: the file itself is never changed"
+  ],
+  "requires": [
+    "simplify"
+  ]
+}

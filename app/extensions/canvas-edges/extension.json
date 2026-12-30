@@ -1,0 +1,17 @@
+{
+  "id": "canvas-edges",
+  "name": "Canvas Edges",
+  "category": "View",
+  "version": "1.0.0",
+  "description": "Gives the canvas edges, so you can't wander off into empty space or spread artboards out for ever.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "The view stops at the edge of the canvas",
+    "New artboards start another row when they reach the edge",
+    "View > Expand Canvas makes the canvas twice as wide and tall, up to three times",
+    "Artwork and artboards already further out are always kept in reach"
+  ]
+}

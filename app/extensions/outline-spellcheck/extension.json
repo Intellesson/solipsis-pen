@@ -1,0 +1,20 @@
+{
+  "id": "outline-spellcheck",
+  "name": "Outline Spellcheck",
+  "category": "Type",
+  "version": "1.0.0",
+  "description": "Checks the spelling of type that has already been turned into outlines: it reads the shapes of the letters and marks the words it doesn't know.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "requires": ["spelling"],
+  "features": [
+    "Extensions > Outline Spellcheck…, a small window that stays open while you work",
+    "Lists each unknown word as it is drawn, with its page; click one to go to it",
+    "Red squiggles under them on the canvas, never exported",
+    "UK or American English",
+    "Checks the document or its whole Document Chain",
+    "Works offline, and changes nothing in the document"
+  ]
+}

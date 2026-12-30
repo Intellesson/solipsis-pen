@@ -1,0 +1,18 @@
+{
+  "id": "laser-material-test",
+  "name": "Material Test",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "Draws a grid of squares at different speeds and powers, labelled, to find what suits a material.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Lasercutting > Material Test",
+    "Speed down the side, power along the top",
+    "Any cut mode, any number of rows and columns",
+    "Ordinary artwork: move it, change it or delete squares"
+  ]
+}

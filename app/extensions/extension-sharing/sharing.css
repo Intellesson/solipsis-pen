@@ -1,0 +1,30 @@
+dialog.sharing { width: calc(520rem / 12); max-width: 96vw; }
+dialog.sharing form { display: flex; flex-direction: column; max-height: 84vh; }
+.sh-body { display: flex; flex-direction: column; gap: 10px; min-height: 0; }
+.sh-body p { margin: 0; line-height: 1.4; overflow-wrap: anywhere; }
+.sh-from, .sh-by { color: var(--muted); font-size: calc(11rem / 12); }
+.sh-list { flex: 0 1 auto; min-height: calc(48rem / 12); max-height: 34vh; overflow-y: auto; margin: 0; padding: 0; list-style: none; border: 1px solid #1f1f1f; border-radius: 4px; background: var(--bg-deep); scrollbar-width: thin; }
+.sh-list li { display: grid; gap: 3px; padding: 7px 10px; }
+.sh-list li + li { border-top: 1px solid #1f1f1f; }
+.sh-pick li { padding: 0; }
+dialog.sharing .sh-pick label { display: flex; align-items: center; gap: 8px; margin: 0; padding: 7px 10px; }
+.sh-line { display: flex; align-items: baseline; gap: 8px; }
+.sh-line button { margin-left: auto; }
+.sh-by { overflow-wrap: anywhere; }
+.sh-check { display: grid; gap: 6px; padding: 8px 10px; border: 1px solid #1f1f1f; border-left: 3px solid #8a8a8a; border-radius: 4px; background: var(--bg-deep); }
+.sh-other { display: grid; gap: 4px; padding: 8px 10px; border: 1px solid #1f1f1f; border-left: 3px solid #e8c46a; border-radius: 4px; background: var(--bg-deep); }
+.sh-other[hidden] { display: none; }
+.sh-other[data-fit="no"] { border-left-color: #e0564c; }
+.sh-other[data-fit="yes"] { border-left-color: #6fca7a; }
+.sh-check[hidden] { display: none; }
+.sh-check[data-state="busy"] { border-left-color: var(--accent); }
+.sh-check[data-state="clear"], .sh-check[data-state="library"] { border-left-color: #6fca7a; }
+.sh-check[data-state="caution"] { border-left-color: #e8c46a; }
+.sh-check[data-state="danger"] { border-left-color: #e0564c; }
+.sh-findings { max-height: 24vh; overflow-y: auto; margin: 0; padding: 0; list-style: none; scrollbar-width: thin; }
+.sh-findings li { padding: 4px 0 4px 10px; border-left: 2px solid #8a8a8a; overflow-wrap: anywhere; }
+.sh-findings li + li { margin-top: 4px; }
+.sh-findings li.sh-caution { border-left-color: #e8c46a; }
+.sh-findings li.sh-danger { border-left-color: #e0564c; }
+.sh-file { display: block; color: var(--muted); font-size: calc(11rem / 12); }
+.sh-list p.sh-caution, .sh-body > p.sh-caution, .sh-warning { color: #e8c46a; }

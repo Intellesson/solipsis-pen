@@ -1,0 +1,21 @@
+{
+  "id": "role-play",
+  "name": "Role Play",
+  "category": "Medium",
+  "version": "1.0.0",
+  "description": "A medium for tabletop game maps (Medium > Role Play): each artboard is a map measured in squares or hexes, with a grid over it that lines up in virtual tabletops and prints at an inch a square.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["medium"],
+  "icon": "icon.svg",
+  "features": [
+    "Maps sized in squares, or in hexes in rows or columns",
+    "Grid color, opacity and weight; shown or hidden, in exports or not",
+    "Snap to Squares for moving and drawing",
+    "Layers for terrain, walls, objects, labels and lights",
+    "GM Only layers, left out of every export unless asked for",
+    "One inch a square in print and PDF",
+    "Artboards measure what they did when you go back to Artboards"
+  ]
+}

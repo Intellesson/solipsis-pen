@@ -1,0 +1,4 @@
+.ms-text { display: block; width: 100%; box-sizing: border-box; resize: vertical; margin-bottom: calc(8rem / 12); padding: calc(5rem / 12) calc(7rem / 12); border: 1px solid #555; border-radius: 3px; background: #262626; color: var(--text); font: inherit; line-height: 1.4; }
+.ms-text:focus { outline: none; border-color: var(--accent); }
+.ms-text::placeholder { color: var(--muted); }
+.ms-words button.active { background: var(--accent); color: #fff; }

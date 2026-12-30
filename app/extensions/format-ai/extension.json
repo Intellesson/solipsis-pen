@@ -1,0 +1,19 @@
+{
+  "id": "format-ai",
+  "name": "Illustrator Compatibility",
+  "category": "File Formats",
+  "version": "1.0.0",
+  "description": "Opens and places Illustrator files, and saves documents as .ai files that Illustrator opens and that keep the whole document for reopening here.",
+  "icon": "icon.svg",
+  "features": [
+    "Opens and places Adobe Illustrator files, reading their native artwork",
+    "Saves as .ai files that Illustrator opens",
+    "Keeps the whole document inside the .ai, so it reopens here exactly"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": [
+    "format-pdf"
+  ]
+}

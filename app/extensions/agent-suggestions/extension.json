@@ -1,0 +1,21 @@
+{
+  "id": "agent-suggestions",
+  "name": "Agent Suggestions",
+  "category": "Review",
+  "version": "1.0.0",
+  "description": "An agent's suggestions for the document as a list, each linked to the page or object it is about.",
+  "author": "Intellesson Software",
+  "agent": true,
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Agent Suggestions, in the dock beside Layers",
+    "Click a suggestion's link to go to its page or select its objects",
+    "Agent Fix sends one to the Agent Backdoor to carry out",
+    "Marked as changed by itself once its objects are edited or deleted, or by hand",
+    "Dismissed ones are kept, so an agent doesn't suggest them again",
+    "Saved with the document; nothing is drawn on the artwork",
+    "Agents offer it when asked for a review"
+  ]
+}

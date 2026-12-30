@@ -1,0 +1,13 @@
+.pr-view { position: absolute; inset: 0; width: 100%; height: 100%; background: var(--canvas); pointer-events: none; z-index: 1; }
+.pr-view[hidden], .pr-handle[hidden], .pr-info[hidden] { display: none; }
+.pr-view .pr-at { stroke: #ff8a3d; stroke-width: 1; stroke-dasharray: 3 4; }
+.pr-view text { fill: #ff8a3d; font-size: 11px; }
+#stage.pr-on .wl-isolate { visibility: hidden; }
+
+.pr-handle { position: absolute; left: 0; top: 0; width: 14px; cursor: ew-resize; z-index: 3; touch-action: none; }
+.pr-handle::before { content: ""; position: absolute; left: 0; top: min(18%, 90px); width: 14px; height: min(64px, 70%); box-sizing: border-box; border-radius: 0 6px 6px 0; background: linear-gradient(var(--muted), var(--muted)) 4px 50% / 1px 24px no-repeat, linear-gradient(var(--muted), var(--muted)) 8px 50% / 1px 24px no-repeat, var(--bg); border: 1px solid var(--line); border-left: 0; }
+.pr-handle:hover::before, #stage.pr-on .pr-handle::before { background: linear-gradient(#fff, #fff) 4px 50% / 1px 24px no-repeat, linear-gradient(#fff, #fff) 8px 50% / 1px 24px no-repeat, var(--accent); }
+
+.pr-info { position: absolute; left: 0; top: 0; display: flex; align-items: center; gap: calc(6rem / 12); height: calc(24rem / 12); padding: 0 calc(4rem / 12) 0 calc(10rem / 12); border-radius: calc(5rem / 12); background: var(--bg); border: 1px solid var(--line); font-size: calc(11.5rem / 12); font-variant-numeric: tabular-nums; white-space: nowrap; z-index: 3; }
+.pr-info button { height: calc(18rem / 12); min-width: calc(18rem / 12); padding: 0 calc(5rem / 12); border: 0; border-radius: calc(4rem / 12); background: none; color: var(--text); font: inherit; cursor: pointer; }
+.pr-info button:hover { background: var(--hover); }

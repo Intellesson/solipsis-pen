@@ -1,0 +1,43 @@
+/* The Appearance panel. */
+.appearance-panel .ap-head { font-weight: 600; padding: 2px 4px 6px; border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+.appearance-panel .ap-list { display: flex; flex-direction: column; gap: 1px; max-height: calc(320rem / 12); overflow-y: auto; }
+.appearance-panel .ap-row { display: flex; align-items: center; gap: 6px; padding: 2px 4px; border-radius: 3px; min-height: calc(20rem / 12); }
+.appearance-panel .ap-fx:hover { background: var(--hover); }
+.appearance-panel .ap-fx.off .ap-name { opacity: 0.45; }
+.appearance-panel .ap-fx.off .ap-eye svg { opacity: 0.25; }
+.appearance-panel .ap-fx.ap-over { box-shadow: inset 0 2px 0 var(--accent, #4a8cff); }
+.appearance-panel .ap-gap { flex: none; width: 18px; }
+.appearance-panel .ap-eye { flex: none; width: 18px; height: 18px; padding: 1px; border: 0; background: none; color: var(--text); }
+.appearance-panel .ap-eye svg { width: 14px; height: 14px; fill: none; stroke: currentColor; }
+.appearance-panel .ap-name { flex: 1; color: var(--text); text-decoration: underline; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.appearance-panel .ap-del { flex: none; border: 0; background: none; color: var(--muted); font-size: calc(14rem / 12); line-height: 1; padding: 0 4px; visibility: hidden; }
+.appearance-panel .ap-fx:hover .ap-del { visibility: visible; }
+.appearance-panel .ap-del:hover { color: var(--text); }
+.appearance-panel .ap-sw { display: inline-block; width: 14px; height: 14px; margin-left: 4px; border: 1px solid var(--line); border-radius: 2px; }
+.appearance-panel .ap-sw.none { background: linear-gradient(to top left, transparent 46%, #d33 46%, #d33 54%, transparent 54%), #fff; }
+.appearance-panel .ap-val { color: var(--muted); margin-left: 4px; }
+.appearance-panel .ap-foot { display: flex; justify-content: flex-end; gap: 2px; margin: calc(8rem / 12) calc(-10rem / 12) calc(-10rem / 12); padding: 3px 10px 4px; border-top: 1px solid var(--line); }
+.appearance-panel .ap-add { font-style: italic; font-weight: 600; font-family: Georgia, serif; }
+
+/* The Effects panel. */
+.dock-panel[data-panel="effects"] { --panel-w: 440; }
+.fx-panel { display: grid; grid-template-columns: calc(150rem / 12) 1fr; padding: 0; min-height: calc(200rem / 12); }
+.fx-panel .fx-list { padding: calc(6rem / 12) 0; background: var(--bg-deep); border-right: 1px solid var(--line); }
+.fx-panel .fx-row { display: flex; align-items: center; gap: calc(7rem / 12); padding: 0 calc(8rem / 12); min-height: calc(26rem / 12); }
+.fx-panel .fx-row input { flex: none; margin: 0; }
+.fx-panel .fx-name { flex: 1; align-self: stretch; padding: 0; border: 0; background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+.fx-panel .fx-row:hover { background: var(--hover); }
+.fx-panel .fx-row.current { background: var(--bg); box-shadow: inset 2px 0 0 var(--accent); }
+.fx-panel .fx-set { min-width: 0; padding: calc(8rem / 12) calc(12rem / 12) calc(12rem / 12); }
+.fx-panel h4 { margin: 0 0 calc(10rem / 12); font-size: inherit; font-weight: 600; }
+.fx-panel .fx-field { display: flex; align-items: center; gap: calc(6rem / 12); min-height: calc(28rem / 12); }
+.fx-panel .fx-field label { flex: none; width: calc(68rem / 12); color: var(--muted); }
+.fx-panel .fx-field input[type="range"] { flex: 1; min-width: 0; accent-color: #9a9a9a; }
+.fx-panel .fx-field input[type="number"] { flex: none; width: calc(48rem / 12); }
+.fx-panel .fx-field input[type="color"] { width: calc(44rem / 12); height: calc(20rem / 12); padding: 0; border: 1px solid var(--line); background: none; }
+.fx-panel .fx-field select { flex: 1; min-width: 0; }
+.fx-panel .unit { flex: none; width: calc(14rem / 12); color: var(--muted); }
+.fx-panel .fx-dial { flex: none; width: calc(28rem / 12); height: calc(28rem / 12); margin-right: auto; cursor: pointer; touch-action: none; }
+.fx-panel .fx-dial circle { fill: var(--bg-deep); stroke: var(--muted); }
+.fx-panel .fx-dial line { stroke: var(--text); stroke-width: 1.5; stroke-linecap: round; }
+.fx-panel.none .fx-set, .fx-panel.none .fx-list { opacity: 0.45; }

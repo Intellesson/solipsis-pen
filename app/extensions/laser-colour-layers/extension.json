@@ -1,0 +1,21 @@
+{
+  "id": "laser-colour-layers",
+  "name": "Colour Layers",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "Sorts the artwork into cuts by its colours, burned in the order listed. Set up what each colour does once, and every job starts that way.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Cuts lists each colour with its mode, speed, power and passes",
+    "Select several layers and change them all at once",
+    "A layer says what it is for, and the material fills in its numbers",
+    "Save the layers as a setup, and choose the one new jobs start with",
+    "Click a colour to put the selection on that layer, or to draw in it",
+    "Drag layers into the order they burn",
+    "Agents can organise, set and order the layers all at once"
+  ]
+}

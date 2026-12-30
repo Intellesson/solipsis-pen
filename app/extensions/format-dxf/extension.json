@@ -1,0 +1,17 @@
+{
+  "id": "format-dxf",
+  "name": "DXF",
+  "category": "File Formats",
+  "version": "1.0.0",
+  "description": "Opens and places AutoCAD DXF drawings, each DXF layer a layer, and exports artboards as DXF.",
+  "icon": "icon.svg",
+  "features": [
+    "Opens and places ASCII DXF: lines, polylines with arcs, circles, arcs, ellipses, splines, type, solids, hatches, blocks and dimensions",
+    "Each DXF layer a layer, with its colour; layers that are off or frozen come in hidden",
+    "The drawing's units converted to points, one artboard fitting the drawing",
+    "File > Export > DXF: AutoCAD 2000 DXF with layers, curves as splines or polylines, fills as hatches and colours as true colour"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js"
+}

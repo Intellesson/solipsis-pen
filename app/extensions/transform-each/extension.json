@@ -1,0 +1,17 @@
+{
+  "id": "transform-each",
+  "name": "Transform Each",
+  "category": "Editing",
+  "version": "1.0.0",
+  "description": "Transform Each: scale, move, rotate and reflect every selected object about its own reference point, with a live preview.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Object > Transform > Transform Each… (Alt+Shift+Ctrl+D)",
+    "Scale, Move and Rotate, Reflect X and Y, and Random amounts object by object",
+    "Transform Objects, Transform Patterns and Scale Strokes & Effects",
+    "The 3x3 reference point, live preview, OK or Copy"
+  ]
+}

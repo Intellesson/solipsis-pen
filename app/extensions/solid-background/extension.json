@@ -1,0 +1,18 @@
+{
+  "id": "solid-background",
+  "name": "Solid Background",
+  "category": "Pages",
+  "version": "1.0.0",
+  "description": "A solid colour behind the artwork that is really there: what you export is never see-through where it looked white.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Solid Background: any colour, white to start with, saved with the document",
+    "For every page, just one, or every document of a Document Chain at once",
+    "In every export: PDF, PNG, SVG, PSD, ICO, EPS, EMF, DXF, .ai and Print",
+    "Fills the bleed as well",
+    "Can't be selected or moved by accident, and Remove takes it away"
+  ]
+}

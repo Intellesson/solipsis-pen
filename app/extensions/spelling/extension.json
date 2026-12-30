@@ -1,0 +1,19 @@
+{
+  "id": "spelling",
+  "name": "Spelling",
+  "category": "Type",
+  "version": "1.1.0",
+  "description": "Spell checking: finds words the system's spell checker doesn't know in the document's type, suggests others, and underlines them on the canvas.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Spelling (and Edit > Spelling) > Check Spelling… (Ctrl+I), a small window that stays open while you work",
+    "UK English, or any other language the system has a spell checker for",
+    "Checks the document or its whole Document Chain",
+    "Ignore, Ignore All, Change, Change All (one undo step) and Add to the dictionary",
+    "Auto Spell Check: red squiggles under unknown words on the canvas, never exported",
+    "Uses the system's spell checker, with nothing to download"
+  ]
+}

@@ -1,0 +1,8 @@
+/* The OpenType panel (opentype). */
+.opentype-panel { display: flex; flex-direction: column; gap: 6px; }
+.opentype-panel select { width: 100%; }
+.opentype-panel .ot-buttons { display: flex; flex-wrap: wrap; gap: 2px; }
+.opentype-panel .ot-buttons button { min-width: calc(26rem / 12); height: calc(24rem / 12); padding: 0 4px; border: 1px solid transparent; border-radius: 3px; background: none; color: var(--text); font-family: Georgia, serif; font-size: calc(13rem / 12); }
+.opentype-panel .ot-buttons button:hover:not(:disabled) { background: var(--hover); }
+.opentype-panel .ot-buttons button.active { background: var(--select-row); border-color: var(--line); }
+.opentype-panel .ot-buttons button:disabled { opacity: 0.35; }

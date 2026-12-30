@@ -1,0 +1,20 @@
+{
+  "id": "kill-overspill",
+  "name": "Kill Overspill",
+  "category": "Pages",
+  "version": "1.1.0",
+  "description": "Keeps each artboard's artwork off the others: what runs over the edge of one page no longer shows on the page beside it.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Kill Overspill > On: on or off for the document, saved with it",
+    "Extensions > Kill Overspill > In Chain: every document of a Document Chain at once",
+    "Works on the canvas, in Print and in PDF, PNG, SVG, PSD and ICO exports",
+    "Artwork belongs to the artboard its middle is on; nothing is cut or changed, so turning it off brings everything back",
+    "A background that fills two pages, or a banner that runs across them, stays on both",
+    "Kill Overspill > Show Tags: a tag where artwork is cut off; click one to let that artwork show, or to leave Kill Overspill off that page",
+    "Don't Use on This Page and Don't Use on Selection, in the same menu"
+  ]
+}

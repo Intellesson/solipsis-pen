@@ -1,0 +1,18 @@
+{
+  "id": "laser-network",
+  "name": "Network Laser",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "Reaches a laser over your own network, by Wi-Fi or a cable, in place of USB.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["laser-connection"],
+  "icon": "icon.svg",
+  "features": [
+    "Window > Laser > Port > Network, then the laser's address",
+    "Any kind of board, the same as over USB",
+    "Only your own network, and it asks before the first connection"
+  ]
+}

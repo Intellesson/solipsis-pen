@@ -1,0 +1,20 @@
+{
+  "id": "variables",
+  "name": "Variables",
+  "category": "Automation",
+  "version": "1.0.0",
+  "description": "Variables and data sets: text, visibility and linked pictures bound to the columns of a CSV, and a PNG or PDF per row.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Variables: Text String, Visibility and Linked File variables",
+    "Make Dynamic and Make Visibility Dynamic bind a variable to the selected object; Unbind Variable",
+    "Data sets: capture, update, rename, delete, and step through them with the arrows (each one undoable)",
+    "Import Data Sets from CSV (@ marks a picture column, # a visibility column) or a variables XML file",
+    "Export Data Sets as CSV",
+    "Export Data Sets…: a PNG or PDF per data set, or one PDF of them all, named by number, name or a variable",
+    "The variables tool for agents"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bismuth-theme",
+  "name": "Bismuth Theme",
+  "category": "Themes",
+  "version": "1.0.0",
+  "description": "The iridescent oxide colours of a bismuth crystal, gold, rose, violet, blue and teal, over a dark gunmetal.",
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Themes > Bismuth",
+    "Stepped spirals behind the artwork",
+    "Gold, rose, violet, blue and teal for what is picked or in use"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": [
+    "themes"
+  ]
+}

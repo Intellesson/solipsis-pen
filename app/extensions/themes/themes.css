@@ -1,0 +1,16 @@
+/* The theme maker (own.js): beside the toolbar, the app in sight behind it. */
+dialog.theme-maker { width: calc(690rem / 12); margin: auto auto auto 100px; max-height: calc(100vh - 20px); overflow-y: auto; }
+dialog.theme-maker::backdrop { background: none; }
+.tm-name { width: 100%; }
+.tm-sides { display: grid; grid-template-columns: calc(210rem / 12) 1fr; gap: calc(22rem / 12); margin-top: 10px; }
+.tm-side h3 { margin: 0 0 6px; font-size: calc(12rem / 12); font-weight: 600; }
+.tm-row { display: flex; align-items: center; gap: 6px; min-height: calc(26rem / 12); }
+.tm-label { flex: none; width: calc(92rem / 12); }
+.tm-row input[type="color"] { flex: none; width: calc(30rem / 12); height: calc(20rem / 12); }
+.tm-row input[type="range"], .tm-row select, .tm-row .loading-track { flex: 1; min-width: 0; }
+.tm-wells { display: flex; gap: 2px; }
+.tm-wells.off { opacity: 0.3; pointer-events: none; }
+.tm-wells input[type="color"] { width: calc(18rem / 12); padding: 0; }
+dialog .tm-step { flex: none; width: calc(20rem / 12); height: calc(20rem / 12); padding: 0; line-height: 1; }
+dialog label.tm-tick { display: flex; align-items: center; gap: 4px; margin: 0; color: var(--muted); white-space: nowrap; }
+dialog label.tm-tick[hidden] { display: none; }

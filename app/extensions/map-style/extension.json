@@ -1,0 +1,21 @@
+{
+  "id": "map-style",
+  "name": "Design Style",
+  "category": "Role Play",
+  "medium": "role-play",
+  "version": "1.0.0",
+  "description": "The look you want for your maps, in your own words: cartoony, serious, anything. The Agent Backdoor keeps to it in everything it makes for them.",
+  "author": "Intellesson Software",
+  "agent": true,
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["role-play"],
+  "icon": "icon.svg",
+  "features": [
+    "The Design Style panel, in the dock with the map panels and in the Window menu",
+    "Type any style, or pick from common ones and add to them",
+    "Agents are told it with every prompt, and can't change a map before they have read it",
+    "Stamps that don't suit the style are drawn afresh in it",
+    "Saved with the document, so each can have a style of its own"
+  ]
+}

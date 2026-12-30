@@ -1,0 +1,18 @@
+{
+  "id": "laser-simulator",
+  "name": "Simulated Laser",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "A pretend laser to connect to, for trying things out with no machine in the room.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["laser-connection"],
+  "icon": "icon.svg",
+  "features": [
+    "Simulated Laser in the list of ports in Find Bed Size",
+    "Answers as a GRBL board with limit switches and a 415 × 390 mm bed",
+    "Moves at real speed and trips a switch at each edge"
+  ]
+}

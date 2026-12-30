@@ -1,0 +1,17 @@
+.find-replace {
+  position: fixed; top: 90px; right: 560px; z-index: 50;
+  width: calc(330rem / 12); padding: 12px 14px;
+  border: 1px solid #111; border-radius: 6px;
+  background: var(--bg); color: var(--text);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+.find-replace h2 { margin: 0 0 8px; font-size: calc(13rem / 12); cursor: move; user-select: none; }
+.find-replace > label { display: grid; grid-template-columns: calc(90rem / 12) 1fr; align-items: center; margin: 6px 0; }
+.find-replace-checks { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 8px; margin: 8px 0 4px; }
+.find-replace-checks label { display: flex; align-items: center; gap: 5px; }
+.find-replace p.note { min-height: 1.2em; margin: 4px 0; color: var(--muted); font-size: calc(11.5rem / 12); }
+.find-replace .buttons { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; margin-top: 8px; }
+.find-replace button { padding: 2px 10px; border: 1px solid #151515; border-radius: 3px; background: #454545; }
+.find-replace button:hover:not(:disabled) { background: #505050; }
+.find-replace button:disabled { opacity: 0.45; }
+.find-replace button.default { background: var(--accent); color: #fff; }

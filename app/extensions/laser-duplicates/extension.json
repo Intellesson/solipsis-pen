@@ -1,0 +1,17 @@
+{
+  "id": "laser-duplicates",
+  "name": "Skip Doubled Lines",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "Cuts lines that lie exactly on top of each other once, as when parts share an edge.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Works on each layer in Line mode as the job is made",
+    "Turn it off for a layer with its Skip Doubled setting",
+    "The artwork itself doesn't change"
+  ]
+}

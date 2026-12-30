@@ -1,0 +1,6 @@
+.overspill-tags { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 2; }
+.overspill-tags button { position: absolute; left: 0; top: 0; display: flex; align-items: center; gap: calc(3rem / 12); height: calc(18rem / 12); padding: 0 calc(3rem / 12); border: 1px solid var(--line); border-radius: calc(4rem / 12); background: var(--bg); color: var(--text); font: inherit; font-size: calc(10rem / 12); pointer-events: auto; cursor: pointer; }
+.overspill-tags button[hidden] { display: none; }
+.overspill-tags button:hover { background: var(--hover); }
+.overspill-tags span:empty { display: none; }
+.overspill-tags svg { width: calc(12rem / 12); height: calc(12rem / 12); fill: none; stroke: currentColor; stroke-width: 1.4; }

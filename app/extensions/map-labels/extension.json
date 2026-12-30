@@ -1,0 +1,20 @@
+{
+  "id": "map-labels",
+  "name": "Map Labels",
+  "category": "Role Play",
+  "medium": "role-play",
+  "version": "1.0.0",
+  "description": "Names for places on maps, in lettering for regions, cities, towns, water, rooms and notes, with a halo that keeps them readable over terrain. Labels are ordinary type.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["role-play"],
+  "icon": "icon.svg",
+  "features": [
+    "The Label tool, and the Labels panel in the Window menu",
+    "Click the map and type the name",
+    "Styles for regions, cities, towns, water, rooms and notes",
+    "Room numbers that count up by themselves",
+    "Font, size, spacing, color and halo, for new labels and selected ones"
+  ]
+}

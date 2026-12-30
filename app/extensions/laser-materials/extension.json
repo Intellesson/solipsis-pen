@@ -1,0 +1,20 @@
+{
+  "id": "laser-materials",
+  "name": "Laser Materials",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "Speed, power and passes for each material, by what a layer is for. Choose a material and every layer has its numbers.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "One choice sets every layer: engrave, score and cut",
+    "Window > Materials edits them in one table",
+    "Take From Layers keeps numbers that worked",
+    "New jobs start with the material used last",
+    "The document keeps a copy, so it opens the same elsewhere",
+    "The materials supplied are untested: try yours with a Material Test"
+  ]
+}

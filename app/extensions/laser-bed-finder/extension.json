@@ -1,0 +1,21 @@
+{
+  "id": "laser-bed-finder",
+  "name": "Find Bed Size",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "Reads the space a laser can reach by running the head from edge to edge, laser off, and makes that the bed.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["laser-connection", "laser-machine"],
+  "icon": "icon.svg",
+  "features": [
+    "Window > Find Bed Size",
+    "Run Edge to Edge finds all four sides by the limit switches",
+    "No switches: hold an arrow to move the head, and set each edge yourself",
+    "Read Settings asks the machine what size it thinks it is",
+    "Margin keeps the bed clear of the switches",
+    "Use as Bed sizes the machine and its sheets"
+  ]
+}

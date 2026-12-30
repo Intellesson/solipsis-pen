@@ -1,0 +1,18 @@
+{
+  "id": "burn-ward",
+  "name": "Burn Ward",
+  "category": "Screen",
+  "version": "1.0.0",
+  "description": "A screensaver over the app that keeps the screen from burning in.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Comes up after 3 minutes without the mouse or the keyboard, or as many as you like",
+    "Lines and shapes in the colours of a bismuth crystal, never the same twice",
+    "Covers the whole window; anything going on carries on beneath",
+    "Moving the mouse or pressing a key takes it away",
+    "Extensions > Burn Ward: on or off, the minutes, and Start Now"
+  ]
+}

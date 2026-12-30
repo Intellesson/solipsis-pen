@@ -1,0 +1,32 @@
+// The user's own extensions put in the app's look (house-style.js), and the
+// settings the app keeps for them (setting-rows.js).
+import fs from 'node:fs';
+import { housed, changesTo, housedOne } from '../app/js/house-style.js';
+let bad = 0;
+const is = (what, got, want) => { if (JSON.stringify(got) !== JSON.stringify(want)) { bad++; console.log('FAIL', what, JSON.stringify(got), 'not', JSON.stringify(want)); } };
+is('a made-up name falls back to the app', housed('background', 'var(--panel, #292929)'), 'var(--panel, var(--bg-deep))');
+is('a grey border', housed('border', '1px solid var(--border, #555)'), '1px solid var(--border, var(--line))');
+is('writing', housed('color', '#eee'), 'var(--text)');
+is('quiet writing', housed('color', 'rgb(153, 153, 153)'), 'var(--muted)');
+is('a fixed font', housed('font', '12px sans-serif'), 'calc(12rem / 12) var(--ui-font)');
+is('a font with weight and line', housed('font', '600 11px/1.3 "Segoe UI", sans-serif'), '600 calc(11rem / 12)/1.3 var(--ui-font)');
+is('monospace stays', housed('font', '11px Consolas, monospace'), null);
+is('a size', housed('font-size', '17px'), 'calc(17rem / 12)');
+is('a family', housed('font-family', 'Arial'), 'var(--ui-font)');
+is('its own colour variable', housed('--card-bg', '#333'), 'var(--bg)');
+for (const [n, v] of [['background', '#b42b6b'], ['background', 'transparent'], ['background', '#ffffff'], ['background', 'rgba(30, 30, 30, 0.88)'], ['color', 'var(--text)'], ['background', 'url("#333")'], ['width', '20px'], ['fill', '#555'], ['font-family', 'inherit']]) is(`${n}: ${v} stays`, housed(n, v), null);
+is('swatches keep their colours', changesTo('.my-swatch', 'background: #444; font-size: 10px'), [['font-size', 'calc(10rem / 12)', false]]);
+is('important', changesTo('.x', 'color: #ddd !important'), [['color', 'var(--text)', true]]);
+is('whose', [housedOne({ own: true }), housedOne({ own: false }), housedOne({ own: true, requires: ['themes'] }), housedOne({ own: true, category: 'Themes' })], [true, false, false, false]);
+const css = fs.readFileSync(new URL('../app/styles.css', import.meta.url), 'utf8');
+for (const v of ['--bg', '--bg-deep', '--field', '--hover', '--line', '--text', '--muted', '--ui-font']) is(`${v} is there`, new RegExp(`^\\s*${v}:`, 'm').test(css), true);
+globalThis.localStorage = { d: {}, getItem(k) { return this.d[k] ?? null; }, setItem(k, v) { this.d[k] = v; } };
+const src = fs.readFileSync(new URL('../app/js/setting-rows.js', import.meta.url), 'utf8').replace(/^import .*$/m, 'const checkpoint = () => {};');
+const { settings, fitting } = await import(`data:text/javascript,${encodeURIComponent(src)}`);
+const F = [{ key: 'turn', label: 'Turn', kind: 'range', value: 20, max: 180 }, { key: 'as', label: 'As', kind: 'select', value: 'a', options: [['a', 'A'], ['b', 'B']] }, { key: 'on', label: 'On', kind: 'check', value: false }];
+is('what is kept and fits', fitting(F, { turn: 90, as: 'z', on: 'yes' }), { turn: 90, as: 'a', on: false });
+localStorage.d.k = '{"turn":999,"on":true}';
+const s = settings('k', F); is('read back', s.values, { turn: 20, as: 'a', on: true });
+s.reset(); is('reset is kept', JSON.parse(localStorage.d.k), { turn: 20, as: 'a', on: false });
+console.log(bad ? `house style: ${bad} failed` : 'house style: all good');
+process.exitCode = bad ? 1 : 0;

@@ -1,0 +1,3135 @@
+{
+ "/ext/actions/index.js": [
+  "actionsState",
+  "activate",
+  "play",
+  "record",
+  "stop"
+ ],
+ "/ext/agent-suggestions/index.js": [
+  "activate"
+ ],
+ "/ext/agent-suggestions/marks.js": [
+  "MOST",
+  "SURE",
+  "clean",
+  "markOf"
+ ],
+ "/ext/artboard-layers/index.js": [
+  "activate"
+ ],
+ "/ext/artboard-layers/split.js": [
+  "OFF",
+  "astray",
+  "boardsBy",
+  "cleanHomes",
+  "layerOn",
+  "nameFor",
+  "sectionsOf"
+ ],
+ "/ext/artboards/index.js": [
+  "activate"
+ ],
+ "/ext/artboards/tool.js": [
+  "artboardTool",
+  "onLeaveArtboards"
+ ],
+ "/ext/bismuth-theme/index.js": [
+  "activate"
+ ],
+ "/ext/brushes/ai-brushes.js": [
+  "artFromTree",
+  "brushFor",
+  "brushesFromNative",
+  "halfTurn",
+  "kindOfTool",
+  "parseDefinition"
+ ],
+ "/ext/brushes/brush-geometry.js": [
+  "BRISTLE_SHAPES",
+  "MAX_BRISTLES",
+  "MAX_SLICES",
+  "artBrush",
+  "artFrom",
+  "bendArt",
+  "bristleBrush",
+  "bristleLines",
+  "bristleSet",
+  "brushPaths",
+  "calligraphicOutline",
+  "dab",
+  "fitTiles",
+  "guided",
+  "imageSlices",
+  "pathD",
+  "patternBrush",
+  "patternPlan",
+  "placeArt",
+  "placing",
+  "scatterBrush",
+  "scatterPlaces",
+  "seeded",
+  "tint",
+  "track"
+ ],
+ "/ext/brushes/brushes.js": [
+  "DEFAULTS",
+  "KINDS",
+  "KIND_NAMES",
+  "SHAPE_NAMES",
+  "TILES",
+  "applyBrush",
+  "artFromSelection",
+  "brushArt",
+  "brushById",
+  "brushList",
+  "brushMarkup",
+  "brushable",
+  "brushedPaths",
+  "brushedSelection",
+  "brushesReady",
+  "cleanArt",
+  "cleanBrush",
+  "cleanBrushes",
+  "deleteBrush",
+  "expandAppearance",
+  "forgetDrawings",
+  "isDefault",
+  "newBrushId",
+  "pictureFromFile",
+  "pictureFromSelection",
+  "rasterFor",
+  "saveBrush",
+  "saveBrushes",
+  "sliceMarkup",
+  "withPicture"
+ ],
+ "/ext/brushes/index.js": [
+  "activate"
+ ],
+ "/ext/brushes/library.js": [
+  "addToDocument",
+  "closeLibraries",
+  "openLibrary",
+  "readLibrary",
+  "showLibrary"
+ ],
+ "/ext/brushes/panel.js": [
+  "brushOptions",
+  "currentBrush",
+  "duplicateBrush",
+  "mount",
+  "newBrush",
+  "panelMenu",
+  "removeBrush",
+  "render",
+  "setCurrent",
+  "thumb",
+  "unmountAll"
+ ],
+ "/ext/burn-ward/idle.js": [
+  "idle"
+ ],
+ "/ext/burn-ward/index.js": [
+  "activate",
+  "debug"
+ ],
+ "/ext/burn-ward/minutes.js": [
+  "DEFAULTS",
+  "LEAST",
+  "MOST",
+  "cleanSettings"
+ ],
+ "/ext/canvas-edges/index.js": [
+  "activate"
+ ],
+ "/ext/canvas-edges/size.js": [
+  "BASE",
+  "MOST",
+  "around",
+  "canvasBox",
+  "cleanSize",
+  "next"
+ ],
+ "/ext/color-guide/guide.js": [
+  "RULES",
+  "VARIATIONS",
+  "fromHsb",
+  "harmony",
+  "ruleNames",
+  "toHsb",
+  "variations"
+ ],
+ "/ext/color-guide/index.js": [
+  "activate"
+ ],
+ "/ext/compressed-saving/index.js": [
+  "activate"
+ ],
+ "/ext/context-menu/index.js": [
+  "activate"
+ ],
+ "/ext/cosmos-theme/index.js": [
+  "activate"
+ ],
+ "/ext/disco-elysium-theme/index.js": [
+  "activate"
+ ],
+ "/ext/document-chain/agent.js": [
+  "chainTool",
+  "eachTool",
+  "findTool",
+  "openPaths",
+  "readTool"
+ ],
+ "/ext/document-chain/carry.js": [
+  "backedBy",
+  "bringDefs",
+  "bringNumberStyles",
+  "colourStandIns",
+  "defsOf",
+  "freshThreads",
+  "numberStylesOf",
+  "partThreads",
+  "recolourCarried",
+  "refsOf",
+  "sheetFor"
+ ],
+ "/ext/document-chain/chain-dialog.js": [
+  "canPick",
+  "chainDialog",
+  "pathsOf",
+  "pickFiles"
+ ],
+ "/ext/document-chain/chain.js": [
+  "addPaths",
+  "bring",
+  "carryOn",
+  "chainInFront",
+  "chains",
+  "closeAll",
+  "current",
+  "deleteChain",
+  "eachMember",
+  "fileName",
+  "findMember",
+  "frontMember",
+  "frontTab",
+  "goToPage",
+  "keepChain",
+  "keepOpening",
+  "keyOf",
+  "learnPages",
+  "leave",
+  "locate",
+  "makeChain",
+  "measure",
+  "moveMember",
+  "onChainChange",
+  "openChainFile",
+  "pageInFront",
+  "plainSave",
+  "ranges",
+  "removeMember",
+  "renameChain",
+  "save",
+  "saveAll",
+  "saveChainFile",
+  "setOpening",
+  "setPlainSave",
+  "showPage",
+  "stem",
+  "sync",
+  "tabOf",
+  "total",
+  "trim",
+  "unsaved",
+  "updateNumbering",
+  "use",
+  "visit",
+  "writeLeft"
+ ],
+ "/ext/document-chain/export.js": [
+  "exportChainPdf"
+ ],
+ "/ext/document-chain/index.js": [
+  "activate"
+ ],
+ "/ext/document-chain/move.js": [
+  "movePages",
+  "movePagesDialog",
+  "numberMoved",
+  "pagesNamed"
+ ],
+ "/ext/document-chain/names.js": [
+  "shortNames"
+ ],
+ "/ext/document-chain/numbers.js": [
+  "chainNumbers",
+  "numberChain",
+  "offerChain",
+  "startOf"
+ ],
+ "/ext/document-chain/panel.js": [
+  "act",
+  "chainedSave",
+  "editChain",
+  "newChain",
+  "numberFrom",
+  "openChain",
+  "openFile",
+  "saveChain",
+  "updateNumbering"
+ ],
+ "/ext/document-chain/strip.js": [
+  "canStep",
+  "go",
+  "goPage",
+  "mountStrip",
+  "step"
+ ],
+ "/ext/document-mode/index.js": [
+  "activate"
+ ],
+ "/ext/document-mode/layout.js": [
+  "DIVIDE",
+  "addPage",
+  "applyParent",
+  "applyParentDialog",
+  "arranged",
+  "boardsShown",
+  "collectStrays",
+  "convertToArtboards",
+  "convertToPdf",
+  "currentSide",
+  "deletePage",
+  "documentSetup",
+  "duplicatePage",
+  "exportUnder",
+  "flattenedPages",
+  "movePage",
+  "onShownSide",
+  "pageNumbersDialog",
+  "parentArt",
+  "resetSides",
+  "sendSelection",
+  "showSide",
+  "sideOf",
+  "tidy"
+ ],
+ "/ext/document-mode/pages-panel.js": [
+  "mount",
+  "removeTabs",
+  "render",
+  "renderSides"
+ ],
+ "/ext/document-mode/tool.js": [
+  "describe",
+  "pagesTool"
+ ],
+ "/ext/document-workspace/index.js": [
+  "activate"
+ ],
+ "/ext/document-workspace/layout.js": [
+  "DIVIDE",
+  "addPage",
+  "applyParent",
+  "applyParentDialog",
+  "arranged",
+  "boardsShown",
+  "collectStrays",
+  "convertToArtboards",
+  "convertToPdf",
+  "currentSide",
+  "deletePage",
+  "documentSetup",
+  "duplicatePage",
+  "exportUnder",
+  "flattenedPages",
+  "movePage",
+  "onShownSide",
+  "pageNumbersDialog",
+  "parentArt",
+  "resetSides",
+  "sendSelection",
+  "showSide",
+  "sideOf",
+  "tidy"
+ ],
+ "/ext/document-workspace/pages-panel.js": [
+  "mount",
+  "removeTabs",
+  "render",
+  "renderSides"
+ ],
+ "/ext/document-workspace/tool.js": [
+  "describe",
+  "pagesTool"
+ ],
+ "/ext/effects/effects-core.js": [
+  "KINDS",
+  "MODES",
+  "cleanEffect",
+  "cleanEffects",
+  "filterOf",
+  "hashOf",
+  "offset",
+  "polar",
+  "reachOf",
+  "roundNodes",
+  "shown"
+ ],
+ "/ext/effects/fx-panel.js": [
+  "cleanShadeOff",
+  "mount",
+  "render"
+ ],
+ "/ext/effects/index.js": [
+  "activate",
+  "editEffects",
+  "effectsOf",
+  "openEffect",
+  "putBack",
+  "remembered",
+  "saved",
+  "setEffects",
+  "targets",
+  "targetsOf"
+ ],
+ "/ext/effects/panel.js": [
+  "mount",
+  "render"
+ ],
+ "/ext/emergency-downsize/downsize.js": [
+  "downsize"
+ ],
+ "/ext/emergency-downsize/index.js": [
+  "activate"
+ ],
+ "/ext/emergency-downsize/picture-size.js": [
+  "isDense",
+  "pixelsOf",
+  "strayAt",
+  "targetOf"
+ ],
+ "/ext/extension-sharing/index.js": [
+  "activate"
+ ],
+ "/ext/find-font/index.js": [
+  "activate"
+ ],
+ "/ext/find-replace/index.js": [
+  "activate"
+ ],
+ "/ext/format-ai/ai-file.js": [
+  "LineReader",
+  "ascii85",
+  "decodeText",
+  "findObjects",
+  "nativeParts",
+  "unpack",
+  "words"
+ ],
+ "/ext/format-ai/ai-own.js": [
+  "deflate",
+  "hashParts",
+  "inflate",
+  "options",
+  "ownDocument",
+  "ownPart",
+  "ownText"
+ ],
+ "/ext/format-ai/ai-save.js": [
+  "AI_FORM",
+  "aiPayload"
+ ],
+ "/ext/format-ai/ai-text.js": [
+  "TextDocument",
+  "fontNamed",
+  "liveText",
+  "parseTextDocument"
+ ],
+ "/ext/format-ai/export-ai.js": [
+  "DIALECT",
+  "DIALECTS",
+  "cp1252",
+  "num",
+  "pathStart",
+  "psBytes",
+  "psText",
+  "segmentLengths",
+  "writeNative"
+ ],
+ "/ext/format-ai/import-ai.js": [
+  "importAi"
+ ],
+ "/ext/format-ai/index.js": [
+  "activate"
+ ],
+ "/ext/format-dxf/dxf-file.js": [
+  "ACI",
+  "dxfPairs",
+  "isBinaryDxf",
+  "mtextPlain",
+  "nearestAci",
+  "parseDxf",
+  "plainText",
+  "pointsPerUnit",
+  "readDxf",
+  "splinePath",
+  "writeDxf"
+ ],
+ "/ext/format-dxf/index.js": [
+  "activate"
+ ],
+ "/ext/format-emf/emf-file.js": [
+  "isEmf",
+  "isPlaceableWmf",
+  "isWmf",
+  "readDib",
+  "readMetafile",
+  "writeEmf"
+ ],
+ "/ext/format-emf/index.js": [
+  "activate",
+  "emfOf"
+ ],
+ "/ext/format-eps/eps-file.js": [
+  "asEps",
+  "concat",
+  "decodeTiff",
+  "encodeTiff",
+  "epsInfo",
+  "epsParts",
+  "epsiPreview",
+  "findText",
+  "isDosEps",
+  "nativeData",
+  "wrapEps"
+ ],
+ "/ext/format-eps/index.js": [
+  "activate"
+ ],
+ "/ext/format-ico/index.js": [
+  "activate"
+ ],
+ "/ext/format-images/index.js": [
+  "activate"
+ ],
+ "/ext/format-pdf/import-pdf.js": [
+  "importPdf"
+ ],
+ "/ext/format-pdf/index.js": [
+  "activate"
+ ],
+ "/ext/format-pdf/pdf-export.js": [
+  "PRESETS",
+  "QUALITY_NAMES",
+  "exportPdfDialog",
+  "factsOf",
+  "forgetPictures",
+  "imageSizes",
+  "lightSheets",
+  "makePdf",
+  "measure",
+  "ppiOf",
+  "prepared",
+  "preparedFor",
+  "setSettings",
+  "settingsOf",
+  "sheetKey",
+  "sizeText"
+ ],
+ "/ext/format-png/index.js": [
+  "activate"
+ ],
+ "/ext/format-psd/index.js": [
+  "activate"
+ ],
+ "/ext/format-psd/psd-file.js": [
+  "BLEND_KEYS",
+  "isBlank",
+  "isPsd",
+  "mattePlanes",
+  "packBits",
+  "readPsd",
+  "rgbaPlanes",
+  "unpackBits",
+  "writePsd"
+ ],
+ "/ext/format-svg/import-svg.js": [
+  "importSvg"
+ ],
+ "/ext/format-svg/index.js": [
+  "activate"
+ ],
+ "/ext/get-extensions/index.js": [
+  "activate",
+  "newer",
+  "stateOf"
+ ],
+ "/ext/glyphs/index.js": [
+  "activate"
+ ],
+ "/ext/graphic-styles/index.js": [
+  "activate"
+ ],
+ "/ext/handouts/index.js": [
+  "activate",
+  "makeHandout"
+ ],
+ "/ext/info-panel/index.js": [
+  "activate"
+ ],
+ "/ext/kill-overspill/index.js": [
+  "activate",
+  "chainHooks"
+ ],
+ "/ext/kill-overspill/overspill.js": [
+  "areaWithout",
+  "fades",
+  "homesOf",
+  "overspill"
+ ],
+ "/ext/kill-overspill/tags.js": [
+  "tags"
+ ],
+ "/ext/laser-bed-finder/finder.js": [
+  "EDGES",
+  "edgeToEdge",
+  "moveWhile"
+ ],
+ "/ext/laser-bed-finder/index.js": [
+  "activate"
+ ],
+ "/ext/laser-colour-layers/index.js": [
+  "activate",
+  "reorder"
+ ],
+ "/ext/laser-colour-layers/layers.js": [
+  "KEY",
+  "PALETTE",
+  "assign",
+  "clean",
+  "cleanList",
+  "colourName",
+  "cutOf",
+  "dropSetup",
+  "edit",
+  "firstSetup",
+  "inLayer",
+  "lineOf",
+  "makeFirst",
+  "repaint",
+  "saveSetup",
+  "setMode",
+  "setupOf",
+  "setups",
+  "sorter",
+  "sources",
+  "stateOf",
+  "useSetup"
+ ],
+ "/ext/laser-colour-layers/panel.js": [
+  "changed",
+  "menu",
+  "mount",
+  "otherColours",
+  "render",
+  "reorder",
+  "saveAs",
+  "unmount"
+ ],
+ "/ext/laser-connection/grbl.js": [
+  "grbl"
+ ],
+ "/ext/laser-connection/index.js": [
+  "activate",
+  "addLanguage",
+  "addPort",
+  "comPorts",
+  "connect",
+  "connectMachine",
+  "disconnect",
+  "languages",
+  "laser",
+  "lookForPorts",
+  "onLaser",
+  "ports"
+ ],
+ "/ext/laser-duplicates/index.js": [
+  "activate"
+ ],
+ "/ext/laser-fill/index.js": [
+  "activate"
+ ],
+ "/ext/laser-gcode/gcode.js": [
+  "gcodeOf"
+ ],
+ "/ext/laser-gcode/index.js": [
+  "activate",
+  "gcodeOf"
+ ],
+ "/ext/laser-grid/index.js": [
+  "activate"
+ ],
+ "/ext/laser-image/index.js": [
+  "activate"
+ ],
+ "/ext/laser-job/index.js": [
+  "activate"
+ ],
+ "/ext/laser-job/run.js": [
+  "count",
+  "frame",
+  "lines",
+  "runGcode"
+ ],
+ "/ext/laser-kerf/index.js": [
+  "activate"
+ ],
+ "/ext/laser-line/index.js": [
+  "activate"
+ ],
+ "/ext/laser-machine/index.js": [
+  "activate",
+  "currentMachine",
+  "machineList",
+  "setMachine",
+  "sheetToBed",
+  "useMachine"
+ ],
+ "/ext/laser-machine/machines.js": [
+  "currentMachine",
+  "dropMachine",
+  "machineList",
+  "newMachine",
+  "setMachine",
+  "sheetToBed",
+  "useMachine"
+ ],
+ "/ext/laser-material-test/index.js": [
+  "activate",
+  "materialTest"
+ ],
+ "/ext/laser-materials/index.js": [
+  "activate",
+  "addMaterial"
+ ],
+ "/ext/laser-offset-fill/index.js": [
+  "activate"
+ ],
+ "/ext/laser-order/index.js": [
+  "activate"
+ ],
+ "/ext/laser-preview/index.js": [
+  "activate"
+ ],
+ "/ext/laser-real-size/index.js": [
+  "activate"
+ ],
+ "/ext/laser-shape-settings/index.js": [
+  "activate"
+ ],
+ "/ext/laser-simulator/index.js": [
+  "activate",
+  "board"
+ ],
+ "/ext/laser-tabs/index.js": [
+  "activate",
+  "hasTabs",
+  "tabbed"
+ ],
+ "/ext/laser-tabs/marks.js": [
+  "showMarks"
+ ],
+ "/ext/lasercutting/art.js": [
+  "TOLERANCE",
+  "boundsMm",
+  "colourOf",
+  "coloursIn",
+  "fromPaper",
+  "polysOf",
+  "shapesOf",
+  "toPaper"
+ ],
+ "/ext/lasercutting/form.js": [
+  "control",
+  "form",
+  "make",
+  "show"
+ ],
+ "/ext/lasercutting/index.js": [
+  "activate",
+  "boundsMm",
+  "colourOf",
+  "coloursIn",
+  "fromPaper",
+  "polysOf",
+  "shapesOf",
+  "toPaper"
+ ],
+ "/ext/lasercutting/job.js": [
+  "boundsOf",
+  "buildJob",
+  "home",
+  "measure",
+  "moves",
+  "placer",
+  "timeText"
+ ],
+ "/ext/lasercutting/library.js": [
+  "KEY",
+  "PT",
+  "SHAPE",
+  "addField",
+  "addMachineField",
+  "addMachines",
+  "addMode",
+  "addOutput",
+  "addPurpose",
+  "addQuickAction",
+  "addSorter",
+  "addSource",
+  "addStage",
+  "allFields",
+  "bedOf",
+  "cleanCut",
+  "cleanValue",
+  "cutFields",
+  "cutModes",
+  "defaultsOf",
+  "fieldsFor",
+  "isLaser",
+  "load",
+  "machineFields",
+  "machineNow",
+  "machines",
+  "outputs",
+  "plainName",
+  "primaryBoard",
+  "purposes",
+  "quickActions",
+  "resolveCut",
+  "sorterNow",
+  "sorters",
+  "sources",
+  "stages",
+  "store",
+  "useSource"
+ ],
+ "/ext/links/index.js": [
+  "activate"
+ ],
+ "/ext/map-edges/edges.js": [
+  "bubble",
+  "chance",
+  "darker",
+  "outlines",
+  "ranked"
+ ],
+ "/ext/map-edges/index.js": [
+  "activate",
+  "settle"
+ ],
+ "/ext/map-export/index.js": [
+  "activate",
+  "exportMap"
+ ],
+ "/ext/map-export/uvtt.js": [
+  "sightOf",
+  "uvttOf"
+ ],
+ "/ext/map-labels/index.js": [
+  "activate",
+  "placeLabel"
+ ],
+ "/ext/map-stamps/custom.js": [
+  "DATA",
+  "add",
+  "asFile",
+  "bringIn",
+  "change",
+  "cleanStamps",
+  "customObjects",
+  "customOf",
+  "customs",
+  "exportStamps",
+  "fromFile",
+  "fromObjects",
+  "fromSelection",
+  "fromSvg",
+  "importStamps",
+  "keepLooks",
+  "nameOf",
+  "remove",
+  "sorted",
+  "thumbOf"
+ ],
+ "/ext/map-stamps/index.js": [
+  "activate",
+  "stampObjects"
+ ],
+ "/ext/map-stamps/stamps.js": [
+  "GROUPS",
+  "STAMPS",
+  "stampOf",
+  "tinted"
+ ],
+ "/ext/map-stamps/tiles.js": [
+  "CATEGORIES",
+  "OVER",
+  "TILE",
+  "across",
+  "anyTurn",
+  "edgeHooks",
+  "groundOf",
+  "isTile",
+  "layTiles",
+  "mark",
+  "quarter",
+  "roleOf",
+  "shaped",
+  "tileOf",
+  "tilesOn",
+  "under"
+ ],
+ "/ext/map-style/index.js": [
+  "activate"
+ ],
+ "/ext/map-style/style.js": [
+  "COMMON",
+  "KEY",
+  "MOST",
+  "clean",
+  "has",
+  "noteFor",
+  "toggle"
+ ],
+ "/ext/map-terrain/index.js": [
+  "activate",
+  "areaOfCells",
+  "lay",
+  "rub"
+ ],
+ "/ext/map-terrain/terrain.js": [
+  "KINDS",
+  "SETTINGS",
+  "cleanTerrain",
+  "outline",
+  "parts"
+ ],
+ "/ext/map-walls/index.js": [
+  "activate"
+ ],
+ "/ext/maps/controls.js": [
+  "controls"
+ ],
+ "/ext/maps/grid.js": [
+  "CELL",
+  "DEFAULT_GRID",
+  "KINDS",
+  "MOST",
+  "cellAt",
+  "centreOf",
+  "cleanGrid",
+  "cleanMaps",
+  "cornerNear",
+  "cornersOf",
+  "gridPath",
+  "sizeOf",
+  "snapLines",
+  "snapTo",
+  "squaresOf"
+ ],
+ "/ext/maps/index.js": [
+  "KEY",
+  "activate",
+  "convert",
+  "exportWith",
+  "gridNow",
+  "hideInExports",
+  "isGm",
+  "isMap",
+  "layerFor",
+  "release"
+ ],
+ "/ext/medium/index.js": [
+  "activate",
+  "addMedium",
+  "choose",
+  "leaveView",
+  "viewing"
+ ],
+ "/ext/mini-map/index.js": [
+  "activate"
+ ],
+ "/ext/mini-map/map.js": [
+  "frameOf",
+  "marker",
+  "sizeOf",
+  "within",
+  "worldOf"
+ ],
+ "/ext/navigator/index.js": [
+  "activate"
+ ],
+ "/ext/new-document/index.js": [
+  "PRESETS",
+  "activate",
+  "countText",
+  "makeDocument"
+ ],
+ "/ext/new-document/projects.js": [
+  "ago",
+  "brandPart",
+  "projectsPart"
+ ],
+ "/ext/opentype/index.js": [
+  "activate"
+ ],
+ "/ext/outline-spellcheck/index.js": [
+  "activate",
+  "spellHooks"
+ ],
+ "/ext/outline-spellcheck/letters.js": [
+  "assign",
+  "linesOf",
+  "lookalikes",
+  "piecesOf",
+  "readWords",
+  "seam",
+  "union",
+  "vote",
+  "wordsOf"
+ ],
+ "/ext/outline-spellcheck/reader.js": [
+  "checkOutlines",
+  "drawLetters",
+  "findLines"
+ ],
+ "/ext/page-layout/index.js": [
+  "activate"
+ ],
+ "/ext/page-layout/layout.js": [
+  "DIVIDE",
+  "addPage",
+  "applyParent",
+  "applyParentDialog",
+  "arranged",
+  "boardsShown",
+  "collectStrays",
+  "convertToArtboards",
+  "convertToPdf",
+  "currentSide",
+  "deletePage",
+  "documentSetup",
+  "duplicatePage",
+  "exportUnder",
+  "flattenedPages",
+  "movePage",
+  "onShownSide",
+  "pageNumbersDialog",
+  "parentArt",
+  "resetSides",
+  "sendSelection",
+  "showSide",
+  "sideOf",
+  "tidy"
+ ],
+ "/ext/page-layout/pages-panel.js": [
+  "mount",
+  "removeTabs",
+  "render",
+  "renderSides"
+ ],
+ "/ext/page-layout/tool.js": [
+  "describe",
+  "pagesTool"
+ ],
+ "/ext/page-list/index.js": [
+  "activate",
+  "listHooks"
+ ],
+ "/ext/page-numbers/index.js": [
+  "activate"
+ ],
+ "/ext/page-numbers/page-numbers-adopt.js": [
+  "findHandPlaced",
+  "inColoursOf",
+  "inFoundColours",
+  "readSelection",
+  "replaceHandPlaced",
+  "replacePlan",
+  "swapHandPlaced",
+  "useSelection"
+ ],
+ "/ext/page-numbers/page-numbers-dialog.js": [
+  "pageNumbersDialog",
+  "parseColour"
+ ],
+ "/ext/page-numbers/page-numbers.js": [
+  "canvasNumbers",
+  "missingFonts",
+  "numberBox",
+  "numberGesture",
+  "numberHooks",
+  "numberMarks",
+  "numbersAsArt",
+  "numbersOn",
+  "numbersOver",
+  "numbersReady",
+  "ownWords",
+  "pageName",
+  "placeMarkup",
+  "placeNumber",
+  "placesOf",
+  "roundRect",
+  "setNumber",
+  "setOwn",
+  "setPageNumber",
+  "sideOn",
+  "styleFor"
+ ],
+ "/ext/page-previews/index.js": [
+  "activate"
+ ],
+ "/ext/paste-in-place/index.js": [
+  "activate"
+ ],
+ "/ext/patterns/index.js": [
+  "activate"
+ ],
+ "/ext/patterns/pattern-core.js": [
+  "KINDS",
+  "cellOf",
+  "cleanFill",
+  "cleanPattern",
+  "freeHex",
+  "lattice",
+  "mainColor",
+  "regionIn",
+  "tilesOver"
+ ],
+ "/ext/preflight/index.js": [
+  "activate"
+ ],
+ "/ext/preflight/preflight.js": [
+  "inspect",
+  "mount",
+  "renderPreflight"
+ ],
+ "/ext/print-pages/index.js": [
+  "activate"
+ ],
+ "/ext/print-pages/layout.js": [
+  "DIVIDE",
+  "addPage",
+  "applyParent",
+  "applyParentDialog",
+  "arranged",
+  "boardsShown",
+  "canMoveToOverflow",
+  "canSelectOffPages",
+  "collectStrays",
+  "convertToArtboards",
+  "convertToPdf",
+  "currentSide",
+  "deletePage",
+  "documentSetup",
+  "duplicatePage",
+  "exportUnder",
+  "flattenedPages",
+  "movePage",
+  "moveToOverflow",
+  "offPages",
+  "onShownSide",
+  "pageNumbersDialog",
+  "parentArt",
+  "resetSides",
+  "restoreSides",
+  "selectOffPages",
+  "sendSelection",
+  "showSide",
+  "sideOf",
+  "sidesState",
+  "spreadGap",
+  "tidy"
+ ],
+ "/ext/print-pages/pages-panel.js": [
+  "mount",
+  "removeTabs",
+  "render",
+  "renderSides"
+ ],
+ "/ext/print-pages/tool.js": [
+  "describe",
+  "pagesTool"
+ ],
+ "/ext/pull-to-resize/index.js": [
+  "activate",
+  "layoutFor",
+  "pageAt"
+ ],
+ "/ext/rasterize/index.js": [
+  "activate"
+ ],
+ "/ext/recolor/index.js": [
+  "activate"
+ ],
+ "/ext/recolor/recolor-core.js": [
+  "balanceInk",
+  "balanceRgb",
+  "colorsOf",
+  "distance",
+  "grayHex",
+  "hexOf",
+  "invertHex",
+  "isHex",
+  "lightness",
+  "mapPaint",
+  "mappedLook",
+  "reduce",
+  "rgbOf",
+  "shuffle"
+ ],
+ "/ext/role-play/controls.js": [
+  "controls"
+ ],
+ "/ext/role-play/grid.js": [
+  "CELL",
+  "DEFAULT_GRID",
+  "KINDS",
+  "MOST",
+  "cellAt",
+  "centreOf",
+  "cleanGrid",
+  "cleanMaps",
+  "cornerNear",
+  "cornersOf",
+  "gridPath",
+  "loopsOf",
+  "sizeOf",
+  "snapLines",
+  "snapTo",
+  "squaresOf"
+ ],
+ "/ext/role-play/index.js": [
+  "KEY",
+  "activate",
+  "convert",
+  "exportWith",
+  "gridNow",
+  "hideInExports",
+  "isGm",
+  "isMap",
+  "layerFor",
+  "release"
+ ],
+ "/ext/rulers-guides/index.js": [
+  "activate",
+  "cleanGuides",
+  "cleanOrigins"
+ ],
+ "/ext/search/find.js": [
+  "find",
+  "score"
+ ],
+ "/ext/search/index.js": [
+  "activate"
+ ],
+ "/ext/search/known-by.js": [
+  "known"
+ ],
+ "/ext/select-menu/index.js": [
+  "activate"
+ ],
+ "/ext/separations/index.js": [
+  "activate"
+ ],
+ "/ext/separations/plates.js": [
+  "INKS",
+  "allShown",
+  "filterMarkup",
+  "plateHex",
+  "proxyHex",
+  "proxyRules"
+ ],
+ "/ext/shrink-originals/index.js": [
+  "activate",
+  "chainHooks"
+ ],
+ "/ext/shrink-originals/oversized.js": [
+  "isWorth",
+  "planFor",
+  "sizeText",
+  "usesOf"
+ ],
+ "/ext/shrink-originals/resize.js": [
+  "QUALITY",
+  "find",
+  "forget",
+  "replace"
+ ],
+ "/ext/simplify/index.js": [
+  "activate"
+ ],
+ "/ext/simplify/simplify-geometry.js": [
+  "averageOf",
+  "averaged",
+  "deviation",
+  "fitCurve",
+  "insideAngle",
+  "pointOn",
+  "rdp",
+  "sampleRun",
+  "simplifyNodes",
+  "smoothStretch"
+ ],
+ "/ext/simultaneous-view/carry.js": [
+  "narrower",
+  "wider"
+ ],
+ "/ext/simultaneous-view/follow.js": [
+  "look",
+  "start",
+  "stop"
+ ],
+ "/ext/simultaneous-view/index.js": [
+  "activate"
+ ],
+ "/ext/solid-background/index.js": [
+  "activate",
+  "chainHooks"
+ ],
+ "/ext/solid-background/solid.js": [
+  "boxesOf",
+  "cleanSolid",
+  "colorOf",
+  "hexOf",
+  "paintsOn",
+  "withColor"
+ ],
+ "/ext/speed-diagnostic/diagnose.js": [
+  "FEW",
+  "LONG",
+  "SLOW",
+  "WAIT",
+  "byPlace",
+  "causes",
+  "inCode",
+  "isSlow",
+  "middle",
+  "placeOf"
+ ],
+ "/ext/speed-diagnostic/index.js": [
+  "activate",
+  "debug",
+  "report"
+ ],
+ "/ext/speed-diagnostic/test-drawing.js": [
+  "testDrawing"
+ ],
+ "/ext/speed-diagnostic/watch.js": [
+  "watch"
+ ],
+ "/ext/spelling/index.js": [
+  "activate",
+  "spellHooks",
+  "userWords"
+ ],
+ "/ext/spelling/words.js": [
+  "placesOf",
+  "wordsIn"
+ ],
+ "/ext/summer-theme/index.js": [
+  "activate"
+ ],
+ "/ext/super-saver/index.js": [
+  "activate"
+ ],
+ "/ext/symbols-panel/index.js": [
+  "activate"
+ ],
+ "/ext/tabs/index.js": [
+  "activate"
+ ],
+ "/ext/text-boxes/index.js": [
+  "activate"
+ ],
+ "/ext/text-boxes/lines.js": [
+  "alignmentOf",
+  "leadingOf",
+  "paragraphOf",
+  "readsOn"
+ ],
+ "/ext/text-wrap/index.js": [
+  "activate"
+ ],
+ "/ext/themes/index.js": [
+  "activate",
+  "addTheme",
+  "currentTheme",
+  "listThemes",
+  "useTheme"
+ ],
+ "/ext/themes/library.js": [
+  "addLibrary",
+  "openThemesLibrary"
+ ],
+ "/ext/themes/own.js": [
+  "copyTheme",
+  "deleteTheme",
+  "editTheme",
+  "loadOwn",
+  "newTheme"
+ ],
+ "/ext/themes/patterns.js": [
+  "PATTERNS",
+  "SIZE",
+  "numbers",
+  "patternUrl",
+  "shownSize",
+  "takeDrawn",
+  "tilesOf"
+ ],
+ "/ext/themes/recolour.js": [
+  "declarations",
+  "fromLab",
+  "mapper",
+  "parseColour",
+  "recolourRule",
+  "toLab"
+ ],
+ "/ext/themes/skin.js": [
+  "GLOW",
+  "MORE",
+  "START",
+  "cleanLook",
+  "contrast",
+  "fullColours",
+  "isLight",
+  "paletteOf",
+  "skinCss",
+  "stripeOf"
+ ],
+ "/ext/themes/sky.js": [
+  "field",
+  "tint"
+ ],
+ "/ext/threaded-text/index.js": [
+  "activate"
+ ],
+ "/ext/token-maker/index.js": [
+  "activate",
+  "tokenOf"
+ ],
+ "/ext/transform-each/index.js": [
+  "activate"
+ ],
+ "/ext/type-styles/index.js": [
+  "activate"
+ ],
+ "/ext/updates/index.js": [
+  "activate"
+ ],
+ "/ext/variables/data.js": [
+  "KINDS",
+  "KIND_NAMES",
+  "applySet",
+  "boundObject",
+  "capture",
+  "cleanDatasets",
+  "cleanFrame",
+  "cleanVariables",
+  "column",
+  "fitPicture",
+  "fits",
+  "freeName",
+  "fromRows",
+  "objectsById",
+  "parseCSV",
+  "pictureValues",
+  "resolvePath",
+  "retext",
+  "toCSV",
+  "toRows",
+  "visibleOf"
+ ],
+ "/ext/variables/index.js": [
+  "activate"
+ ],
+ "/ext/variables/panel.js": [
+  "applyDataSet",
+  "captureDataSet",
+  "dataSetFiles",
+  "datasetsOf",
+  "deleteDataSet",
+  "deleteVariable",
+  "exportCsv",
+  "exportDataSets",
+  "forgetPictures",
+  "importDataSets",
+  "loadPictures",
+  "makeDynamic",
+  "mount",
+  "newVariable",
+  "nextDataSet",
+  "panelMenu",
+  "previousDataSet",
+  "renameDataSet",
+  "render",
+  "selectBound",
+  "unbind",
+  "unmountAll",
+  "updateDataSet",
+  "variableOptions",
+  "variablesOf"
+ ],
+ "/ext/versions/index.js": [
+  "activate"
+ ],
+ "/ext/voice-calls/downsample.js": [
+  "Downsampler"
+ ],
+ "/ext/voice-calls/index.js": [
+  "activate",
+  "debug"
+ ],
+ "/ext/voice-calls/live.js": [
+  "Dictation",
+  "WHOLE",
+  "joined"
+ ],
+ "/ext/voice-calls/menu.js": [
+  "voiceMenu"
+ ],
+ "/ext/voice-calls/recorder.js": [
+  "openMic"
+ ],
+ "/ext/voice-calls/speech.js": [
+  "SPEEDS",
+  "currentVoice",
+  "debug",
+  "defaultVoice",
+  "getChoice",
+  "isSpeaking",
+  "sentences",
+  "setChoice",
+  "speak",
+  "spoken",
+  "stopSpeaking",
+  "voices",
+  "warm"
+ ],
+ "/ext/voice-calls/vad.js": [
+  "BargeIn",
+  "Detector",
+  "FRAME",
+  "RATE",
+  "wavOf"
+ ],
+ "/ext/voice-calls/words.js": [
+  "defaultVoice",
+  "sentences",
+  "spoken"
+ ],
+ "/ext/web-layout/bar.js": [
+  "mountBar"
+ ],
+ "/ext/web-layout/carry.js": [
+  "narrower",
+  "wider"
+ ],
+ "/ext/web-layout/css.js": [
+  "listing",
+  "num",
+  "px",
+  "stylesheet"
+ ],
+ "/ext/web-layout/fit.js": [
+  "inside",
+  "nest",
+  "onFoot",
+  "pinOf",
+  "refit",
+  "typeSize"
+ ],
+ "/ext/web-layout/follow.js": [
+  "look",
+  "start",
+  "stop"
+ ],
+ "/ext/web-layout/index.js": [
+  "activate"
+ ],
+ "/ext/web-layout/isolate.js": [
+  "isolateButtons"
+ ],
+ "/ext/web-layout/layout.js": [
+  "GAP",
+  "KEY",
+  "SIZES",
+  "addSize",
+  "apply",
+  "arrange",
+  "backdrop",
+  "band",
+  "boardOf",
+  "boardsShown",
+  "bring",
+  "canCopy",
+  "canLink",
+  "canSelectTwins",
+  "clean",
+  "cleanWeb",
+  "convert",
+  "copySize",
+  "copyToSizes",
+  "deleteSize",
+  "editPresets",
+  "fitted",
+  "grow",
+  "heightFor",
+  "isPage",
+  "isWeb",
+  "isolate",
+  "isolated",
+  "link",
+  "live",
+  "makeSizes",
+  "nameFor",
+  "picked",
+  "presets",
+  "release",
+  "screenOf",
+  "selectTwins",
+  "setPicked",
+  "setSize",
+  "setWidth",
+  "show",
+  "shows",
+  "sizeName",
+  "tree",
+  "twinsOf",
+  "unitsOn",
+  "view"
+ ],
+ "/ext/web-layout/page.js": [
+  "cssOf",
+  "exportFiles",
+  "measured",
+  "readPage"
+ ],
+ "/ext/web-layout/read.js": [
+  "KINDS",
+  "KIND_NAME",
+  "colour",
+  "elementsOf",
+  "firstOf",
+  "gradientCss",
+  "guess",
+  "keyOf",
+  "look",
+  "typeBox",
+  "webOf",
+  "weightOf"
+ ],
+ "/ext/web-layout/sections.js": [
+  "addSections"
+ ],
+ "/ext/web-layout/shape.js": [
+  "boxShape",
+  "resizeBox"
+ ],
+ "/ext/web-layout/sync.js": [
+  "ensureKeys",
+  "linkKey",
+  "outline",
+  "reshape",
+  "setWeb",
+  "settled",
+  "sync"
+ ],
+ "/ext/write-extensions/index.js": [
+  "activate"
+ ],
+ "/js/ai-file.js": [
+  "LineReader",
+  "ascii85",
+  "decodeText",
+  "nativeParts",
+  "unpack",
+  "words"
+ ],
+ "/js/ai-own.js": [
+  "deflate",
+  "hashParts",
+  "inflate",
+  "options",
+  "ownDocument",
+  "ownPart",
+  "ownText"
+ ],
+ "/js/ai-save.js": [
+  "AI_FORM",
+  "aiPayload"
+ ],
+ "/js/ai-text.js": [
+  "TextDocument",
+  "fontNamed",
+  "liveText",
+  "parseTextDocument"
+ ],
+ "/js/appearance.js": [
+  "currentGradient",
+  "currentStyle",
+  "defaultColors",
+  "editStops",
+  "flat",
+  "followSelection",
+  "gradientColor",
+  "noneColor",
+  "paintSwatch",
+  "pickStop",
+  "pickedLook",
+  "ramp",
+  "setFade",
+  "setGradientAngle",
+  "setPaint",
+  "setStyle",
+  "setStyleCommitted",
+  "solidColor",
+  "stopAt",
+  "swapColors",
+  "toGradient",
+  "toggleWell"
+ ],
+ "/js/arrange-panels.js": [
+  "alignsToArtboard",
+  "bindOpacity",
+  "mountAlign",
+  "mountPathfinder",
+  "mountTransparency",
+  "opacitySlider",
+  "setAlignTo"
+ ],
+ "/js/artboards-panel.js": [
+  "renderArtboards"
+ ],
+ "/js/artboards.js": [
+  "activateBoard",
+  "addBoard",
+  "artOn",
+  "boardAt",
+  "copyBoard",
+  "deleteBoard",
+  "duplicateBoard",
+  "stepBoard"
+ ],
+ "/js/asset-export.js": [
+  "FORMAT_NAMES",
+  "assetFiles",
+  "assetSVG",
+  "bindAssets",
+  "collectAssets",
+  "exportAssets",
+  "pixelSize",
+  "renderAssets"
+ ],
+ "/js/blend.js": [
+  "DEFAULT_BLEND",
+  "blendOf",
+  "blendSteps",
+  "blendable"
+ ],
+ "/js/boards.js": [
+  "PAGES_MARK",
+  "PAGE_MARK",
+  "STYLE_NAMES",
+  "addPageNumber",
+  "allModes",
+  "artOf",
+  "boardTitle",
+  "boardsChanged",
+  "boardsShown",
+  "dragEnded",
+  "forget",
+  "formatNumber",
+  "goTo",
+  "homeOf",
+  "isLeft",
+  "labels",
+  "letters",
+  "marked",
+  "mediumChanged",
+  "modeOf",
+  "modeStates",
+  "numberText",
+  "numbering",
+  "onLeft",
+  "onShownSide",
+  "overflowOf",
+  "ownWords",
+  "pageName",
+  "pagesInRange",
+  "pagesOf",
+  "parentsOf",
+  "placement",
+  "printable",
+  "resetModes",
+  "restoreModeStates",
+  "sectionDialog",
+  "setOwn",
+  "setPageNumber",
+  "sheetSVG",
+  "sheetsOf",
+  "sideOn",
+  "styleFor",
+  "switchMode",
+  "units"
+ ],
+ "/js/brand.js": [
+  "CHAIN_EXT",
+  "DOC_TYPE",
+  "EXT",
+  "EXTS",
+  "ID",
+  "IDS",
+  "MARK",
+  "MARKS",
+  "MCP",
+  "NAME",
+  "PACK_EXT",
+  "fillBrand"
+ ],
+ "/js/claude-tools.js": [
+  "TOOLS",
+  "agentNames",
+  "commandKind",
+  "contextNote",
+  "forgetNames",
+  "kindOf",
+  "labelOf",
+  "runBehind",
+  "runTool",
+  "scriptsRunning",
+  "setModeLine",
+  "stopScripts",
+  "toolDefinitions"
+ ],
+ "/js/claude.js": [
+  "GUIDE",
+  "addBoxButton",
+  "askAgent",
+  "draftPrompt",
+  "flash",
+  "givenPicture",
+  "mcpTools",
+  "onCall",
+  "onCancel",
+  "onChat",
+  "picked",
+  "toggleBackdoor"
+ ],
+ "/js/color-panel.js": [
+  "MODE_NAMES",
+  "chooseColorMode",
+  "colorMenu",
+  "colorModeNow",
+  "complementColor",
+  "invertColor",
+  "mountColor"
+ ],
+ "/js/commands.js": [
+  "beforeClosing",
+  "closingWindow",
+  "commandIds",
+  "compressWhen",
+  "copied",
+  "isTyping",
+  "noneOpen",
+  "nudge",
+  "onPaste",
+  "onRun",
+  "openBytes",
+  "placeBytes",
+  "run",
+  "saveFirst",
+  "saveManyWith",
+  "saveOptions",
+  "undoesItself",
+  "whenNoneOpen",
+  "writeOwn"
+ ],
+ "/js/dialog.js": [
+  "answerMain",
+  "ask",
+  "choose",
+  "confirm",
+  "notify",
+  "onAsk",
+  "replay",
+  "tell"
+ ],
+ "/js/doc.js": [
+  "ART_CORNERS",
+  "BLENDS",
+  "CAPS",
+  "DEFAULT_STYLE",
+  "EXPORT_FORMATS",
+  "FORMAT",
+  "GRAPH_KINDS",
+  "JOINS",
+  "LAYER_COLORS",
+  "NUMBER_SIDES",
+  "NUMBER_STYLES",
+  "PDF_QUALITY",
+  "SCALE",
+  "STROKE_ALIGNS",
+  "STYLE_KEYS",
+  "VERSION",
+  "activeBoard",
+  "activeLayer",
+  "addAsset",
+  "assets",
+  "boardNumber",
+  "cleanSwatches",
+  "cloneObjects",
+  "eachObject",
+  "findObject",
+  "freshColor",
+  "groupLooks",
+  "groupTree",
+  "isArt",
+  "isEditable",
+  "isLive",
+  "keepLayerColors",
+  "layerColor",
+  "newBoard",
+  "newDocument",
+  "newLayer",
+  "newPath",
+  "numberStyle",
+  "pageNumberSetup",
+  "parseDocument",
+  "pdfExport",
+  "pdfSetup",
+  "pictureBatches",
+  "pictureRefs",
+  "recleanExt",
+  "serialize",
+  "serializeParts",
+  "styleOf",
+  "takePictures",
+  "uid"
+ ],
+ "/js/dock.js": [
+  "allCollapsed",
+  "bindDock",
+  "closePanel",
+  "collapseAll",
+  "dockBox",
+  "floatPanel",
+  "isOpen",
+  "layout",
+  "onPanel",
+  "openPanels",
+  "panelIcon",
+  "panelName",
+  "referencePoint",
+  "refreshDock",
+  "renderExtensionPanels",
+  "setCollapsed",
+  "setPanelMenu",
+  "setPropertiesShown",
+  "setReferencePoint",
+  "setViewPanels",
+  "showForType",
+  "showMenus",
+  "showPanel",
+  "togglePanel"
+ ],
+ "/js/editor.js": [
+  "behindScreen",
+  "boundsOf",
+  "canRedo",
+  "canUndo",
+  "changed",
+  "checkpoint",
+  "confirmDiscard",
+  "drawingLayer",
+  "dropChanges",
+  "ed",
+  "expandUnits",
+  "exportSession",
+  "flash",
+  "flushChanges",
+  "foldRun",
+  "historyMark",
+  "historyMemo",
+  "importSession",
+  "inIsolation",
+  "insertObjects",
+  "insideClip",
+  "isKeyObject",
+  "isolate",
+  "isolationPath",
+  "keyObjects",
+  "markOf",
+  "markSaved",
+  "markUnsaved",
+  "noteTurn",
+  "onChange",
+  "onTypeBounds",
+  "openDocuments",
+  "pruneSelection",
+  "redo",
+  "remark",
+  "seen",
+  "select",
+  "selectedObjects",
+  "selectedUnits",
+  "selectionBounds",
+  "setAuthor",
+  "setBehind",
+  "setDocument",
+  "setKeyObject",
+  "setLimiter",
+  "setParkedDocuments",
+  "setTurner",
+  "squashFrom",
+  "squashHistory",
+  "undo",
+  "undoClash",
+  "unitOf",
+  "unitRuns"
+ ],
+ "/js/envelope.js": [
+  "GUIDE",
+  "KINDS",
+  "MESH_DEFAULT",
+  "WARPS",
+  "WARP_DEFAULT",
+  "cleanEnvelope",
+  "distortObject",
+  "distortTree",
+  "distorted",
+  "editing",
+  "envelopeAround",
+  "envelopeBounds",
+  "envelopeOf",
+  "guideNodes",
+  "guideOf",
+  "hiddenByEnvelope",
+  "isGuide",
+  "looksLikeGuide",
+  "mapperOf",
+  "meshFrom",
+  "outlineBounds",
+  "outlineD",
+  "outlineLines",
+  "partsOf",
+  "setPreview",
+  "splitEnvelopes"
+ ],
+ "/js/export-ai.js": [
+  "DIALECT",
+  "DIALECTS",
+  "cp1252",
+  "num",
+  "pathStart",
+  "psBytes",
+  "psText",
+  "segmentLengths",
+  "writeNative"
+ ],
+ "/js/extensions-library.js": [
+  "backToOriginal",
+  "isCore",
+  "openLibrary",
+  "setsOf"
+ ],
+ "/js/extensions.js": [
+  "API_VERSION",
+  "apiMembers",
+  "extensionStatus",
+  "extensionsStarted",
+  "loadExtensions",
+  "stopExtension"
+ ],
+ "/js/fields.js": [
+  "$",
+  "bindNumber",
+  "esc",
+  "icon16",
+  "idOf",
+  "part",
+  "round",
+  "setField",
+  "showing"
+ ],
+ "/js/font-menu.js": [
+  "fontMenu"
+ ],
+ "/js/fonts.js": [
+  "firstFont",
+  "fontByPostScript",
+  "fontFamilies",
+  "fontStyles",
+  "fontsFor",
+  "getFont",
+  "matchFont",
+  "postScriptNameOf"
+ ],
+ "/js/formats.js": [
+  "POSTSCRIPT",
+  "baseName",
+  "boardField",
+  "boardsFor",
+  "dialogFormats",
+  "docName",
+  "exportBoards",
+  "exportFormats",
+  "exporting",
+  "extOf",
+  "formatOf",
+  "openHook",
+  "openerFor",
+  "ownIn",
+  "readFormat",
+  "readWith",
+  "readersFor",
+  "saveFormatFor",
+  "saveFormats"
+ ],
+ "/js/geometry.js": [
+  "IDENTITY",
+  "KAPPA",
+  "applyMatrix",
+  "bounds",
+  "curvatureHandles",
+  "curvatureWindow",
+  "ellipseNodes",
+  "flatten",
+  "geometryOf",
+  "inRect",
+  "insertNodeAfter",
+  "intersectsRect",
+  "invert",
+  "isPoint",
+  "isSmooth",
+  "isStraight",
+  "mapNodes",
+  "matrixOf",
+  "multiply",
+  "nextIndex",
+  "node",
+  "offsetNode",
+  "pathData",
+  "pointAt",
+  "pointDots",
+  "pointInPolygon",
+  "prevIndex",
+  "rectNodes",
+  "reflectAbout",
+  "removeNode",
+  "removeNodesAt",
+  "reshapeSegment",
+  "reverseNodes",
+  "rotateAbout",
+  "scaleAbout",
+  "segments",
+  "setSubpaths",
+  "showPoint",
+  "snap45",
+  "splitSegment",
+  "subAt",
+  "subpaths",
+  "transformNow",
+  "transformObject",
+  "translate",
+  "unionBounds"
+ ],
+ "/js/gradient-panel.js": [
+  "mountGradient"
+ ],
+ "/js/graphs.js": [
+  "FRAME",
+  "SAMPLE",
+  "buildGraph",
+  "cellsToText",
+  "parseCells"
+ ],
+ "/js/halt.js": [
+  "Halted",
+  "agentWork",
+  "atWork",
+  "checkHalt",
+  "gate",
+  "guarded",
+  "halt",
+  "halting",
+  "onPause",
+  "onWork",
+  "ownDone",
+  "paused",
+  "setBusy",
+  "setPaused",
+  "stepGate",
+  "stopCount",
+  "stopSteps",
+  "stuck",
+  "wake",
+  "whilePaused"
+ ],
+ "/js/history.js": [
+  "carry",
+  "changeOf",
+  "idOf"
+ ],
+ "/js/hit.js": [
+  "idUnder",
+  "seeThrough"
+ ],
+ "/js/house-style.js": [
+  "changesTo",
+  "houseSheet",
+  "housed",
+  "housedOne"
+ ],
+ "/js/import-ai.js": [
+  "importAi"
+ ],
+ "/js/import-pdf.js": [
+  "blobUrl",
+  "importPdf"
+ ],
+ "/js/import-svg.js": [
+  "importSvg"
+ ],
+ "/js/ink.js": [
+  "claimInk",
+  "colorsIn",
+  "hasInk",
+  "hexToInk",
+  "inkOf",
+  "inkToHex",
+  "inksFor",
+  "mergeInks",
+  "plainHex",
+  "pruneInks",
+  "recolor",
+  "registerInk",
+  "roundInk",
+  "spareHex"
+ ],
+ "/js/layer-order.js": [
+  "layerBeside",
+  "moveObjects"
+ ],
+ "/js/layer-thumbs.js": [
+  "freshThumbs",
+  "showThumbs"
+ ],
+ "/js/layers-panel.js": [
+  "addLayer",
+  "bindLayers",
+  "collapsed",
+  "colorLayer",
+  "deleteLayer",
+  "layerSplit",
+  "opened",
+  "renderLayers"
+ ],
+ "/js/library-parts.js": [
+  "GROUNDWORK",
+  "PARTS",
+  "backWith",
+  "moddedParts",
+  "partOf"
+ ],
+ "/js/library-state.js": [
+  "agentOff",
+  "commandOff",
+  "isOff",
+  "moddedNow",
+  "onOff",
+  "panelOff",
+  "partOfCommand",
+  "readModded",
+  "setOff",
+  "toolOff"
+ ],
+ "/js/library.js": [
+  "el",
+  "makeCard",
+  "openWindow",
+  "words"
+ ],
+ "/js/link-words.js": [
+  "placeOf",
+  "placesIn"
+ ],
+ "/js/loading.js": [
+  "Cancelled",
+  "begin",
+  "breathe",
+  "busy",
+  "cancel",
+  "check",
+  "end",
+  "expect",
+  "frame",
+  "history",
+  "measure",
+  "noCancel",
+  "onIdle",
+  "putDown",
+  "quiet",
+  "show",
+  "step",
+  "stop",
+  "wasPutDown",
+  "what"
+ ],
+ "/js/markup.js": [
+  "artClipsOf",
+  "artMarkup",
+  "clipDef",
+  "clipOf",
+  "clippedMarkup",
+  "exportArt",
+  "exportReady",
+  "extensionArt",
+  "groupAttrs",
+  "groupWrap",
+  "isGradient",
+  "leftOut",
+  "maskDef",
+  "masksOf",
+  "objectMarkup",
+  "onlyDef",
+  "setOverlay",
+  "setUnderlay",
+  "shapedObject",
+  "toSVG",
+  "treeMarkup",
+  "withImages"
+ ],
+ "/js/memory.js": [
+  "limit",
+  "room",
+  "sweep",
+  "sweepWhenQuiet",
+  "swept",
+  "tight",
+  "used",
+  "whenTight"
+ ],
+ "/js/menus.js": [
+  "menuFollowsDocument",
+  "menuPath",
+  "menuTree",
+  "refreshMenu"
+ ],
+ "/js/mesh.js": [
+  "addColumn",
+  "addRow",
+  "isColour",
+  "locate",
+  "meshLines",
+  "meshMarkup",
+  "newMesh",
+  "pointAt",
+  "removeLines"
+ ],
+ "/js/modes.js": [
+  "bindModes",
+  "cycleDrawMode",
+  "cycleScreenMode",
+  "renderModes",
+  "setDrawMode",
+  "setScreenMode",
+  "togglePanels"
+ ],
+ "/js/obstacles.js": [
+  "extentIn",
+  "freeSpans"
+ ],
+ "/js/ot-features.js": [
+  "OT_TAGS",
+  "cleanFeatures",
+  "featuresOf",
+  "substitute"
+ ],
+ "/js/overlay-ink.js": [
+  "inkOverlay"
+ ],
+ "/js/packed.js": [
+  "isPacked",
+  "unpacked"
+ ],
+ "/js/page-links.js": [
+  "follow",
+  "leaves",
+  "linkHooks",
+  "linkPlaces",
+  "linkTo",
+  "nameHooks"
+ ],
+ "/js/page-numbers-adopt.js": [
+  "findHandPlaced",
+  "readSelection",
+  "replaceHandPlaced",
+  "replacePlan",
+  "useSelection"
+ ],
+ "/js/page-numbers-dialog.js": [
+  "pageNumbersDialog",
+  "parseColour"
+ ],
+ "/js/page-numbers.js": [
+  "canvasNumbers",
+  "missingFonts",
+  "numberBox",
+  "numberGesture",
+  "numberHooks",
+  "numberMarks",
+  "numbersAsArt",
+  "numbersOn",
+  "numbersReady",
+  "ownWords",
+  "pageName",
+  "placeMarkup",
+  "placeNumber",
+  "placesOf",
+  "roundRect",
+  "setNumber",
+  "setOwn",
+  "setPageNumber",
+  "sideOn",
+  "styleFor"
+ ],
+ "/js/page-text.js": [
+  "onPageText",
+  "pageTextKey"
+ ],
+ "/js/pages-panel.js": [
+  "goTo",
+  "popup"
+ ],
+ "/js/pages.js": [
+  "DIVIDE",
+  "PAGES_MARK",
+  "PAGE_MARK",
+  "STYLE_NAMES",
+  "addPage",
+  "addPageNumber",
+  "applyParent",
+  "applyParentDialog",
+  "artOf",
+  "boardTitle",
+  "boardsShown",
+  "collectStrays",
+  "convertToArtboards",
+  "convertToPdf",
+  "currentSide",
+  "deletePage",
+  "documentSetup",
+  "dragEnded",
+  "duplicatePage",
+  "flattenedPages",
+  "formatNumber",
+  "homeOf",
+  "isLeft",
+  "labels",
+  "movePage",
+  "numbering",
+  "onShownSide",
+  "overflowOf",
+  "pageNumbersDialog",
+  "pagesInRange",
+  "pagesOf",
+  "parentArt",
+  "parentsOf",
+  "placement",
+  "resetSides",
+  "sectionDialog",
+  "sendSelection",
+  "sheetSVG",
+  "sheetsOf",
+  "showSide",
+  "sideOf"
+ ],
+ "/js/panels.js": [
+  "bindPanels",
+  "defaultColors",
+  "gradientColor",
+  "noneColor",
+  "renderPanels",
+  "solidColor",
+  "swapColors",
+  "toggleWell"
+ ],
+ "/js/paths.js": [
+  "LIVE_PAINT",
+  "blob",
+  "buildShapes",
+  "erase",
+  "erasePaths",
+  "faceAt",
+  "fitCurve",
+  "join",
+  "joinScrub",
+  "knife",
+  "livePaint",
+  "offsetPath",
+  "outlineStroke",
+  "parsePathData",
+  "pathfinder",
+  "shapeFaces",
+  "smoothPaths",
+  "strokeShape"
+ ],
+ "/js/pause.js": [
+  "PAUSE",
+  "STOP_ALL",
+  "alsoGoing",
+  "filesDown",
+  "onReopen",
+  "onRest",
+  "onStopAll",
+  "pauseReady",
+  "pauseState",
+  "stopEverything",
+  "togglePause",
+  "untilResumed"
+ ],
+ "/js/pdf-export.js": [
+  "PRESETS",
+  "QUALITY_NAMES",
+  "exportPdfDialog",
+  "factsOf",
+  "imageSizes",
+  "lightSheets",
+  "makePdf",
+  "measure",
+  "ppiOf",
+  "prepared",
+  "preparedFor",
+  "setSettings",
+  "settingsOf",
+  "sheetKey",
+  "sizeText"
+ ],
+ "/js/plane.js": [
+  "onPlane",
+  "placeFor",
+  "planeBox",
+  "planeFull",
+  "setPlane",
+  "within"
+ ],
+ "/js/popup.js": [
+  "popup"
+ ],
+ "/js/preflight.js": [
+  "inspect",
+  "renderPreflight"
+ ],
+ "/js/prefs.js": [
+  "DEFAULTS",
+  "SIZE",
+  "SPACING",
+  "preferencesDialog",
+  "weightsOf"
+ ],
+ "/js/print-layout.js": [
+  "DEFAULTS",
+  "MARK_GAP",
+  "MARK_LENGTH",
+  "PAPERS",
+  "SCALINGS",
+  "cleanPrint",
+  "hasMarks",
+  "isTiling",
+  "layoutBoard",
+  "marksMarkup",
+  "paperFor",
+  "paperOf",
+  "printerPaper",
+  "standardPaper"
+ ],
+ "/js/print.js": [
+  "itemsOf",
+  "keepSettings",
+  "printDialog",
+  "printSheets",
+  "settingsOf",
+  "tilingOf",
+  "togglePrintTiling"
+ ],
+ "/js/properties.js": [
+  "bindProperties",
+  "closePopover",
+  "renderPopover",
+  "renderProperties",
+  "selectionKind"
+ ],
+ "/js/raster.js": [
+  "blobUrl",
+  "pngOf",
+  "svgImage"
+ ],
+ "/js/recent.js": [
+  "pickRecent"
+ ],
+ "/js/registry.js": [
+  "agentNotes",
+  "agentTools",
+  "artClips",
+  "away",
+  "canvasLayers",
+  "commands",
+  "contributions",
+  "docData",
+  "exportLayers",
+  "extensionNames",
+  "foreign",
+  "formats",
+  "isLent",
+  "lend",
+  "mediumChanged",
+  "mediumNow",
+  "menuItems",
+  "modes",
+  "objectArts",
+  "objectRenderers",
+  "objectTransforms",
+  "objectWrappers",
+  "offeredCommands",
+  "openHooks",
+  "overlays",
+  "panelCommands",
+  "panels",
+  "readHooks",
+  "readyHooks",
+  "registry",
+  "removeOwner",
+  "sections",
+  "setMediumSource",
+  "swatchKinds",
+  "tabMarks",
+  "textObstacles",
+  "tie",
+  "tools",
+  "unlend"
+ ],
+ "/js/reload.js": [
+  "beforeReload",
+  "keep",
+  "pageStarted",
+  "reloadKeepingWork",
+  "restoreParts"
+ ],
+ "/js/render.js": [
+  "bboxHandles",
+  "bringArtwork",
+  "drawArtwork",
+  "dropArtwork",
+  "forgetScreenUrls",
+  "keepArtwork",
+  "renderCanvas",
+  "screenUrl"
+ ],
+ "/js/repeat.js": [
+  "DEFAULTS",
+  "GRID_TYPES",
+  "GUIDE",
+  "KINDS",
+  "cleanRepeat",
+  "copies",
+  "copiesBounds",
+  "copiesMarkup",
+  "flatten",
+  "guideNodes",
+  "isGuide",
+  "movedTree",
+  "partsOf",
+  "radialRadius",
+  "repeatOf",
+  "sourceMiddle",
+  "transformAttr"
+ ],
+ "/js/review.js": [
+  "acceptChanges",
+  "describeChange",
+  "mark",
+  "modsToUpdate",
+  "onReview",
+  "pendingOf",
+  "refreshReview",
+  "rejectChange",
+  "waitingChanges",
+  "waitingNote"
+ ],
+ "/js/runs.js": [
+  "PAINT_KEYS",
+  "charStyles",
+  "gather",
+  "paintRuns",
+  "respell",
+  "runStyle",
+  "runsOf",
+  "setChars",
+  "styleAll",
+  "styleAt",
+  "styleRange"
+ ],
+ "/js/save-file.js": [
+  "saveFile"
+ ],
+ "/js/setting-rows.js": [
+  "controls",
+  "fitting",
+  "settings"
+ ],
+ "/js/shades.js": [
+  "isShade",
+  "liesBehind",
+  "onShades",
+  "shadePixels",
+  "withoutLoneShades",
+  "withoutShades"
+ ],
+ "/js/snap.js": [
+  "beginSnap",
+  "endSnap",
+  "snapBounds",
+  "snapPoint",
+  "snapSource"
+ ],
+ "/js/stroke-panel.js": [
+  "WEIGHTS",
+  "bindWeight",
+  "mountStroke"
+ ],
+ "/js/strokes.js": [
+  "ARROWS",
+  "aligned",
+  "arrowheads",
+  "cornerDashArray",
+  "cornerDashed",
+  "fancyStroke",
+  "hasArrows"
+ ],
+ "/js/structure.js": [
+  "arrange",
+  "blendOptions",
+  "createOutlines",
+  "editEnvelopeContents",
+  "expandBlend",
+  "expandEnvelope",
+  "expandRepeat",
+  "group",
+  "makeBlend",
+  "makeClip",
+  "makeCompound",
+  "makeMask",
+  "makeMeshEnvelope",
+  "makeRepeat",
+  "makeTopEnvelope",
+  "makeWarpEnvelope",
+  "releaseBlend",
+  "releaseClip",
+  "releaseCompound",
+  "releaseEnvelope",
+  "releaseMask",
+  "releaseRepeat",
+  "repeatOptions",
+  "resetWithMesh",
+  "resetWithWarp",
+  "restyleGroup",
+  "ungroup"
+ ],
+ "/js/swatches.js": [
+  "DEFAULT_SWATCHES",
+  "applySwatch",
+  "cleanSwatches",
+  "deleteSwatch",
+  "mountSwatches",
+  "newSwatch",
+  "swatchMenu",
+  "swatchesOf"
+ ],
+ "/js/tab-names.js": [
+  "tightNames"
+ ],
+ "/js/tab-stops.js": [
+  "DEFAULT_STEP",
+  "TAB_KINDS",
+  "cleanTabs",
+  "stopAfter",
+  "tabWidth"
+ ],
+ "/js/tabs.js": [
+  "activeIndex",
+  "agentAtWork",
+  "anyDirty",
+  "aside",
+  "beginRun",
+  "behind",
+  "bringBack",
+  "closeActive",
+  "closeTab",
+  "cycle",
+  "documentList",
+  "documentOf",
+  "dropTab",
+  "endRun",
+  "freshTab",
+  "listText",
+  "makeRoom",
+  "oneStep",
+  "openLater",
+  "plainView",
+  "renderTabs",
+  "saveTab",
+  "surface",
+  "switchTo",
+  "tabCount",
+  "untitledName",
+  "whenHome"
+ ],
+ "/js/toolbar.js": [
+  "TOOLS",
+  "bindToolbar",
+  "chooseTool",
+  "icon",
+  "isBuilt",
+  "renderToolbar",
+  "slots",
+  "toolForShortcut"
+ ],
+ "/js/tools-library.js": [
+  "libraryAction",
+  "openToolsLibrary",
+  "parts"
+ ],
+ "/js/tools/anchors.js": [
+  "addAnchorTool",
+  "anchorTool",
+  "deleteAnchorTool",
+  "scissorsTool"
+ ],
+ "/js/tools/artboard.js": [
+  "artboardTool",
+  "onLeaveArtboards"
+ ],
+ "/js/tools/brushes.js": [
+  "blobTool",
+  "joinTool",
+  "pathEraserTool",
+  "reshapeTool",
+  "smoothTool"
+ ],
+ "/js/tools/builder.js": [
+  "shapeBuilderTool"
+ ],
+ "/js/tools/common.js": [
+  "ANCHOR_CURSOR",
+  "DROPPER_CURSOR",
+  "directCursor",
+  "editableObjects",
+  "isDoubleClick",
+  "movedEnough",
+  "penCursor",
+  "rectFrom",
+  "setCursor",
+  "setHover"
+ ],
+ "/js/tools/cursors.js": [
+  "ANCHOR_CURSOR",
+  "BRUSH_CURSOR",
+  "BUCKET_CURSOR",
+  "COPY_CURSOR",
+  "DROPPER_CURSOR",
+  "KNIFE_CURSOR",
+  "LARGEST",
+  "LASSO_CURSOR",
+  "MOVE_CURSOR",
+  "PIN_CURSOR",
+  "SCISSORS_CURSOR",
+  "SLICE_CURSOR",
+  "WAND_CURSOR",
+  "circleCursor",
+  "crossCursor",
+  "directCursor",
+  "penCursor",
+  "pencilCursor",
+  "selectCursor",
+  "typeCursor"
+ ],
+ "/js/tools/curvature.js": [
+  "cornerAt",
+  "curvatureTool",
+  "drawingId",
+  "finishCurve",
+  "giveCurve",
+  "takeCurve"
+ ],
+ "/js/tools/direct.js": [
+  "directTool",
+  "moveSelectedAnchors"
+ ],
+ "/js/tools/extras.js": [
+  "dimensionTool",
+  "flareTool",
+  "recognise",
+  "shaperTool"
+ ],
+ "/js/tools/free.js": [
+  "freeTool",
+  "freeWidget"
+ ],
+ "/js/tools/graph.js": [
+  "graphTools"
+ ],
+ "/js/tools/index.js": [
+  "CTRL_DIRECT",
+  "builtinTools",
+  "setTool",
+  "tools"
+ ],
+ "/js/tools/liquify.js": [
+  "bloatTool",
+  "crystallizeTool",
+  "puckerTool",
+  "scallopTool",
+  "twirlTool",
+  "warpTool",
+  "wrinkleTool"
+ ],
+ "/js/tools/livepaint.js": [
+  "livePaintSelectTool",
+  "livePaintTool"
+ ],
+ "/js/tools/mesh.js": [
+  "meshTool"
+ ],
+ "/js/tools/more.js": [
+  "blendTool",
+  "eraserTool",
+  "groupSelectTool",
+  "knifeTool",
+  "lassoTool",
+  "magicWandTool",
+  "measureTool"
+ ],
+ "/js/tools/navigate.js": [
+  "handTool",
+  "zoomTool"
+ ],
+ "/js/tools/paint.js": [
+  "eyedropperTool",
+  "gradientAcross",
+  "gradientTool"
+ ],
+ "/js/tools/pathedit.js": [
+  "HIT",
+  "anchorAt",
+  "curveSubpath",
+  "deleteAnchor",
+  "dragHandle",
+  "dragSegment",
+  "handleAt",
+  "insertAnchor",
+  "keepSmooth",
+  "lineUnder",
+  "nearScreen",
+  "nearestOnPath",
+  "segmentAt",
+  "shownHandles",
+  "toggleSmooth"
+ ],
+ "/js/tools/pen.js": [
+  "finishPath",
+  "penTool"
+ ],
+ "/js/tools/perspective.js": [
+  "perspectiveSelectTool",
+  "perspectiveTool"
+ ],
+ "/js/tools/puppet.js": [
+  "intertwineTool",
+  "puppetTool"
+ ],
+ "/js/tools/select.js": [
+  "RESIZE_CURSORS",
+  "ROTATE_CURSOR",
+  "duplicateSelection",
+  "geometrySnapshot",
+  "hitHandle",
+  "scaleFn",
+  "selectTool",
+  "transformFrom",
+  "typeHooks"
+ ],
+ "/js/tools/shapes.js": [
+  "arcTool",
+  "ellipseTool",
+  "lineTool",
+  "paintbrushTool",
+  "pencilTool",
+  "polarGridTool",
+  "polygonTool",
+  "rectGridTool",
+  "rectTool",
+  "roundRectTool",
+  "spiralTool",
+  "starTool"
+ ],
+ "/js/tools/symbols.js": [
+  "spraySource",
+  "symbolTools"
+ ],
+ "/js/tools/transform.js": [
+  "reflectTool",
+  "rotateTool",
+  "scaleTool",
+  "shearTool"
+ ],
+ "/js/tools/type.js": [
+  "areaTypeTool",
+  "beforeEdit",
+  "finishType",
+  "giveTyping",
+  "holdType",
+  "keepEmptyType",
+  "letterAt",
+  "moveType",
+  "onBeginType",
+  "onEnterType",
+  "onLeaveType",
+  "pathTypeTool",
+  "refreshCaret",
+  "reloadType",
+  "resumeType",
+  "takeTyping",
+  "touchTypeTool",
+  "typeHeld",
+  "typeText",
+  "typeTool",
+  "typingAt",
+  "verticalAreaTypeTool",
+  "verticalPathTypeTool",
+  "verticalTypeTool"
+ ],
+ "/js/tools/viewtools.js": [
+  "exportSlices",
+  "printTilingTool",
+  "resetRotateView",
+  "rotateViewTool",
+  "sliceSelectTool",
+  "sliceTool",
+  "turnViewTo"
+ ],
+ "/js/tools/width.js": [
+  "widthOverlay",
+  "widthTool"
+ ],
+ "/js/trace-core.js": [
+  "LIMITS",
+  "METHODS",
+  "MODES",
+  "PRESETS",
+  "VIEWS",
+  "alphaMaxOf",
+  "cleanTrace",
+  "presetName",
+  "presetSettings",
+  "resultKey",
+  "reversedNodes",
+  "toleranceOf",
+  "traceImage"
+ ],
+ "/js/trace-panel.js": [
+  "renderTrace",
+  "traceSettings"
+ ],
+ "/js/trace.js": [
+  "TraceCancelled",
+  "drawsPicture",
+  "expandTracing",
+  "expandedPaths",
+  "isTracing",
+  "makeAndExpand",
+  "makeTracing",
+  "releaseTracing",
+  "resultOf",
+  "stateOf",
+  "traceFor",
+  "traceMarkup",
+  "tracesReady"
+ ],
+ "/js/transform.js": [
+  "align",
+  "transformAgain",
+  "transformDialog",
+  "transformSelection"
+ ],
+ "/js/type-panels.js": [
+  "mountCharacter",
+  "mountParagraph"
+ ],
+ "/js/type.js": [
+  "AUTO_LEADING",
+  "PAGES_MARK",
+  "PAGE_MARK",
+  "alongPath",
+  "applyStyle",
+  "baselineD",
+  "fitFrom",
+  "frameHeight",
+  "frameShapes",
+  "isFrame",
+  "layoutOf",
+  "prepareText",
+  "relayout",
+  "relayoutNow",
+  "resizeFrame",
+  "setTypeNow",
+  "setTypeStyle",
+  "typeStyle"
+ ],
+ "/js/view.js": [
+  "fit",
+  "fitAll",
+  "fitArtboard",
+  "panBy",
+  "rotateView",
+  "toDoc",
+  "toScreen",
+  "viewCenter",
+  "zoomMenu",
+  "zoomStep",
+  "zoomTo"
+ ],
+ "/js/width.js": [
+  "PROFILES",
+  "UNIFORM",
+  "frameAt",
+  "hasProfile",
+  "nearestOn",
+  "profile",
+  "reach",
+  "walk",
+  "widthOutline"
+ ],
+ "/js/working.js": [
+  "bigDoc",
+  "working",
+  "writing"
+ ]
+}

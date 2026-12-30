@@ -1,0 +1,17 @@
+{
+  "id": "type-styles",
+  "name": "Type Styles",
+  "category": "Type",
+  "version": "1.0.0",
+  "description": "The Character Styles and Paragraph Styles panels: named type settings kept in the document, applied with a click, redefined to update all type using them.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Type > Character Styles: font, style, size, leading, tracking and colour",
+    "Window > Type > Paragraph Styles: alignment, left, right and first line indents, space before and after",
+    "Click a style to apply it to the selected letters or type objects; a + shows overrides",
+    "New, Duplicate, Delete, Redefine and Style Options in each panel's menu; double-click a style for its options"
+  ]
+}

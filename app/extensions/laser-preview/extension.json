@@ -1,0 +1,20 @@
+{
+  "id": "laser-preview",
+  "name": "Job Preview",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "Shows the job as the laser will run it, with the time and distance of each layer.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Lasercutting > Preview, or Preview in Properties",
+    "Play the job, or drag through it",
+    "Darker where the power is higher",
+    "Travel moves shown or hidden",
+    "Estimated time for the job and for each layer",
+    "Lists anything wrong with it before you export"
+  ]
+}

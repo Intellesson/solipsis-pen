@@ -1,0 +1,19 @@
+{
+  "id": "preflight",
+  "name": "Preflight",
+  "category": "Print",
+  "version": "1.0.0",
+  "description": "The Preflight panel: what would go wrong in print, and how big the PDF will be, page by page.",
+  "icon": "icon.svg",
+  "features": [
+    "The Preflight panel, in the Layers group",
+    "Lists what would go wrong in print, page by page",
+    "Measures how big the PDF will be by really printing each page"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": [
+    "format-pdf"
+  ]
+}

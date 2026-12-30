@@ -1,0 +1,19 @@
+{
+  "id": "write-extensions",
+  "name": "Write Extensions",
+  "category": "Extensions",
+  "version": "1.0.0",
+  "description": "Write extensions of your own in code. Starts one that already works, and opens it in your code editor.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Write Extensions > New Extension: a menu command, a tool, a panel or a theme",
+    "Code on every card in the Extensions Library",
+    "Reloads when you save, with your documents as they were",
+    "Core extensions open as a copy, so the original can always come back",
+    "Extension Guide lists everything an extension can add",
+    "Choose Editor: the program the code opens in"
+  ]
+}

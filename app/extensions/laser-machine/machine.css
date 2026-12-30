@@ -1,0 +1,8 @@
+.dock-panel[data-panel="laser-machine"] { --panel-w: 290; }
+.dock-panel[data-panel="laser-machine"] .lz-form { grid-template-columns: minmax(0, 1fr); }
+.dock-panel[data-panel="laser-machine"] .lz-field input[type="text"], .dock-panel[data-panel="laser-machine"] .lz-field select { width: calc(140rem / 12); }
+.dock-panel[data-panel="laser-machine"] .lz-field input[type="number"] { width: calc(96rem / 12); }
+.dock-panel[data-panel="laser-machine"] .lz-field em { width: calc(40rem / 12); }
+
+/* The port, board and baud rate, over the rest. */
+.lzm-first:not(:empty) { margin-bottom: calc(8rem / 12); }

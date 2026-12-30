@@ -1,0 +1,17 @@
+{
+  "id": "info-panel",
+  "name": "Info",
+  "category": "View",
+  "version": "1.0.0",
+  "description": "The Info panel: where the pointer is, how big the selection is, how far a drag goes, and the selection's colours.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Info (F8), in the dock beside Align",
+    "Pointer X and Y from the active artboard, selection W and H",
+    "Distance and angle while dragging",
+    "Fill and stroke as hex and CMYK"
+  ]
+}

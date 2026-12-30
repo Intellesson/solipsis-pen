@@ -1,0 +1,17 @@
+{
+  "id": "format-emf",
+  "name": "Windows Metafile",
+  "category": "File Formats",
+  "version": "1.0.0",
+  "description": "Opens and places Windows metafiles (EMF and WMF) as artwork, and exports artboards as EMF.",
+  "icon": "icon.svg",
+  "features": [
+    "Opens and places EMF and WMF, placeable WMF included: lines, polygons, Béziers, rectangles, ellipses, arcs, paths, type, pictures and clipping",
+    "Pens and brushes as strokes and fills, fonts as point type, the drawing's mapping and world transforms followed",
+    "EMF+ drawing is read from the plain EMF records beside it",
+    "File > Export > EMF: paths, type as outlines and pictures, at the artboard's size"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js"
+}

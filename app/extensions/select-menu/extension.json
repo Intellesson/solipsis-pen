@@ -1,0 +1,18 @@
+{
+  "id": "select-menu",
+  "name": "Select Menu",
+  "category": "Editing",
+  "version": "1.0.0",
+  "description": "The Select menu: select all, by artboard, the inverse, the next object above or below, objects that look the same or are of one kind, and selections saved with the document.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "All, All on Active Artboard, Deselect, Reselect and Inverse",
+    "Next Object Above and Next Object Below",
+    "Same: Appearance, Blending Mode, Fill & Stroke, Fill Color, Opacity, Stroke Color, Stroke Weight, Text and Shape",
+    "Object: All on Same Layers, Direction Handles, Clipping Masks, Stray Points, All Text Objects, Point Type Objects, Area Type Objects",
+    "Save Selection… and Edit Selection…: named selections kept in the document, listed at the foot of the menu"
+  ]
+}

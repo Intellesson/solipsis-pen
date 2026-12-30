@@ -1,0 +1,27 @@
+{
+  "name": "vector-editor",
+  "version": "0.3.2",
+  "description": "A vector illustration editor.",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "author": "Intellesson Software",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "native": "node -e \"require('child_process').execSync(process.platform === 'win32' ? 'native\\\\build.cmd' : 'sh native/build.sh', { stdio: 'inherit' })\"",
+    "pack": "npm run native && electron-builder --dir --config electron-builder.config.js",
+    "dist": "npm run native && electron-builder --win --config electron-builder.config.js",
+    "store": "npm run native && electron-builder --win appx --publish never --config electron-builder.store.js",
+    "test": "node test/brand.mjs && node test/recent.mjs && node test/extensions.mjs && node test/workspace.mjs && node test/extension-code.mjs && node test/updater.mjs && node test/menu-fit.mjs && node test/curvature.mjs && node test/trace.mjs && node test/envelope.mjs && node test/print.mjs && node test/eps.mjs && node test/psd.mjs && node test/dxf.mjs && node test/emf.mjs && node test/mod-check.mjs && node test/voice.mjs && node test/chats.mjs && node test/chain-carry.mjs && node test/downsize.mjs && node test/packed.mjs && node test/super-saver.mjs && node test/last-folder.mjs && node test/shrink.mjs && node test/agent-suggestions.mjs && node test/brushes.mjs && node test/variables.mjs && node test/simplify.mjs && node test/effects.mjs && node test/patterns.mjs && node test/opentype.mjs && node test/color-guide.mjs && node test/separations.mjs && node test/tabs.mjs && node test/overspill.mjs && node test/artboard-layers.mjs && node test/layer-order.mjs && node test/solid-background.mjs && node test/text-wrap.mjs && node test/text-boxes.mjs && node test/outline-spellcheck.mjs && node test/halt.mjs && node test/history.mjs && node test/agent-say.mjs && node test/sign-in.mjs && node test/agent-files.mjs && node test/tab-names.mjs && node test/peek.mjs && node test/page-links.mjs && node test/shades.mjs && node test/speed.mjs && node test/themes.mjs && node test/mini-map.mjs && node test/search.mjs && node test/canvas-edges.mjs && node test/web-layout.mjs && node test/library.mjs && node test/role-play.mjs && node test/laser.mjs && node test/laser-link.mjs && node test/house-style.mjs && node test/ext-package.mjs && node test/ext-library.mjs && node test/surface.mjs"
+  },
+  "devDependencies": {
+    "electron": "^43.7.7",
+    "electron-builder": "^26.15.3"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "diff3": "^0.0.3",
+    "isomorphic-git": "^1.45.14",
+    "pdf-lib": "^1.17.1"
+  }
+}

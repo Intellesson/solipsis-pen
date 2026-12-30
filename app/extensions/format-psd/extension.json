@@ -1,0 +1,17 @@
+{
+  "id": "format-psd",
+  "name": "PSD",
+  "category": "File Formats",
+  "version": "1.0.0",
+  "description": "Opens Photoshop files with their layers as pictures, places them as the flattened picture, and exports artboards as layered PSD.",
+  "icon": "icon.svg",
+  "features": [
+    "Opens .psd and .psb files: each pixel layer a picture in a layer of its own, with its opacity, blend mode and visibility",
+    "Places Photoshop files as their flattened picture",
+    "Reads RGB, greyscale, indexed, CMYK and Lab at 8, 16 and 32 bits, with alpha and layer masks",
+    "File > Export > PSD: each layer drawn to a Photoshop layer, plus the flattened picture"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js"
+}

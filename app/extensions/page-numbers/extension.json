@@ -1,0 +1,21 @@
+{
+  "id": "page-numbers",
+  "name": "Page Numbers",
+  "category": "Pages",
+  "version": "1.0.0",
+  "description": "Numbers every page automatically from a style, on a badge, over the artwork on the canvas and in every export.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Type > Page Numbers: a number on every page, in any document",
+    "Styles: font, size, colour, a badge shape or your own artwork behind the number",
+    "Top or bottom, outside, inside, left, centre or right, by the printed number",
+    "Each page can hide its number, move it or use another style",
+    "Drag a number with the Selection tool to move it on its page; Delete hides it",
+    "Runs into the bleed where the badge touches the page's edge",
+    "Takes a style from a number placed by hand, and replaces hand-placed numbers",
+    "Drawn in PDF, PNG, SVG, print and .ai exports"
+  ]
+}

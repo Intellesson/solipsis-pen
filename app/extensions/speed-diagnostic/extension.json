@@ -1,0 +1,19 @@
+{
+  "id": "speed-diagnostic",
+  "name": "Speed Diagnostic",
+  "category": "Performance",
+  "version": "1.0.0",
+  "description": "Notices when the mouse slows down and finds out why.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Speed Diagnostic: the mouse's speed now, and what is holding it up",
+    "Its button glows when the mouse has slowed down a lot",
+    "Tells tools, panels, extensions, the drawing, memory, background work and other programs apart",
+    "A button for each cause that can be dealt with",
+    "Test Drawing hides one kind of artwork at a time to find the slow one",
+    "Past slowdowns, and Copy Report"
+  ]
+}

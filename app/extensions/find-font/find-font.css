@@ -1,0 +1,29 @@
+/* Type > Find Font… (find-font). */
+.find-font {
+  position: fixed; top: 90px; right: 560px; z-index: 50;
+  width: calc(320rem / 12); padding: 12px 14px;
+  border: 1px solid #111; border-radius: 6px;
+  background: var(--bg); color: var(--text);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+.find-font h2 { margin: 0 0 8px; font-size: calc(13rem / 12); cursor: move; user-select: none; }
+.find-font h3 { margin: 8px 0 4px; font-size: calc(12rem / 12); font-weight: 600; }
+.find-font .ff-list { height: calc(150rem / 12); overflow-y: auto; border: 1px solid var(--line); background: var(--field, #2b2b2b); }
+.find-font .ff-row { display: flex; gap: 6px; padding: 2px 6px; cursor: default; white-space: nowrap; }
+.find-font .ff-row:hover { background: var(--hover); }
+.find-font .ff-row.active { background: var(--select-row); }
+.find-font .ff-row .ff-name { flex: 1; overflow: hidden; text-overflow: ellipsis; }
+.find-font .ff-row .ff-count { color: var(--muted); }
+.find-font .ff-row.missing .ff-name { color: #e8a33c; }
+.find-font .ff-row.missing .ff-name::after { content: " (missing)"; }
+.find-font .ff-from { display: flex; align-items: center; gap: 6px; margin: 4px 0; }
+.find-font .ff-from select { flex: 1; }
+.find-font .ff-system { display: flex; gap: 4px; }
+.find-font .ff-system input { flex: 3; min-width: 0; }
+.find-font .ff-system select { flex: 2; min-width: 0; }
+.find-font p.note { min-height: 1.2em; margin: 4px 0; color: var(--muted); font-size: calc(11.5rem / 12); }
+.find-font .buttons { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; margin-top: 8px; }
+.find-font button { padding: 2px 10px; border: 1px solid #151515; border-radius: 3px; background: #454545; }
+.find-font button:hover:not(:disabled) { background: #505050; }
+.find-font button:disabled { opacity: 0.45; }
+.find-font button.default { background: var(--accent); color: #fff; }

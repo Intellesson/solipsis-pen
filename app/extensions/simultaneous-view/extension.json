@@ -1,0 +1,17 @@
+{
+  "id": "simultaneous-view",
+  "name": "Simultaneous View",
+  "category": "Web Layout",
+  "medium": "web-layout",
+  "version": "1.0.0",
+  "description": "For the Web Layout medium: every screen size in view at once, instead of one at a time. Off until you turn it on (Extensions > Web Layout > Simultaneous View, or the button beside the sizes).",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["web-layout"],
+  "icon": "icon.svg",
+  "features": [
+    "All the sizes fitted into the window",
+    "See an edit reach the other sizes as you make it"
+  ]
+}

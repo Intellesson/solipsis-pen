@@ -1,0 +1,18 @@
+{
+  "id": "handouts",
+  "name": "Handouts",
+  "category": "Role Play",
+  "version": "1.0.0",
+  "description": "Things to hand to players, made ready to edit and print: wanted posters, letters, scrolls and item cards, each a new document of ordinary type and shapes.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Handouts: Wanted Poster, Letter, Scroll and Item Card",
+    "Fill in the wording, or change it later with the Type tool",
+    "Paper color, wear at the edges and stains",
+    "A4 and A5 pages, and cards the size of playing cards",
+    "A place for a picture on posters and cards"
+  ]
+}

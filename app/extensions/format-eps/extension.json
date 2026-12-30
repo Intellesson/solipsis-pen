@@ -1,0 +1,19 @@
+{
+  "id": "format-eps",
+  "name": "EPS",
+  "category": "File Formats",
+  "version": "1.0.0",
+  "description": "Opens and places EPS files (with their artwork where it can be read, else as their preview picture) and exports artboards as EPS with a preview.",
+  "icon": "icon.svg",
+  "features": [
+    "Opens and places EPS files, reading their native artwork",
+    "Opens other EPS files as the preview picture they carry, at their size",
+    "File > Export > EPS: native artwork with a TIFF preview"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": [
+    "format-ai"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "find-replace",
+  "name": "Find and Replace",
+  "category": "Type",
+  "version": "1.0.0",
+  "description": "Find and Replace: finds words in the document's type and replaces them, keeping each letter's style.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Edit > Find and Replace…, a small window that stays open while you work",
+    "Match Case, Find Whole Word, Check Locked Objects and Check Hidden Objects",
+    "Find, Replace, Replace & Find and Replace All (one undo step)"
+  ]
+}

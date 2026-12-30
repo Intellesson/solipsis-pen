@@ -1,0 +1,25 @@
+{
+  "id": "brushes",
+  "name": "Brushes",
+  "category": "Drawing",
+  "version": "1.0.0",
+  "description": "Brush strokes: the Brushes panel, calligraphic, scatter, art, pattern, bristle and image brushes drawn along paths, and the Paintbrush tool.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Brushes (F5): click a brush to put it on the selected paths' strokes",
+    "Calligraphic brushes: an oval nib with angle, roundness and size",
+    "Art brushes: artwork bent along the whole path, stretched or in proportion, flipped",
+    "Scatter brushes: copies along the path with size, spacing, scatter and rotation, fixed or random",
+    "Pattern brushes: side, corner, start and end tiles fitted to the path, stretched or spaced",
+    "Bristle brushes: nine shapes, size, bristle length, density and thickness, paint opacity and stiffness",
+    "Image brushes: a picture stretched, scaled or tiled along the path",
+    "New Brush from selected artwork or a picture, Brush Options, Duplicate, Delete",
+    "The Paintbrush tool (B) draws a smoothed path with the current brush",
+    "Object > Expand Appearance turns brush strokes into plain artwork",
+    "Drawn in SVG, PNG, PDF and print exports; .ai gets them expanded",
+    "The brushes tool for agents"
+  ]
+}

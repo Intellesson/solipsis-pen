@@ -1,0 +1,19 @@
+{
+  "id": "rulers-guides",
+  "name": "Rulers, Guides & Grid",
+  "category": "View",
+  "version": "1.0.0",
+  "description": "Rulers along the canvas, ruler guides dragged out of them and kept with the document, and the grid, with snapping to guides and to the grid.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "View > Rulers > Show Rulers (Ctrl+R): rulers in points, picas, inches, millimetres, centimetres or pixels (right-click a ruler), zero at the active artboard's top-left",
+    "Drag from the rulers' corner to move the zero point; double-click it to put it back",
+    "Drag out of a ruler for a guide (Alt switches its direction); drag a guide with the Selection tool to move it, back onto a ruler to delete it",
+    "View > Guides: Show Guides (Ctrl+;), Lock Guides (Ctrl+Alt+;), Clear Guides",
+    "View > Show Grid (Ctrl+') behind the artwork and Snap to Grid (Ctrl+Shift+'); Edit > Guides & Grid… sets the spacing",
+    "Moving and drawing snap to guides; guides never print or export"
+  ]
+}

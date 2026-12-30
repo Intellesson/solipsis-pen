@@ -1,0 +1,13 @@
+/* The mini map, in the canvas's bottom left corner. */
+.mini-map { position: absolute; left: 10px; bottom: 10px; z-index: 2; box-sizing: content-box; border: 1px solid var(--line); border-radius: 4px; background: var(--bg-deep); box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35); overflow: hidden; opacity: 0.85; cursor: pointer; touch-action: none; user-select: none; }
+.mini-map:hover { opacity: 1; }
+.mini-map[hidden], #stage.pr-on .mini-map { display: none; }
+.mini-map button { position: absolute; top: 3px; right: 3px; display: grid; place-items: center; width: 18px; height: 18px; padding: 0; border: 0; border-radius: 4px; background: var(--bg); color: var(--text); opacity: 0.7; cursor: pointer; }
+.mini-map button:hover { background: var(--hover); opacity: 1; }
+.mini-map svg { display: block; width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.4; }
+.mini-map .mm-here { stroke: #e33333; }
+.mini-map.small { width: 28px; height: 28px; }
+.mini-map.small canvas { display: none; }
+.mini-map.small button { inset: 0; width: 100%; height: 100%; border-radius: 0; opacity: 1; }
+.mini-map.small svg { width: 18px; height: 18px; }
+.mini-map canvas { display: block; width: 100%; height: 100%; }

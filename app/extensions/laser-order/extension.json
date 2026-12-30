@@ -1,0 +1,17 @@
+{
+  "id": "laser-order",
+  "name": "Cut Order",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "Works out the order lines are cut in: holes before the part they are in, with the least travel between them.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Inside First keeps a part from dropping before its holes are cut",
+    "Shortest Travel, or As Drawn, for any layer in Line mode",
+    "Each outline starts at the point nearest the last one"
+  ]
+}

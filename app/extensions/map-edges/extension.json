@@ -1,0 +1,20 @@
+{
+  "id": "map-edges",
+  "name": "Natural Edges",
+  "category": "Role Play",
+  "medium": "role-play",
+  "version": "1.0.0",
+  "description": "The outside of a map's floor bubbles into a natural shape, and walls go round it. Both follow as you add and take away squares, which stay as they are.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["role-play", "map-stamps"],
+  "icon": "icon.svg",
+  "features": [
+    "The Map Edges panel in the Window menu",
+    "Natural edges for caves, shores and lava, with how far they bulge and how bumpy they are",
+    "Walls round the floor, which a virtual tabletop gets as well",
+    "Bubble Edge stamps color the edge of a ground: pick one and click the floor",
+    "A map_edges tool for agents"
+  ]
+}

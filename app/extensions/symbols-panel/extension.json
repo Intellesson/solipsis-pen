@@ -1,0 +1,18 @@
+{
+  "id": "symbols-panel",
+  "name": "Symbols",
+  "category": "Drawing",
+  "version": "1.0.0",
+  "description": "The Symbols panel: artwork kept once in the document and placed as linked instances that update when the symbol is edited.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Symbols (Shift+Ctrl+F11), in the dock beside Swatches",
+    "New Symbol from the selection, which becomes an instance; Place Symbol Instance",
+    "Edit Symbol (or double-click an instance): every instance updates when you finish",
+    "Replace Symbol, Break Link to Symbol, Redefine Symbol, Select All Instances, Duplicate, Delete",
+    "Instances are ordinary groups, so they show without this extension"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "format-ico",
+  "name": "ICO Export",
+  "category": "File Formats",
+  "version": "1.0.0",
+  "description": "Exports artboards as Windows icons (.ico), with every size Windows asks for in one file.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "File > Export > ICO",
+    "16 to 256 px in one .ico, drawn sharp at each size",
+    "Non-square artboards are centred on a transparent square"
+  ]
+}

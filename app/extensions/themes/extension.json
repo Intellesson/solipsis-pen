@@ -1,0 +1,19 @@
+{
+  "id": "themes",
+  "name": "Themes",
+  "category": "Themes",
+  "version": "1.0.0",
+  "description": "The interface's look, chosen from a library that grows: Extensions > Themes Library shows every theme, one in use at a time. Each theme is an extension of its own that adds itself here.",
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Themes Library: a card for each theme, in its own colours",
+    "New Theme and Copy: your own from a few colours, shown on the app as you pick",
+    "Flourishes: stripe, loading bar, tool glow, a pattern or picture behind the artwork, corners, shadows",
+    "Extensions > Themes picks one from the menu",
+    "One theme in use at a time; Original is the app's own grey",
+    "Each theme is a small extension of its own that adds itself"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js"
+}

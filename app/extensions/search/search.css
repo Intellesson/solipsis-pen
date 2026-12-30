@@ -1,0 +1,21 @@
+.find-spot { flex: none; height: calc(30rem / 12); }
+.find-bar { position: relative; display: flex; align-items: center; gap: calc(6rem / 12); height: calc(30rem / 12); padding: 0 calc(10rem / 12); background: var(--bg-deep); border-bottom: 1px solid var(--line); color: var(--muted); cursor: text; }
+.find-bar svg, .find-row svg { flex: none; width: calc(15rem / 12); height: calc(15rem / 12); fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.find-bar .find-field { flex: 1; min-width: 0; height: calc(22rem / 12); padding: 0 calc(6rem / 12); border: 1px solid transparent; border-radius: 3px; background: var(--field); color: var(--text); font-size: 1rem; }
+.find-bar .find-field:focus { border-color: var(--accent); outline: none; }
+/* The dock down to icons: the glass alone, the field opening out to its left. */
+.small > .find-bar { justify-content: center; padding: 0; cursor: default; }
+.small > .find-bar:hover { color: var(--text); }
+.small > .find-bar .find-field { position: absolute; width: 0; padding: 0; border: 0; opacity: 0; }
+.small > .find-bar:focus-within { position: fixed; z-index: 61; top: var(--find-top); right: var(--find-right, 4px); width: calc(300rem / 12); padding: 0 calc(10rem / 12); border: 1px solid var(--line); }
+.small > .find-bar:focus-within .find-field { position: static; width: auto; padding: 0 calc(6rem / 12); opacity: 1; }
+.find-list { position: fixed; z-index: 60; overflow-y: auto; scrollbar-width: thin; padding: calc(4rem / 12) 0; background: var(--bg); border: 1px solid var(--line); box-shadow: 0 6px 18px rgba(0, 0, 0, .45); }
+.find-row { display: grid; grid-template-columns: calc(18rem / 12) minmax(0, 1fr) auto; align-items: center; column-gap: calc(8rem / 12); padding: calc(5rem / 12) calc(12rem / 12); color: var(--text); }
+.find-row svg { grid-row: 1 / 3; width: calc(18rem / 12); height: calc(18rem / 12); }
+.find-row.at { background: var(--hover); }
+.find-row.off { opacity: .45; }
+.find-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.find-key, .find-where { font-size: calc(11rem / 12); color: var(--muted); }
+.find-where { grid-column: 2 / 4; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.find-none { padding: calc(6rem / 12) calc(12rem / 12); color: var(--muted); }
+body.bare .find-list { display: none; }

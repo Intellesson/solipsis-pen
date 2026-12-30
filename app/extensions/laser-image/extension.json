@@ -1,0 +1,19 @@
+{
+  "id": "laser-image",
+  "name": "Picture Engrave",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "The Picture cut mode: engraves photographs, as dots or as shades of power.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Dithering: Floyd-Steinberg, Jarvis, Ordered, Threshold or Greyscale",
+    "Brightness, contrast and gamma, without touching the picture",
+    "Negative, for slate, glass and painted tile",
+    "Turned, cropped and clipped pictures engrave as they look",
+    "Blank edges are skipped"
+  ]
+}

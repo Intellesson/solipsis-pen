@@ -1,0 +1,18 @@
+{
+  "id": "get-extensions",
+  "name": "Verified Extensions",
+  "category": "Extensions",
+  "version": "1.0.0",
+  "description": "The official library of extensions other people made, each checked before it went in. Choose the ones you want; nothing is installed otherwise.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["extension-sharing"],
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Verified Extensions: search and browse by what they are for",
+    "Only what was approved is accepted, down to the last byte",
+    "Shows when one you have has a newer version",
+    "What you install waits in Changes, where it can be undone"
+  ]
+}

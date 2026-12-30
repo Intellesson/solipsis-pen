@@ -1,0 +1,21 @@
+{
+  "id": "summer-theme",
+  "name": "Summer Theme",
+  "category": "Themes",
+  "version": "1.0.0",
+  "description": "A light one: peach and cream, a pale sky with clouds behind the artwork, coral for what is picked.",
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Themes > Summer",
+    "Light throughout, with dark lettering",
+    "Clouds drifting behind the artwork, a new sky every day; still while another window is in front",
+    "Soft, round corners",
+    "The loading bar runs through sorbet colours"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": [
+    "themes"
+  ]
+}

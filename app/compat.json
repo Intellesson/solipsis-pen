@@ -1,0 +1,41 @@
+{
+  "about": "The app's promises to mods (electron/mod-check.js). moved: a module that moved keeps answering at its old path, forwarding every name to where it is now (the first place listed that has it). removed: names that are going (name as mod-check keys it, e.g. \"export:/js/x.js#foo\"), with until and a note saying what to use instead; mods that use one are told. A name that goes without an entry here fails test/surface.mjs.",
+  "moved": {
+    "/js/tools/artboard.js": "/ext/artboards/tool.js",
+    "/js/pages.js": ["/ext/print-pages/layout.js", "/js/boards.js"],
+    "/js/pages-panel.js": ["/ext/print-pages/pages-panel.js", "/js/popup.js", "/js/boards.js"],
+    "/ext/page-layout/index.js": "/ext/print-pages/index.js",
+    "/ext/document-mode/index.js": "/ext/print-pages/index.js",
+    "/ext/document-mode/layout.js": "/ext/print-pages/layout.js",
+    "/ext/document-mode/pages-panel.js": "/ext/print-pages/pages-panel.js",
+    "/ext/document-mode/tool.js": "/ext/print-pages/tool.js",
+    "/ext/document-workspace/index.js": "/ext/print-pages/index.js",
+    "/ext/document-workspace/layout.js": "/ext/print-pages/layout.js",
+    "/ext/document-workspace/pages-panel.js": "/ext/print-pages/pages-panel.js",
+    "/ext/document-workspace/tool.js": "/ext/print-pages/tool.js",
+    "/ext/page-layout/layout.js": "/ext/print-pages/layout.js",
+    "/ext/page-layout/pages-panel.js": "/ext/print-pages/pages-panel.js",
+    "/ext/page-layout/tool.js": "/ext/print-pages/tool.js",
+    "/js/page-numbers.js": ["/ext/page-numbers/page-numbers.js", "/js/boards.js"],
+    "/js/page-numbers-dialog.js": "/ext/page-numbers/page-numbers-dialog.js",
+    "/js/page-numbers-adopt.js": "/ext/page-numbers/page-numbers-adopt.js",
+    "/js/import-svg.js": "/ext/format-svg/import-svg.js",
+    "/js/import-pdf.js": ["/ext/format-pdf/import-pdf.js", "/js/raster.js"],
+    "/js/pdf-export.js": "/ext/format-pdf/pdf-export.js",
+    "/js/import-ai.js": "/ext/format-ai/import-ai.js",
+    "/js/ai-file.js": "/ext/format-ai/ai-file.js",
+    "/js/ai-text.js": "/ext/format-ai/ai-text.js",
+    "/js/ai-own.js": "/ext/format-ai/ai-own.js",
+    "/js/ai-save.js": "/ext/format-ai/ai-save.js",
+    "/js/export-ai.js": "/ext/format-ai/export-ai.js",
+    "/js/preflight.js": "/ext/preflight/preflight.js",
+    "/ext/simultaneous-view/follow.js": "/ext/web-layout/follow.js",
+    "/ext/simultaneous-view/carry.js": "/ext/web-layout/carry.js",
+    "/ext/maps/index.js": "/ext/role-play/index.js",
+    "/ext/maps/grid.js": "/ext/role-play/grid.js",
+    "/ext/maps/controls.js": "/ext/role-play/controls.js"
+  },
+  "removed": [
+    { "name": "export:/ext/bismuth-theme/crystals.js#motifs", "until": "gone", "note": "The Bismuth theme has no crystal drawings any more: draw your own." }
+  ]
+}

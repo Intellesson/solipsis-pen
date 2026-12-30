@@ -1,0 +1,17 @@
+{
+  "id": "links",
+  "name": "Links",
+  "category": "Pictures",
+  "version": "1.0.0",
+  "description": "The Links panel: every picture in the document with its size and resolution, to find or replace.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Links, in the dock beside Layers",
+    "Each picture's name, size in pixels, effective ppi at its current scale, and that it is embedded",
+    "Go To Link selects a picture and brings it into view",
+    "Relink… replaces a picture with a chosen file, fitted into the same frame"
+  ]
+}

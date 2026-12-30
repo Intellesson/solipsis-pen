@@ -1,0 +1,15 @@
+{
+  "id": "paste-in-place",
+  "name": "Paste in Place",
+  "category": "Editing",
+  "version": "1.0.0",
+  "description": "Paste in Place and Paste on All Artboards: the copied objects come back exactly where they were, or at the same spot on every artboard.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Edit > Paste in Place (Ctrl+Shift+V): at the copied objects' own position, in front",
+    "Edit > Paste on All Artboards (Ctrl+Alt+Shift+V): a copy on every artboard (every page in print pages), at the same place on each as on the board it was copied from"
+  ]
+}

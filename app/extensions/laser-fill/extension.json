@@ -1,0 +1,20 @@
+{
+  "id": "laser-fill",
+  "name": "Fill Engrave",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "The Fill cut mode: the laser sweeps back and forth over the area, engraving exactly what is drawn, thick strokes included.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Interval between lines, and the angle they run at",
+    "Crosshatch goes over it again at right angles",
+    "Both ways, or always in one direction",
+    "Overscan has the head up to speed before it burns",
+    "Overlapping shapes join, or make holes",
+    "Everything in one sweep, or a shape at a time"
+  ]
+}

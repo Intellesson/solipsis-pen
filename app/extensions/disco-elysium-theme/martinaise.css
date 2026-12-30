@@ -1,0 +1,28 @@
+/* Martinaise: the watercolour layer behind the artwork (index.js). It sits
+   first in #stage, under the canvas, and never takes the mouse. Only opacity
+   and transform move, so the splashes cost the compositor and nothing else. */
+.mt-wash {
+  position: absolute; inset: 0; overflow: hidden; pointer-events: none;
+  background-position: 0 0, center; background-size: 160px 160px, cover; background-repeat: repeat, no-repeat;
+}
+.mt-splash {
+  position: absolute; left: var(--x); top: var(--y); width: var(--size); height: var(--size);
+  background: var(--sprite) center / contain no-repeat;
+  opacity: 0; will-change: transform, opacity;
+  animation: mt-bloom var(--dur) cubic-bezier(.3, .1, .4, 1) var(--delay) infinite;
+}
+@keyframes mt-bloom {
+  0%   { opacity: 0; transform: translate(-50%, -50%) rotate(var(--turn)) scale(.78); }
+  22%  { opacity: var(--peak); }
+  62%  { opacity: var(--peak); }
+  100% { opacity: 0; transform: translate(-50%, -50%) rotate(calc(var(--turn) + var(--spin))) scale(1.1); }
+}
+/* The app's pinks, in Martinaise's rust, ochre and teal. */
+#claude-stop-all { border-color: #e08a2c; border-radius: 0; background: #b5321a; color: #eadfc4; }
+#claude-stop-all:hover { background: #d9532a; }
+#claude-stop-all:disabled { background: #5a2418; border-color: #7d2b1b; color: #b8a47e; }
+.spd-panel .spd-row { background: linear-gradient(90deg, color-mix(in srgb, #d9532a 30%, transparent), color-mix(in srgb, #d9532a 30%, transparent)) left / var(--share, 0%) 100% no-repeat, var(--field); }
+.dock-home { background: linear-gradient(90deg, #b5321a, #e08a2c 33%, #d9c469 66%, #3f807c) top / 100% 2px no-repeat, linear-gradient(135deg, rgba(181, 50, 26, 0.2), rgba(224, 138, 44, 0.18) 33%, rgba(217, 196, 105, 0.14) 66%, rgba(63, 128, 124, 0.22)); }
+@media (prefers-reduced-motion: reduce) {
+  .mt-splash { animation: none; opacity: var(--peak); transform: translate(-50%, -50%) rotate(var(--turn)); }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "color-guide",
+  "name": "Color Guide",
+  "category": "Color",
+  "version": "1.0.0",
+  "description": "The Color Guide panel: harmony rules and variations worked out from the current colour.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Color Guide (Shift+F3), in the dock beside Color",
+    "Harmony rules: Complementary, Split Complementary, Triad, Tetrad, Analogous, Monochromatic, Shades, Compound, Pentagram, High Contrast and more",
+    "A grid of Tints/Shades, Warm/Cool or Vivid/Muted variations, with steps and variation",
+    "Click a colour to paint the fill or stroke; Save Colours to Swatches"
+  ]
+}

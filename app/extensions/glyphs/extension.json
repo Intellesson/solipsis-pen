@@ -1,0 +1,18 @@
+{
+  "id": "glyphs",
+  "name": "Glyphs",
+  "category": "Type",
+  "version": "1.0.0",
+  "description": "The Glyphs panel: every character a font has, in a grid, to insert into type with a double-click.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Type > Glyphs (Shift+Alt+F11)",
+    "The selected type's font, or the Character panel's; a font and style picker of its own",
+    "Show: Entire Font, or one Unicode block",
+    "Double-click a glyph to insert it at the Type tool's caret, or at the end of the selected type, in the letters' own style",
+    "Recently used glyphs along the top"
+  ]
+}

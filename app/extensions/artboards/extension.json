@@ -1,0 +1,17 @@
+{
+  "id": "artboards",
+  "name": "Artboards",
+  "category": "Medium",
+  "version": "1.0.0",
+  "description": "The medium every document starts in: artboards of any size, placed anywhere on the canvas, with the Artboard tool to draw, move and resize them.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["medium"],
+  "icon": "icon.svg",
+  "features": [
+    "The Artboard tool (Shift+O): drag to move an artboard with its artwork, Alt-drag to copy both",
+    "Handles to resize, and dragging on empty canvas to draw a new one",
+    "Medium > Artboards turns a document in another medium back into artboards"
+  ]
+}

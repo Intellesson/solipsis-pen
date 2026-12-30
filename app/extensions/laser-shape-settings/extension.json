@@ -1,0 +1,17 @@
+{
+  "id": "laser-shape-settings",
+  "name": "Shape Laser Settings",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "Gives chosen shapes a speed, power or passes of their own, apart from the rest of their layer.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Laser section in Properties, with artwork selected",
+    "Empty takes the layer's setting",
+    "Copies keep their settings"
+  ]
+}

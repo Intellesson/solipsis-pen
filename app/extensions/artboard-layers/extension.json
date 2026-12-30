@@ -1,0 +1,18 @@
+{
+  "id": "artboard-layers",
+  "name": "Artboard Layers",
+  "category": "Pages",
+  "version": "1.0.0",
+  "description": "Gives every artboard layers of its own in the Layers panel, instead of one list for the whole document.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "The Layers panel lists each artboard, or page, with the layers and artwork on it",
+    "Create New Layer makes a layer for the artboard you are working on, and artwork moved off that artboard goes to a layer of the one it lands on",
+    "Hide, lock, rename or delete a layer on one artboard without touching the others",
+    "Hide or lock everything on an artboard at once",
+    "Extensions > Artboard Layers turns it on and off"
+  ]
+}

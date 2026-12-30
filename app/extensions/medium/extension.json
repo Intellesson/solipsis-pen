@@ -1,0 +1,18 @@
+{
+  "id": "medium",
+  "name": "Medium",
+  "category": "Medium",
+  "version": "1.0.0",
+  "description": "What a document is made as, chosen from a library that grows: its menu and its box in the dock list every medium, the document's own ticked. Each medium is an extension of its own that adds itself here.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "A box in the dock with a button for every medium, the document's own lit",
+    "A menu of its own in the menu bar, and in Extensions",
+    "Asks whether to open a document in its saved medium or the one you are in",
+    "A document is in one medium at a time, and can go from one to another",
+    "Each medium is an extension of its own that needs this one"
+  ]
+}

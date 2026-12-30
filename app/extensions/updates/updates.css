@@ -1,0 +1,4 @@
+/* At the far right, where no panel comes over it; a theme's own mark there keeps beside it. */
+#statusbar .up-ready { margin-left: auto; padding: 0 calc(10rem / 12); height: calc(18rem / 12); border: 0; border-radius: calc(9rem / 12); background: var(--accent); color: var(--on-accent, #fff); font-size: calc(11rem / 12); cursor: pointer; }
+#statusbar .up-ready[hidden] { display: none; }
+#statusbar:has(.up-ready:not([hidden]))::after { margin-left: 0; }

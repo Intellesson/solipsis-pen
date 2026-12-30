@@ -1,0 +1,17 @@
+{
+  "id": "rasterize",
+  "name": "Rasterize",
+  "category": "Pictures",
+  "version": "1.0.0",
+  "description": "Rasterize: turns the selected artwork into one picture, drawn as exports draw it, in its place.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Object > Rasterize…",
+    "Resolution: Screen (72 ppi), Medium (150), High (300) or Other",
+    "White or transparent background, anti-aliasing None or Art Optimized",
+    "Add Around Object, one undo step"
+  ]
+}

@@ -1,0 +1,45 @@
+/* A chained document's tab: a link, its place in the chain and a line along the top. */
+.doc-tab-mark[data-mark="chain"] { color: #ffb547; font-variant-numeric: tabular-nums; }
+.doc-tab:has(.doc-tab-mark[data-mark="chain"]) { box-shadow: inset 0 2px 0 #ffb547; }
+
+/* The chain's documents, under the document tabs. */
+.dchain-bar { display: flex; flex: none; height: calc(28rem / 12); background: var(--bg); border-bottom: 1px solid var(--line); user-select: none; }
+.dchain-bar[hidden], body.full-screen .dchain-bar { display: none; }
+.dchain-chips { display: flex; flex: 1; min-width: 0; align-items: center; gap: calc(3rem / 12); overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+.dchain-chips::-webkit-scrollbar { display: none; }
+.dchain-chip { display: flex; flex: none; align-items: center; gap: calc(6rem / 12); height: calc(20rem / 12); padding: 0 calc(9rem / 12); border: 0; border-radius: calc(10rem / 12); background: none; color: var(--muted); font: inherit; font-size: calc(11.5rem / 12); white-space: nowrap; cursor: pointer; }
+.dchain-chip.open { color: var(--text); }
+.dchain-chip:hover { background: var(--hover); color: var(--text); }
+.dchain-chip.active { background: #ffb547; color: #1d1405; cursor: default; }
+.dchain-chip-pages { opacity: 0.65; font-size: calc(10.5rem / 12); font-variant-numeric: tabular-nums; }
+.dchain-step { flex: none; width: calc(26rem / 12); padding: 0; border: 0; background: none; color: var(--text); font-size: calc(18rem / 12); line-height: 1; cursor: pointer; }
+.dchain-step:hover:not(:disabled) { background: var(--hover); }
+.dchain-step:disabled { opacity: 0.25; cursor: default; }
+
+/* On to the next document, below the last page, and back, above the first. */
+.dchain-go { position: absolute; transform: translate(-50%, -50%); display: flex; align-items: center; gap: calc(8rem / 12); max-width: 250px; padding: calc(7rem / 12) calc(16rem / 12); border: 1px solid #ffb547; border-radius: calc(18rem / 12); background: var(--bg); color: var(--text); font: inherit; white-space: nowrap; overflow: hidden; cursor: pointer; }
+.dchain-go[hidden] { display: none; }
+.dchain-go:hover { background: #ffb547; color: #1d1405; }
+.dchain-go > span:nth-child(2) { overflow: hidden; text-overflow: ellipsis; }
+.dchain-go .dchain-arrow { color: #ffb547; font-weight: 700; }
+.dchain-go:hover .dchain-arrow { color: inherit; }
+
+/* The New Chain… dialog. */
+dialog.dchain-dialog { width: calc(480rem / 12); max-width: 94vw; }
+dialog.dchain-dialog label { grid-template-columns: calc(130rem / 12) 1fr; }
+dialog.dchain-dialog .dchain-files-head { display: flex; justify-content: space-between; margin: 12px 0 4px; color: var(--muted); }
+dialog.dchain-dialog .dchain-files { display: flex; flex-direction: column; gap: 1px; height: calc(220rem / 12); overflow-y: auto; padding: 2px; background: var(--bg-deep, #1e1e1e); border: 1px solid var(--line, #1f1f1f); border-radius: 3px; }
+dialog.dchain-dialog .dchain-files.dropping { box-shadow: inset 0 0 0 1px var(--accent, #4a8cff); }
+dialog.dchain-dialog .dchain-file { display: grid; grid-template-columns: 22px 1fr 20px 20px 20px; gap: 4px; align-items: center; padding: 3px 4px; border-radius: 3px; cursor: grab; }
+dialog.dchain-dialog .dchain-file:hover { background: var(--hover); }
+dialog.dchain-dialog .dchain-file.drop-before { box-shadow: inset 0 2px 0 var(--accent, #4a8cff); }
+dialog.dchain-dialog .dchain-num { color: var(--muted, #999); text-align: right; }
+dialog.dchain-dialog .dchain-fname { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+dialog.dchain-dialog .dchain-fname small { display: block; color: var(--muted, #999); font-size: calc(10.5rem / 12); overflow: hidden; text-overflow: ellipsis; }
+dialog.dchain-dialog .dchain-file button { padding: 0; width: 20px; height: 20px; font-size: 9px; line-height: 1; border: 0; background: none; color: inherit; opacity: 0.6; cursor: pointer; }
+dialog.dchain-dialog .dchain-file button:hover:not(:disabled) { opacity: 1; background: var(--hover); }
+dialog.dchain-dialog .dchain-file button:disabled { opacity: 0.2; cursor: default; }
+dialog.dchain-dialog .dchain-file button[data-act="remove"] { font-size: 14px; }
+dialog.dchain-dialog .dchain-files-empty { margin: auto; padding: 0 30px; color: var(--muted, #999); text-align: center; line-height: 1.5; }
+dialog.dchain-dialog .dchain-files-tools { display: flex; gap: 6px; margin: 6px 0 4px; }
+dialog.dchain-dialog p.note { max-width: none; margin: 4px 0 8px; }

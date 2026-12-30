@@ -1,0 +1,19 @@
+{
+  "id": "laser-gcode",
+  "name": "G-code Export",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "Writes the laser job as plain G-code (File > Export > G-code), set up to suit whatever machine reads it.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Plain G0, G1, F and S in millimetres, with no maker's extras",
+    "Laser by M4, M3 or a fan output, with power in the moves or on its own line",
+    "Full Power, start and end lines and air assist are set in Window > Laser",
+    "The laser is off on every travel move and at the end",
+    "Asks first if the job goes off the bed"
+  ]
+}

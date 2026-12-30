@@ -1,0 +1,20 @@
+{
+  "id": "cosmos-theme",
+  "name": "Cosmos Theme",
+  "category": "Themes",
+  "version": "1.0.0",
+  "description": "Deep space: a field of stars and faint nebulae behind the artwork, midnight blue panels, starlight for what is picked.",
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Themes > Cosmos",
+    "Stars and nebulae behind the artwork, slowly drifting and twinkling; still while another window is in front",
+    "Midnight panels with starlight blue",
+    "The loading bar runs through a nebula's colours"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": [
+    "themes"
+  ]
+}

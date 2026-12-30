@@ -1,0 +1,16 @@
+{
+  "id": "versions",
+  "name": "Versions",
+  "category": "Extensions",
+  "version": "1.0.0",
+  "description": "Every change to the app is kept as a version in your workspace. This panel lists them and brings back any of them.",
+  "icon": "icon.svg",
+  "features": [
+    "The Versions panel: every change to the app, newest first",
+    "Goes back to any version, without losing later ones",
+    "The Changes panel: accept or undo what an agent changed"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js"
+}

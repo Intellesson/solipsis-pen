@@ -1,0 +1,25 @@
+{
+  "id": "map-stamps",
+  "name": "Map Stamps",
+  "category": "Role Play",
+  "medium": "role-play",
+  "version": "1.0.0",
+  "description": "Ready-drawn things to put on maps: floor tiles, trees, rocks, furniture, dungeon fittings, camps, and signs for towns, castles and ruins. Each is an ordinary group you can recolor and take apart.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["role-play"],
+  "icon": "icon.svg",
+  "features": [
+    "The Map Stamps panel in the Window menu, with a search",
+    "Custom stamps from selected artwork, kept with the document",
+    "Export custom stamps to a file and import them into another map",
+    "Click to place, drag to scatter",
+    "Floor tiles, one to a square: drag to lay them, Alt-drag to take them away (rock closes in), and drop another in place of one",
+    "Categories that pick the layer: floor, wall, floor detail, object, overhead and bubble edge",
+    "Size in squares, turn, random turn and size, spacing, tint",
+    "Placed on the squares, or freely",
+    "[ and ] change the size, comma and full stop turn",
+    "Agents draw new ones into the custom stamps"
+  ]
+}

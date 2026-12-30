@@ -1,0 +1,17 @@
+.color-guide .cg-top { display: flex; gap: 6px; align-items: center; }
+.color-guide .cg-base { flex: none; width: 22px; height: 22px; border: 1px solid #111; box-shadow: inset 0 0 0 1px #fff3; padding: 0; }
+.color-guide .cg-top select { flex: 1; min-width: 0; }
+.color-guide .cg-strip { display: flex; height: 18px; margin: 6px 0 8px; border: 1px solid #111; }
+.color-guide .cg-strip .cg-chip { flex: 1; height: 100%; }
+.color-guide .cg-chip { border: 0; padding: 0; margin: 0; border-radius: 0; cursor: pointer; min-width: 0; }
+.color-guide .cg-chip:hover { outline: 1px solid #fff; outline-offset: -1px; position: relative; z-index: 1; }
+.color-guide .cg-heads { display: flex; justify-content: space-between; color: var(--muted); font-size: calc(10rem / 12); margin-bottom: 2px; }
+.color-guide .cg-grid { display: grid; gap: 1px; border: 1px solid #111; background: #111; }
+.color-guide .cg-row { display: flex; gap: 1px; height: 16px; }
+.color-guide .cg-row .cg-chip { flex: 1; height: 100%; }
+.color-guide .cg-row .cg-chip.mid { flex: 1.6; box-shadow: inset 0 0 0 1px #0006; }
+.color-guide .cg-foot { display: flex; gap: 8px; align-items: center; margin-top: 8px; }
+.color-guide .cg-foot label { display: flex; gap: 4px; align-items: center; color: var(--muted); }
+.color-guide .cg-foot input[type=number] { width: 3.5em; }
+.color-guide .cg-foot input[type=range] { width: 64px; }
+.color-guide .cg-foot .ic { margin-left: auto; }

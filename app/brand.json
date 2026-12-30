@@ -1,0 +1,16 @@
+{
+  "//": "The program's name, kept here and nowhere else (see the Naming section of CLAUDE.md). 'name' is what people and agents see; changing it moves nothing. 'id' is what's stored: the document's format, the marks in .ai files, the user data folder, the page's origin and the MCP server's name. Change it only with the old one added to 'formerIds', so old documents, .ai files and settings still open. 'ext' is our documents' extension; put an old one in 'formerExts' so those files still open. 'chainExt' is a Document Chain file's extension (app/extensions/document-chain), 'packExt' an extension package's (app/extensions/extension-sharing).",
+  "name": "Solipsis Pen",
+  "tagline": "Graphic Designers' Studio",
+  "formerNames": ["Solipsis"],
+  "id": "solipsis",
+  "formerIds": ["vecta"],
+  "ext": "solp",
+  "formerExts": ["vecta"],
+  "chainExt": "solpchain",
+  "packExt": "solpex",
+  "updates": { "repo": "charliolesen/solipsis-releases", "tag": "pen-" },
+  "library": { "repo": "charliolesen/solipsis-extensions", "folder": "pen" },
+  "publisher": "Intellesson Software",
+  "publisherId": "com.intellesson"
+}

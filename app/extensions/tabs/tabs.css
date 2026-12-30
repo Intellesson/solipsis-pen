@@ -1,0 +1,18 @@
+.tabs-panel .tb-kinds { display: flex; gap: 2px; margin-bottom: 6px; }
+.tabs-panel .tb-kinds .ic.on { background: var(--hover, #444); }
+.tabs-panel .tb-kinds svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.3; }
+.tabs-panel .tb-kinds svg .solid { fill: currentColor; stroke: none; }
+.tabs-panel .tb-fields { display: grid; grid-template-columns: 1fr; gap: 4px; }
+.tabs-panel .tb-fields label { display: grid; grid-template-columns: 5.5em 1fr; align-items: center; color: var(--muted); }
+.tabs-panel .tb-buttons { display: flex; gap: 6px; margin-top: 8px; }
+.tabs-panel .tb-buttons button { flex: 1; }
+.tabs-ruler { position: fixed; z-index: 30; height: 24px; background: #e8e8e8; border: 1px solid #555; box-shadow: 0 2px 6px #0006; cursor: copy; overflow: hidden; }
+.tabs-ruler svg { display: block; overflow: visible; }
+.tabs-ruler svg path { stroke: #333; stroke-width: 1; fill: none; }
+.tabs-ruler svg .solid { fill: #333; stroke: none; }
+.tabs-ruler svg text { font: 8px sans-serif; fill: #333; }
+.tabs-ruler .tb-stop { cursor: ew-resize; }
+.tabs-ruler .tb-stop path { stroke: #000; stroke-width: 1.5; }
+.tabs-ruler .tb-stop.picked path { stroke: #1473e6; }
+.tabs-ruler .tb-stop.picked .solid { fill: #1473e6; }
+.tabs-ruler.removing { opacity: 0.6; }

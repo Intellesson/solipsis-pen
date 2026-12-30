@@ -1,0 +1,18 @@
+{
+  "id": "find-font",
+  "name": "Find Font",
+  "category": "Type",
+  "version": "1.0.0",
+  "description": "Find Font: lists the fonts the document's type uses, flags those not installed, and replaces one with another.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Type > Find Font…, a small window that stays open while you work",
+    "Every family and style in the document, letters of mixed type included, with how many type objects use it",
+    "Fonts that aren't installed are marked as missing",
+    "Replace With a font from the document or any installed font",
+    "Find selects the type using it; Change replaces it in the selected type, Change All everywhere (one undo step)"
+  ]
+}

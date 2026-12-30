@@ -1,0 +1,3 @@
+.lz-tab-under, .lz-tab { fill: none; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; pointer-events: none; }
+.lz-tab-under { stroke: #fff; stroke-width: 9; }
+.lz-tab { stroke: #111; stroke-width: 6; }

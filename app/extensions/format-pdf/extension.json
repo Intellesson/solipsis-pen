@@ -1,0 +1,17 @@
+{
+  "id": "format-pdf",
+  "name": "PDF",
+  "category": "File Formats",
+  "version": "1.0.0",
+  "description": "Opens and places PDF files, a page per artboard, and exports PDFs: presets, picture compression, bleed, printer's marks and CMYK.",
+  "icon": "icon.svg",
+  "features": [
+    "Opens and places PDFs, one artboard per page",
+    "Exports PDFs with presets and picture compression",
+    "Bleed, crop marks and printer's marks",
+    "Exact CMYK numbers for print"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js"
+}

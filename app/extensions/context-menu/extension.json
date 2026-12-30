@@ -1,0 +1,18 @@
+{
+  "id": "context-menu",
+  "name": "Context Menu",
+  "category": "Editing",
+  "version": "1.0.0",
+  "description": "Right-clicking the canvas opens a menu of what can be done there: right-clicking an object selects it first.",
+  "icon": "icon.svg",
+  "features": [
+    "Undo, Redo, Cut, Copy and Paste",
+    "Isolate Selected Group, Group and Ungroup, Join, Expand",
+    "Clipping masks and compound paths, made and released",
+    "Transform and Arrange submenus",
+    "Collect For Export"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js"
+}

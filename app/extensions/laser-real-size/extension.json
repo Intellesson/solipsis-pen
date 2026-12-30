@@ -1,0 +1,17 @@
+{
+  "id": "laser-real-size",
+  "name": "Real Size",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "The selection's place and size in millimetres, measured from the machine's origin, in Properties.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "X, Y, width and height in mm, without the thickness of the stroke",
+    "Type a number to move or resize",
+    "Keep Proportions changes both sides together"
+  ]
+}

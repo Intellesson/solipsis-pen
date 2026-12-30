@@ -1,0 +1,22 @@
+/* The Brushes panel. */
+.brushes-panel .br-list { display: flex; flex-direction: column; gap: 1px; max-height: calc(340rem / 12); overflow-y: auto; }
+.brushes-panel .br-row { display: flex; align-items: center; gap: 8px; padding: 2px 4px; border-radius: 3px; cursor: default; }
+.brushes-panel .br-row:hover { background: var(--hover); }
+.brushes-panel .br-row.on { background: var(--bg-deep); box-shadow: inset 0 0 0 1px var(--accent, #4a8cff); }
+.brushes-panel svg.br-prev { flex: none; width: 96px; height: 20px; fill: none; stroke: none; background: #fff; border-radius: 2px; }
+.brushes-panel .br-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brushes-panel .br-foot { display: flex; justify-content: flex-end; gap: 2px; margin: calc(8rem / 12) calc(-10rem / 12) calc(-10rem / 12); padding: 3px 10px 4px; border-top: 1px solid var(--line); }
+/* A brush library (Open Brush Library): a small floating panel. */
+.brush-library { position: fixed; z-index: 900; width: calc(260rem / 12); display: flex; flex-direction: column; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45); color: var(--text); }
+.brush-library .bl-head { display: flex; align-items: center; gap: 6px; padding: 4px 6px 4px 10px; background: var(--bg-deep); border-bottom: 1px solid var(--line); border-radius: 4px 4px 0 0; cursor: move; }
+.brush-library .bl-title { flex: 1; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brush-library .bl-close { border: 0; background: none; color: var(--muted); font-size: calc(16rem / 12); line-height: 1; padding: 0 4px; }
+.brush-library .bl-close:hover { color: var(--text); }
+.brush-library .bl-list { display: flex; flex-direction: column; gap: 1px; padding: 4px; max-height: calc(360rem / 12); overflow-y: auto; }
+.brush-library .br-row { display: flex; align-items: center; gap: 8px; padding: 2px 4px; border-radius: 3px; cursor: default; }
+.brush-library .br-row:hover { background: var(--hover); }
+.brush-library .br-row.on { background: var(--select-row); }
+.brush-library svg.br-prev { flex: none; width: 96px; height: 20px; fill: none; stroke: none; background: #fff; border-radius: 2px; }
+.brush-library .br-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brush-library .bl-foot { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 4px 8px; border-top: 1px solid var(--line); }
+.brush-library .bl-count { color: var(--muted); }

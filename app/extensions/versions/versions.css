@@ -1,0 +1,16 @@
+.vs-body { display: flex; flex-direction: column; gap: 6px; max-height: 70vh; }
+.vs-bar { display: flex; gap: 6px; align-items: center; }
+.vs-bar .grow { flex: 1; }
+.vs-note { font-size: calc(11rem / 12); color: var(--muted); line-height: 1.35; }
+.vs-safe { background: #5a3d00; color: #ffd27a; padding: 4px 6px; border-radius: 3px; font-size: calc(11rem / 12); }
+.vs-list { overflow-y: auto; min-height: 0; display: flex; flex-direction: column; gap: 2px; }
+.vs-row { padding: 5px 6px; border-radius: 3px; background: var(--bg-deep); display: grid; grid-template-columns: 1fr auto; gap: 2px 6px; }
+.vs-row.now { outline: 1px solid var(--accent); }
+.vs-msg { color: var(--text); font-size: calc(12rem / 12); overflow-wrap: anywhere; }
+.vs-meta, .vs-files { grid-column: 1; color: var(--muted); font-size: calc(10.5rem / 12); overflow-wrap: anywhere; }
+.vs-tag { font-size: calc(10rem / 12); color: #9fd0ff; margin-left: 4px; }
+.vs-row button { grid-row: 1 / span 3; grid-column: 2; align-self: center; }
+.vs-body button { background: var(--hover); color: var(--text); border: 1px solid var(--line); border-radius: 3px; padding: 2px 8px; font: inherit; font-size: calc(11rem / 12); cursor: pointer; }
+.vs-body button:hover { background: #4a4a4a; }
+.vs-check { display: flex; align-items: center; gap: 6px; font-size: calc(11rem / 12); color: var(--muted); padding-top: 2px; }
+.vs-mods { margin-top: 12px; }

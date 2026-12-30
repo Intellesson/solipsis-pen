@@ -1,0 +1,16 @@
+{
+  "id": "compressed-saving",
+  "name": "Compressed Saving",
+  "category": "Files",
+  "version": "1.0.0",
+  "description": "Saves documents as smaller files, with nothing lost. Off until you turn it on.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "File > Compressed Saving: on or off for every document you save",
+    "Pictures and artwork stay exactly as they are",
+    "Compressed documents open as usual, even with this turned off"
+  ]
+}

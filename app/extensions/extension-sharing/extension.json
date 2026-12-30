@@ -1,0 +1,19 @@
+{
+  "id": "extension-sharing",
+  "name": "Extension Sharing",
+  "category": "Extensions",
+  "version": "1.0.0",
+  "description": "Packs your extensions into a file to share, and installs ones other people made. An agent checks each package first.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Export Extensions: one or several in a single file, with what they need",
+    "Extensions > Import Extensions: also by opening or dropping the file",
+    "Agent Backdoor reads every file for anything harmful, both ways",
+    "Looks for keys, folders and email addresses of yours before you share",
+    "Warns before anything is installed, and more so without a check",
+    "What you install waits in Changes, where it can be undone"
+  ]
+}

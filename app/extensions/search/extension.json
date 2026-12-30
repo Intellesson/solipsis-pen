@@ -1,0 +1,16 @@
+{
+  "id": "search",
+  "name": "Search",
+  "category": "Interface",
+  "version": "1.0.0",
+  "description": "A search bar above Properties that finds any tool, panel or menu item by its name or by what it does.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Enter picks the tool, opens the panel or runs the menu item",
+    "Shows where each menu item is, and its shortcut",
+    "Finds what extensions add too"
+  ]
+}

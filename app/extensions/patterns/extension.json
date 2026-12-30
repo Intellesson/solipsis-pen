@@ -1,0 +1,18 @@
+{
+  "id": "patterns",
+  "name": "Patterns",
+  "category": "Drawing",
+  "version": "1.0.0",
+  "description": "Pattern swatches: turn artwork into a repeating tile and fill shapes with it.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Object > Pattern > Make: the selection becomes a pattern swatch, with Pattern Options (name, Grid, Brick by Row or Brick by Column, width, height, spacing)",
+    "Object > Pattern > Edit Pattern, or double-click a pattern swatch, with a live preview",
+    "Pattern swatches in the Swatches panel with a tile picture; click one to fill the selected paths",
+    "Transform Pattern Tiles: tiles move, turn and scale with their objects",
+    "Drawn the same on the canvas and in every export; .ai gets the tiles expanded and clipped"
+  ]
+}

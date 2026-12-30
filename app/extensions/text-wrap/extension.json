@@ -1,0 +1,17 @@
+{
+  "id": "text-wrap",
+  "name": "Text Wrap",
+  "category": "Type",
+  "version": "1.0.0",
+  "description": "Text wrap: objects above area type or boxed type push its lines out of their outline, or keep them inside it.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Object > Text Wrap > Make, Release and Text Wrap Options… (Offset, Invert Wrap)",
+    "Lines keep clear of a path's own outline, or a picture's or type's box, widened by the offset",
+    "Moving, reshaping or restacking a wrap object sets the type again at once",
+    "The wrapped lines are ordinary outlines, so exports and the app without this extension show them"
+  ]
+}

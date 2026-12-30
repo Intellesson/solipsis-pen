@@ -1,0 +1,17 @@
+{
+  "id": "tabs",
+  "name": "Tabs",
+  "category": "Type",
+  "version": "1.0.0",
+  "description": "The Tabs panel: tab stops in point and area type, set on a ruler over the type.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Type > Tabs (Shift+Ctrl+T)",
+    "A ruler over the selected type: click to add a stop, drag to move it, drag it off to remove it",
+    "Left, Centre, Right and Decimal stops, with X, Leader and Align On",
+    "Clear All and Repeat Tab; past the last stop, tabs jump every half inch"
+  ]
+}

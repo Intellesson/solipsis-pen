@@ -1,0 +1,17 @@
+{
+  "id": "laser-line",
+  "name": "Line Cut",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "The Line cut mode: the laser follows the outline, for cutting through and scoring.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Strokes are followed down their middle, however thick they are drawn",
+    "Fills and type are followed round their edge",
+    "A shape with a fill and a stroke in one colour is followed once"
+  ]
+}

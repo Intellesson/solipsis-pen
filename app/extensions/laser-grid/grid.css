@@ -1,0 +1,10 @@
+.lz-bed-grid #rg-grid { display: none; }
+:is(#lz-bed, #lz-grid) path { fill: none; stroke-width: 1; vector-effect: non-scaling-stroke; }
+:is(#lz-bed, #lz-grid) .fine { stroke: #dfe6ee; }
+:is(#lz-bed, #lz-grid) .mid { stroke: #c3cedb; }
+:is(#lz-bed, #lz-grid) .major { stroke: #93a4b8; }
+#lz-grid .edge { stroke: #e0503a; }
+:is(#lz-bed, #lz-grid) text { fill: var(--text); fill-opacity: 0.75; font-family: inherit; }
+:is(#lz-bed, #lz-grid) .bed { fill: #fff; stroke: #000; stroke-opacity: 0.55; }
+.lz-bed-grid .ov-name, .lz-bed-grid .ov-name.active, #lz-grid text { fill: #1c1f26; fill-opacity: 1; stroke: #fff; stroke-width: 3; stroke-opacity: 0.85; stroke-linejoin: round; paint-order: stroke; }
+#lz-grid text { stroke-width: 0.25em; vector-effect: none; }

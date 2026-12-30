@@ -1,0 +1,16 @@
+{
+  "id": "text-boxes",
+  "name": "Text Boxes",
+  "category": "Type",
+  "version": "1.0.0",
+  "description": "Type that came in as separate lines is edited as the one text box it was, and type converts between point type and area type.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Clicking a line of a split-up paragraph with the Type tool edits the whole paragraph, wrapping as you type",
+    "Type > Join Lines into Text Box, for the selected lines",
+    "Type > Convert to Area Type and Convert to Point Type"
+  ]
+}

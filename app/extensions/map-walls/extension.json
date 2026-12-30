@@ -1,0 +1,21 @@
+{
+  "id": "map-walls",
+  "name": "Map Walls and Lights",
+  "category": "Role Play",
+  "medium": "role-play",
+  "version": "1.0.0",
+  "description": "Walls, doors, windows and lights on maps. They are drawn with the map, and a Universal VTT export hands them to the virtual tabletop so its line of sight and lighting work at once.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["role-play"],
+  "icon": "icon.svg",
+  "features": [
+    "The Wall tool draws along the grid's corners; click the first point to close a room",
+    "The Door tool puts a door or window in a wall",
+    "The Light tool: range, color, brightness, and whether walls stop it",
+    "Walls Around Floor walls in the terrain that is selected",
+    "Unseen walls that stop sight and aren't drawn",
+    "A map_walls tool for agents"
+  ]
+}

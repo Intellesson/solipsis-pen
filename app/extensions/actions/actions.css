@@ -1,0 +1,24 @@
+/* The Actions panel (actions). */
+.actions-panel .act-list { max-height: calc(320rem / 12); min-height: calc(120rem / 12); overflow-y: auto; border: 1px solid var(--line); user-select: none; }
+.actions-panel .act-row { display: flex; align-items: center; gap: 2px; min-height: calc(20rem / 12); padding-right: 4px; border-bottom: 1px solid var(--line); cursor: default; }
+.actions-panel .act-row.sel { background: var(--accent); color: #fff; }
+.actions-panel .act-row.off .act-name { opacity: 0.5; }
+.actions-panel .act-col { flex: none; width: calc(18rem / 12); height: calc(18rem / 12); padding: 0; border: 0; border-right: 1px solid var(--line); background: none; color: inherit; display: inline-flex; align-items: center; justify-content: center; }
+.actions-panel .act-col svg { width: calc(12rem / 12); height: calc(12rem / 12); fill: none; stroke: currentColor; stroke-width: 1.4; visibility: hidden; }
+.actions-panel .act-col.on svg { visibility: visible; }
+.actions-panel .act-tw { flex: none; width: calc(14rem / 12); text-align: center; }
+.actions-panel .act-tw::before { content: '\25B8'; font-size: 0.85em; }
+.actions-panel .act-tw.open::before { content: '\25BE'; }
+.actions-panel .lvl1 .act-tw { margin-left: calc(12rem / 12); }
+.actions-panel .lvl2 .act-name { padding-left: calc(40rem / 12); }
+.actions-panel .act-ic svg { width: calc(14rem / 12); height: calc(14rem / 12); fill: none; stroke: currentColor; stroke-width: 1.2; vertical-align: middle; }
+.actions-panel .act-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.actions-panel .act-detail { margin-left: 6px; opacity: 0.6; }
+.actions-panel .act-key { flex: none; opacity: 0.7; font-size: 0.9em; }
+.actions-panel .act-row.rec .act-name::after { content: ' \25CF'; color: #e04040; }
+.actions-panel .act-foot { display: flex; align-items: center; gap: 2px; margin-top: 4px; }
+.actions-panel .act-foot .grow { flex: 1; }
+.actions-panel .act-foot button svg { fill: none; stroke: currentColor; }
+.actions-panel .act-recbtn.on { color: #e04040; }
+.actions-panel .act-foot button.on:not(.act-recbtn) { color: var(--accent); }
+.actions-panel .act-foot button:disabled { opacity: 0.4; }

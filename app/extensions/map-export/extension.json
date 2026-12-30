@@ -1,0 +1,21 @@
+{
+  "id": "map-export",
+  "name": "Map Export",
+  "category": "Role Play",
+  "medium": "role-play",
+  "version": "1.0.0",
+  "description": "Exports maps for virtual tabletops such as Roll20 and Foundry: at exactly so many pixels a square, as a picture or as Universal VTT with the grid, walls, doors and lights in it.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["role-play"],
+  "icon": "icon.svg",
+  "features": [
+    "File > Export > Map for Virtual Tabletop",
+    "70 pixels a square for Roll20, 100 for Foundry, or any number",
+    "Universal VTT: walls cut at doors, windows, lights and their colors",
+    "PNG or JPEG for everything else, hex maps included",
+    "With or without the grid drawn in",
+    "GM Only layers left out unless you ask for the GM's map"
+  ]
+}

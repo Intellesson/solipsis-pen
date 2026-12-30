@@ -1,0 +1,17 @@
+{
+  "id": "separations",
+  "name": "Separations Preview",
+  "category": "Print",
+  "version": "1.0.0",
+  "description": "The Separations Preview panel: see the canvas with only some of the process inks.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Separations Preview, in the dock beside Info",
+    "Overprint Preview, then Cyan, Magenta, Yellow and Black with an eye each, and CMYK for all four",
+    "Hidden inks drop out of the canvas: colours by their own ink numbers, RGB colours and pictures as they would separate",
+    "Only the canvas changes, never the document or exports; off when the panel closes"
+  ]
+}

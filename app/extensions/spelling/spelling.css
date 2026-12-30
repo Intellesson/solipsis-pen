@@ -1,0 +1,20 @@
+.spelling {
+  position: fixed; top: 90px; right: 560px; z-index: 50;
+  width: calc(300rem / 12); padding: 12px 14px;
+  border: 1px solid #111; border-radius: 6px;
+  background: var(--bg); color: var(--text);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+.spelling h2 { margin: 0 0 8px; font-size: calc(13rem / 12); cursor: move; user-select: none; }
+.spelling .spelling-status { min-height: 1.2em; margin: 4px 0; color: var(--muted); font-size: calc(11.5rem / 12); }
+.spelling > input, .spelling > select, .spelling label select { width: 100%; box-sizing: border-box; }
+.spelling > input { font-weight: 600; }
+.spelling > label[hidden] { display: none; }
+.spelling > label:not([hidden]) { display: grid; grid-template-columns: calc(80rem / 12) 1fr; align-items: center; margin: 6px 0; }
+.spelling > select { height: calc(110rem / 12); padding: 2px 0; appearance: auto; margin-top: 2px; background: var(--field, #2a2a2a); color: var(--text); border: 1px solid #151515; }
+.spelling .buttons { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; margin-top: 8px; }
+.spelling button { padding: 2px 10px; border: 1px solid #151515; border-radius: 3px; background: #454545; }
+.spelling button:hover:not(:disabled) { background: #505050; }
+.spelling button:disabled { opacity: 0.45; }
+.spelling button.default { background: var(--accent); color: #fff; }
+.spell-squiggle { fill: none; stroke: #e0281e; stroke-width: 1; stroke-linejoin: round; pointer-events: none; }

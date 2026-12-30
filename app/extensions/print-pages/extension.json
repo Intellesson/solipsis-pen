@@ -1,0 +1,22 @@
+{
+  "id": "print-pages",
+  "name": "Print Pages",
+  "category": "Medium",
+  "version": "1.1.0",
+  "description": "A medium in which the artboards are pages, as in InDesign (Medium > Print Pages): pages in order or as spreads, parent pages and an Overflow board.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["medium"],
+  "icon": "icon.svg",
+  "features": [
+    "Converts an artboard document into pages, and back, always on an untitled copy of a saved file",
+    "Pages in a column, or as spreads of facing pages",
+    "Parent pages, lettered A, B, C, drawn under the pages that use them",
+    "An Overflow board for artwork off the pages and the artwork of deleted pages",
+    "The Pages panel: thumbnails, reordering by dragging, applying parents",
+    "Document Setup: facing pages, bleed, margins and the gap between pages",
+    "Bleed and margin guides on every page",
+    "A pages tool for agents"
+  ]
+}

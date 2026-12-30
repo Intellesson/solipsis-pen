@@ -1,0 +1,20 @@
+{
+  "id": "actions",
+  "name": "Actions",
+  "category": "Automation",
+  "version": "1.0.0",
+  "description": "The Actions panel: record a run of menu commands with their dialogs' answers and play it back with a click or a function key.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Actions (Alt+F9), in the dock beside Align",
+    "Action sets of actions, each a list of menu commands with the answers their dialogs were given",
+    "Record, Stop and Play; play an action, or from the selected step",
+    "Per step: include or skip it, and show its dialog or replay the recorded answers",
+    "Function keys F2 to F12, with Shift and Ctrl, play an action",
+    "Insert Menu Item, Insert Stop, Batch over every open document",
+    "Save and load action sets as files; each played action is one undo step"
+  ]
+}

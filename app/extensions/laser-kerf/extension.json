@@ -1,0 +1,18 @@
+{
+  "id": "laser-kerf",
+  "name": "Kerf",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "Makes up for the width the beam burns away, so that parts come out the size they were drawn.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "A Kerf setting on every layer in Line mode",
+    "Outer edges move out and holes move in, by half the kerf",
+    "Holes are found by what is inside what, in one object or several",
+    "The artwork itself doesn't change"
+  ]
+}

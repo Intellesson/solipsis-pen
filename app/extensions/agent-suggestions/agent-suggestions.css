@@ -1,0 +1,18 @@
+/* The Agent Suggestions panel (agent-suggestions). */
+.dock-panel[data-panel="agent-suggestions"] { --panel-h: 560; }
+.as-panel { display: flex; flex-direction: column; min-height: 0; }
+.as-panel .as-list { flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: thin; }
+.as-panel summary { padding: calc(6rem / 12) calc(10rem / 12); color: var(--muted); cursor: default; }
+.as-panel .as-n { font-variant-numeric: tabular-nums; }
+.as-panel .as-row { padding: calc(8rem / 12) calc(10rem / 12); border-top: 1px solid var(--line); }
+.as-panel .as-top { display: flex; align-items: baseline; gap: calc(8rem / 12); }
+.as-panel .as-link { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--accent); text-decoration: underline; cursor: pointer; }
+.as-panel .as-sure { margin-left: auto; flex: none; color: var(--muted); font-size: calc(11rem / 12); }
+.as-panel .as-gone { color: var(--muted); }
+.as-panel .as-what { margin-top: calc(3rem / 12); overflow-wrap: anywhere; user-select: text; }
+.as-panel .as-why { margin-top: calc(2rem / 12); color: var(--muted); overflow-wrap: anywhere; user-select: text; }
+.as-panel .as-acts { display: flex; flex-wrap: wrap; gap: calc(5rem / 12); margin-top: calc(6rem / 12); }
+.as-panel .as-empty { padding: calc(10rem / 12); color: var(--muted); }
+.as-panel .as-foot { flex: none; display: flex; align-items: center; gap: calc(6rem / 12); padding: calc(6rem / 12) calc(10rem / 12); border-top: 1px solid var(--line); }
+.as-panel .as-foot .set-rows { flex: 1; min-width: 0; display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: calc(6rem / 12); margin: 0; padding: 0; }
+.as-panel .as-foot .set-rows > * { margin: 0; align-self: center; }

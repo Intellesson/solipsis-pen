@@ -1,0 +1,19 @@
+{
+  "id": "new-document",
+  "name": "New Document",
+  "category": "Files",
+  "version": "2.0.0",
+  "description": "File > New as a page of its own: your projects with how many pages or artboards each has, and New Document beside them, with blank presets for mobile, web, print, art and video, presets of your own, and the details before the document is made.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "The app starts on it, and comes back to it once the last document closes",
+    "Projects: the files last opened, with their pages or artboards, folder and when; search them, or drop a file on the page to open it",
+    "File > New (Ctrl+N), File > Projects and the + after the last tab open it; File > New Blank Document (Ctrl+Alt+N) makes one at once",
+    "Recent, Saved, Mobile, Web, Print, Art & Illustration and Film & Video presets; double-click one to create it",
+    "Preset Details: name, width and height in pixels, points, picas, inches, millimetres or centimetres, orientation, artboards, bleed with linked sides, RGB or CMYK, Artboards or Print Pages",
+    "Save the details as a preset of your own"
+  ]
+}

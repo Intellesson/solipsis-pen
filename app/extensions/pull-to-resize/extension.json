@@ -1,0 +1,20 @@
+{
+  "id": "pull-to-resize",
+  "name": "Pull to Resize",
+  "category": "Web Layout",
+  "medium": "web-layout",
+  "version": "1.0.0",
+  "description": "For the Web Layout medium: pull the handle on the page's right edge and see the page at any width, as a browser's developer tools show it. It changes from one size's layout to the next as you pass each breakpoint, and + keeps the width you stop at as a size.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["web-layout"],
+  "icon": "icon.svg",
+  "features": [
+    "A handle on the page's right edge",
+    "The page refitted as you pull, its width shown",
+    "A line at every breakpoint",
+    "Pull to the window's edge to zoom out and go wider",
+    "Nothing in the document changes unless you keep the width as a size"
+  ]
+}

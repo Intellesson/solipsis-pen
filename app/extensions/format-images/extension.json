@@ -1,0 +1,15 @@
+{
+  "id": "format-images",
+  "name": "Pictures",
+  "category": "File Formats",
+  "version": "1.0.0",
+  "description": "Opens and places PNG, JPEG, GIF and WebP pictures.",
+  "icon": "icon.svg",
+  "features": [
+    "Opens PNG, JPEG, GIF and WebP pictures as documents",
+    "Places pictures into a document"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js"
+}

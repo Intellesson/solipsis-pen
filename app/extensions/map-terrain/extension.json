@@ -1,0 +1,21 @@
+{
+  "id": "map-terrain",
+  "name": "Map Terrain",
+  "category": "Role Play",
+  "medium": "role-play",
+  "version": "1.0.0",
+  "description": "Paints terrain on maps: grass, forest, mountains, water, roads, dungeon floors and more, each drawn with its own detail and still an ordinary shape you can reshape and recolor.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["role-play"],
+  "icon": "icon.svg",
+  "features": [
+    "The Terrain Brush, and the Terrain panel in the Window menu",
+    "Paint freely, by whole squares or hexes, or drag out a room",
+    "Strokes of one terrain join where they touch; Alt rubs out",
+    "Density, detail size, roughness, edge and colors for each terrain",
+    "The same settings change terrain already painted, while it is selected",
+    "A map_terrain tool for agents"
+  ]
+}

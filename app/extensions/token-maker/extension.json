@@ -1,0 +1,18 @@
+{
+  "id": "token-maker",
+  "name": "Token Maker",
+  "category": "Role Play",
+  "version": "1.0.0",
+  "description": "Turns a picture or artwork into a round framed token for tabletop games, sized in squares, and exports it with a see-through background.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Token Maker > Make Token, Export Token",
+    "Plain, double, studded and dark-edged frames in any color",
+    "Zoom and move the artwork within the frame, shown as you do it",
+    "Several at once, one token for each",
+    "Export at an exact number of pixels, with nothing behind it"
+  ]
+}

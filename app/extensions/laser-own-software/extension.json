@@ -1,0 +1,18 @@
+{
+  "id": "laser-own-software",
+  "name": "Laser's Own Software",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "For a laser that only listens to the program it came with: Begin Job opens the job in that program, at the right size, to start from there.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["laser-connection", "laser-gcode", "format-dxf"],
+  "icon": "icon.svg",
+  "features": [
+    "Window > Laser > Board > Its Own Software",
+    "Choose the program once; each machine keeps the kind of file it takes: DXF, SVG or G-code",
+    "Sizes in millimetres, and colors kept for programs that cut by color"
+  ]
+}

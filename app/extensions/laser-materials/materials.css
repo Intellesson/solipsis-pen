@@ -1,0 +1,4 @@
+.lzm-table { display: grid; grid-template-columns: minmax(0, 1fr) repeat(3, calc(54rem / 12)); align-items: center; gap: calc(5rem / 12); }
+.lzm-table input { width: 100%; min-width: 0; box-sizing: border-box; }
+.lzm-table > span { color: var(--muted); }
+.lzm-head { font-size: calc(10.5rem / 12); }

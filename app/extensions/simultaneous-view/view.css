@@ -1,0 +1,2 @@
+.sv-button { margin-left: auto; padding: 0 calc(7rem / 12); }
+.sv-button svg { width: calc(16rem / 12); height: calc(16rem / 12); fill: none; stroke: currentColor; stroke-width: 1.2; }

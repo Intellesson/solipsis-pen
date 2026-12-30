@@ -1,0 +1,20 @@
+{
+  "id": "laser-tabs",
+  "name": "Holding Tabs",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.1.0",
+  "description": "Leaves small gaps uncut, so that parts stay in the sheet, warped wood included, until you push them out.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Cuts: Holding Tabs, Tab Every and Tab Width, on every layer in Line mode",
+    "A set number for each outline, and more round the bigger ones",
+    "Dots on the sheet show where they fall (Extensions > Lasercutting > Show Holding Tabs)",
+    "In the same place on every pass",
+    "Shapes that share an edge are held too",
+    "Preview and export say when a shape is too small for one"
+  ]
+}

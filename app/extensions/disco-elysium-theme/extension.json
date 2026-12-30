@@ -1,0 +1,23 @@
+{
+  "id": "disco-elysium-theme",
+  "name": "Martinaise Theme",
+  "category": "Themes",
+  "version": "1.1.0",
+  "description": "Martinaise in oil paint and watercolour: rust, bruised teal, nicotine yellow and soot, with every edge cut hard.",
+  "icon": "icon.svg",
+  "features": [
+    "Extensions > Themes > Martinaise",
+    "Watercolour washes behind the artwork, splashes slowly blooming and fading",
+    "Light on the machine: splashes painted once, then only faded and drifted",
+    "Holds still when the system asks for reduced motion",
+    "No round corners at all",
+    "Heavy shadows",
+    "The loading bar in bands of rust, yellow and teal"
+  ],
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": [
+    "themes"
+  ]
+}

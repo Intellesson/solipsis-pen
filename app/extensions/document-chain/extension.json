@@ -1,0 +1,25 @@
+{
+  "id": "document-chain",
+  "name": "Document Chain",
+  "category": "Pages",
+  "version": "2.1.0",
+  "description": "Chains several documents in a set order so they read, and can be formatted, as one continuous document, as an InDesign book.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "features": [
+    "A chain is a file of its own listing its documents; File > Open, Open Chain… and Open Recent open it, its first document first",
+    "Extensions > Document Chain > New Chain…: pick the files in the file explorer and set their order",
+    "Each chained document's tab shows a link and its place in the chain",
+    "A bar under the tabs lists every document of the chain: a click switches to it",
+    "A button below the last page goes on to the next document, and one above the first page goes back",
+    "Edit Chain…: reorder by dragging or the arrows, add files several at once, or take them out",
+    "Page numbers carry on from one document to the next (Update Numbering), after Edit Chain and Move Pages too",
+    "Page Numbers…: the same automatic page numbers in every document, in place of hand-placed ones; also Apply to in Type > Page Numbers…",
+    "Move Pages…: pages from one document of the chain to another, before or after any page, moved or copied, with the patterns, symbols and styles they use",
+    "Export Chain PDF…: one PDF of every document in order, with the PDF export's presets",
+    "Save All in Chain saves the chain's file and every document, each to its own file; files opened from .ai are saved beside the originals",
+    "Agent Backdoor: chain, chain_find, chain_read and chain_each read and format every document at once"
+  ],
+  "icon": "icon.svg"
+}

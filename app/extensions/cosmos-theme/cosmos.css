@@ -1,0 +1,4 @@
+/* Cosmos: Stop Backdoor Processes in violet rather than the app's pink. */
+#claude-stop-all { border-color: #a78bff; background: #6a3fd6; color: #fff; }
+#claude-stop-all:hover { background: #7d55f5; }
+#claude-stop-all:disabled { background: #3d2f82; border-color: #5a47a8; color: #c9c3ee; }

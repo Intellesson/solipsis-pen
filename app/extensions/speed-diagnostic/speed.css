@@ -1,0 +1,18 @@
+/* The Speed Diagnostic panel. */
+.spd-panel .spd-now { display: flex; justify-content: space-between; align-items: baseline; padding: 2px 2px 6px; }
+.spd-panel .spd-now b { font-weight: 600; font-variant-numeric: tabular-nums; }
+.spd-panel.slow .spd-now b { color: #f0709c; }
+.spd-panel .spd-row { position: relative; display: flex; align-items: center; gap: 8px; min-height: calc(28rem / 12); padding: 3px 6px; margin-bottom: 2px; border-radius: 3px; background: linear-gradient(90deg, color-mix(in srgb, #e2507a 30%, transparent), color-mix(in srgb, #e2507a 30%, transparent)) left / var(--share, 0%) 100% no-repeat, var(--field); }
+.spd-panel .spd-row.saves { color: #f0a0b8; }
+.spd-panel .spd-text { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.spd-panel .spd-share { flex: none; font-variant-numeric: tabular-nums; color: var(--muted); }
+.spd-panel .small { flex: none; white-space: nowrap; }
+.spd-panel .asset-foot { display: flex; gap: 6px; }
+.spd-panel .asset-foot span { flex: 1; }
+.spd-panel .spd-none { padding: 6px 2px; color: var(--muted); }
+.spd-panel h4 { margin: 10px 0 4px; font-size: calc(11rem / 12); font-weight: 600; color: var(--muted); }
+.spd-panel h4[data-k="past-title"]:not([hidden]) { display: flex; align-items: center; justify-content: space-between; }
+.spd-panel .spd-list { max-height: calc(150rem / 12); overflow-y: auto; scrollbar-width: thin; }
+.spd-panel .spd-past { display: flex; gap: 8px; padding: 2px; font-size: calc(11rem / 12); }
+.spd-panel .spd-past .spd-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.spd-panel .spd-past > :first-child { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }

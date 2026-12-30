@@ -1,0 +1,16 @@
+/* The Glyphs panel (glyphs). */
+.glyphs-panel { display: flex; flex-direction: column; gap: 4px; width: calc(250rem / 12); }
+.glyphs-panel .gl-show { display: flex; align-items: center; gap: 4px; }
+.glyphs-panel .gl-show select { flex: 1; min-width: 0; }
+.glyphs-panel .gl-recent { display: flex; gap: 1px; min-height: calc(28rem / 12); padding-bottom: 3px; border-bottom: 1px solid var(--line); overflow: hidden; }
+.glyphs-panel .gl-scroll { position: relative; height: calc(230rem / 12); overflow-y: auto; overflow-x: hidden; }
+.glyphs-panel .gl-sizer { position: relative; width: 100%; }
+.glyphs-panel .gl-cell { position: absolute; display: flex; align-items: center; justify-content: center; box-sizing: border-box; border: 1px solid var(--line); background: var(--field, #2b2b2b); cursor: default; }
+.glyphs-panel .gl-recent .gl-cell { position: static; flex: none; }
+.glyphs-panel .gl-cell:hover { border-color: var(--accent); }
+.glyphs-panel .gl-cell.picked { background: var(--select-row); border-color: var(--accent); }
+.glyphs-panel .gl-cell svg { width: 86%; height: 86%; fill: var(--text); }
+.glyphs-panel .gl-foot { display: flex; gap: 4px; padding-top: 4px; border-top: 1px solid var(--line); }
+.glyphs-panel .gl-foot input { flex: 3; min-width: 0; }
+.glyphs-panel .gl-foot select { flex: 2; min-width: 0; }
+.glyphs-panel .gl-empty { padding: 8px 4px; color: var(--muted); }

@@ -1,0 +1,12 @@
+/* The Variables panel. */
+.variables-panel .var-sets { display: flex; align-items: center; gap: 4px; margin-bottom: 6px; }
+.variables-panel .var-sets select { flex: 1; min-width: 0; }
+.variables-panel .var-head, .variables-panel .var-row { display: grid; grid-template-columns: 20px 1fr 1fr; gap: 6px; align-items: center; padding: 2px 4px; }
+.variables-panel .var-head { color: var(--muted, #999); border-bottom: 1px solid var(--line); }
+.variables-panel .var-list { display: flex; flex-direction: column; gap: 1px; min-height: calc(60rem / 12); max-height: calc(300rem / 12); overflow-y: auto; }
+.variables-panel .var-row { border-radius: 3px; cursor: default; }
+.variables-panel .var-row:hover { background: var(--hover); }
+.variables-panel .var-row.on { background: var(--bg-deep); box-shadow: inset 0 0 0 1px var(--accent, #4a8cff); }
+.variables-panel .var-kind svg { width: 16px; height: 16px; fill: none; stroke: currentColor; }
+.variables-panel .var-name, .variables-panel .var-obj { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.variables-panel .var-foot { display: flex; justify-content: flex-end; gap: 2px; margin: calc(8rem / 12) calc(-10rem / 12) calc(-10rem / 12); padding: 3px 10px 4px; border-top: 1px solid var(--line); }

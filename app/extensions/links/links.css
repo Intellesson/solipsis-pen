@@ -1,0 +1,13 @@
+/* The Links panel (links). */
+.links-panel .lk-list { display: flex; flex-direction: column; gap: 1px; max-height: calc(300rem / 12); min-height: calc(60rem / 12); overflow-y: auto; }
+.links-panel .lk-row { display: grid; grid-template-columns: calc(30rem / 12) 1fr auto; align-items: center; gap: 6px; padding: 2px 4px; border-radius: 3px; cursor: default; }
+.links-panel .lk-row:hover { background: var(--hover); }
+.links-panel .lk-row.active { background: var(--select-row); }
+.links-panel .lk-row img { width: calc(30rem / 12); height: calc(22rem / 12); object-fit: contain; background: #fff; border: 1px solid var(--line); }
+.links-panel .lk-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.links-panel .lk-info { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; font-size: calc(11rem / 12); }
+.links-panel .lk-embed { color: var(--muted); }
+.links-panel .lk-empty { color: var(--muted); padding: 6px 2px; }
+.links-panel .lk-detail { margin-top: 4px; padding-top: 4px; border-top: 1px solid var(--line); color: var(--muted); font-variant-numeric: tabular-nums; min-height: 1.2em; }
+.links-panel .lk-foot { display: flex; align-items: center; gap: 2px; border-top: 1px solid var(--line); margin-top: 4px; padding-top: 4px; }
+.links-panel .lk-foot .grow { flex: 1; }

@@ -1,0 +1,18 @@
+{
+  "id": "recolor",
+  "name": "Recolor Artwork",
+  "category": "Color",
+  "version": "1.0.0",
+  "description": "Edit > Edit Colors: change every colour of the selection at once, merge them, shuffle them, or invert, grey, convert and balance them.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Edit > Edit Colors > Recolor Artwork…: every colour of the selection (fills, strokes, gradient stops, letters of type) with how often it is used, each given a new colour",
+    "Recolor Art previews live; Cancel puts everything back; OK is one undo step",
+    "Reduce to a number of colours (the nearest merge) and Randomly Change Color Order",
+    "Adjust Color Balance… (RGB or CMYK), Convert to CMYK, Convert to Grayscale and Invert Colors",
+    "CMYK colours keep their ink numbers"
+  ]
+}

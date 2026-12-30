@@ -1,0 +1,18 @@
+{
+  "id": "laser-other-gcode",
+  "name": "Other G-code Lasers",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "Runs jobs on boards that take G-code but aren't GRBL, such as Marlin and Smoothieware.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "requires": ["laser-connection"],
+  "icon": "icon.svg",
+  "features": [
+    "Window > Laser > Board > Other G-code",
+    "One line at a time, each once the last is taken",
+    "Pause turns the laser off and Resume brings back the power it had"
+  ]
+}

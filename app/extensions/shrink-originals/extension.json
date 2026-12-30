@@ -1,0 +1,21 @@
+{
+  "id": "shrink-originals",
+  "name": "Shrink Originals",
+  "category": "Performance",
+  "version": "1.0.0",
+  "description": "Finds the pictures that make a document needlessly large and resizes them in the document itself, after making a backup copy of it.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Shrink Originals lists each picture with its size now and after",
+    "Finds pictures with far more pixels than they need where they are used",
+    "Finds solid PNG pictures that are much smaller as JPEG",
+    "Resizes one document, or a whole chain in one go",
+    "Backs up the file to an Originals folder beside it first, unless turned off"
+  ],
+  "requires": [
+    "emergency-downsize"
+  ]
+}

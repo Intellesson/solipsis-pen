@@ -1,0 +1,20 @@
+{
+  "id": "laser-grid",
+  "name": "Bed Grid",
+  "category": "Lasercutting",
+  "medium": "lasercutting",
+  "version": "1.0.0",
+  "description": "A millimetre grid on every sheet, counted from the corner the laser counts from. In this medium it takes the place of the app's own grid.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Show, snap, spacing and subdivisions in Properties, with nothing selected",
+    "View > Show Grid (Ctrl+') and Snap to Grid work on it",
+    "Edit > Guides & Grid sets its spacing",
+    "Finer lines show as you zoom in",
+    "Numbered in millimetres from the machine's origin",
+    "On screen only: never cut or exported"
+  ]
+}

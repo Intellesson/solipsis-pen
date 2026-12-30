@@ -1,0 +1,245 @@
+/* Bismuth Theme.
+   Dark gunmetal with a violet cast, lit by the oxide colours of a bismuth
+   crystal: gold, rose, violet, blue, teal and a touch of green.
+   Loaded after styles.css, so the same selectors here win. */
+
+:root {
+  --bi-gold: #f2c35b;
+  --bi-rose: #e65a8c;
+  --bi-violet: #8f5cf0;
+  --bi-blue: #4a7cf0;
+  --bi-teal: #35c6d4;
+  --bi-green: #7fd88f;
+  --iri: linear-gradient(90deg, #f2c35b, #e65a8c 24%, #8f5cf0 48%, #4a7cf0 64%, #35c6d4 82%, #7fd88f);
+  --iri-v: linear-gradient(180deg, #f2c35b, #e65a8c 30%, #8f5cf0 60%, #35c6d4);
+  --sheen: linear-gradient(135deg, rgba(242, 195, 91, 0.16), rgba(230, 90, 140, 0.16) 35%, rgba(143, 92, 240, 0.2) 65%, rgba(53, 198, 212, 0.18));
+
+  --bg: #272330;
+  --bg-deep: #1d1a25;
+  --canvas: #383447;
+  --line: #120f18;
+  --hover: #382f4b;
+  --field: #16131d;
+  --text: #e6e1f0;
+  --muted: #a69fbc;
+  --accent: #36c4d8;
+  --select-row: #4a2e72;
+  --bi-raised: #352e45;
+  --bi-raised-hover: #42395a;
+  --bi-edge: #4d4363;
+}
+
+* { scrollbar-color: #4d4166 transparent; }
+input[type="checkbox"], input[type="radio"], input[type="range"] { accent-color: var(--accent); }
+::selection { background: rgba(143, 92, 240, 0.55); }
+
+/* ---------- toolbar ---------- */
+
+.toolbar-grip, .dock-grip { background: repeating-linear-gradient(to right, #6a5b8a 0 1px, transparent 1px 3px); }
+.tool { color: #c3bad6; }
+.tool:hover { background: var(--hover); color: #f2eefa; }
+.tool.soon { color: #807898; }
+.tool-sep { height: 1px; background: linear-gradient(90deg, transparent, #6a4fa0 25%, #3a8fa8 75%, transparent); }
+svg .grey { fill: #5e5672; }
+
+.flyout { background: #2e2939; border-color: var(--line); }
+.flyout { background-image: var(--iri); background-size: 100% 1px; background-repeat: no-repeat; }
+.flyout-row:hover { background: linear-gradient(90deg, rgba(143, 92, 240, 0.85), rgba(54, 196, 216, 0.75)); color: #fff; }
+.flyout-row.current { background: #221e2c; }
+.flyout-row.soon { color: #7d7591; }
+.flyout.menu hr { border-top-color: #1a1622; }
+.flyout.menu .flyout-row:disabled { color: #7d7591; }
+
+.swatch { box-shadow: 0 0 0 1px #7a6e95; }
+.well-corner, .well-row button { color: #c3bad6; }
+.well-row button.active { background: #15121b; color: #fff; box-shadow: inset 0 -1px 0 var(--accent); }
+.chip { box-shadow: 0 0 0 1px #8a7fa5; }
+
+/* ---------- canvas ---------- */
+
+/* The pasteboard: the picture of bismuth spirals (crystals.jpg, beside this
+   file) over all of it, under the canvas, so the artboards and artwork are on
+   top. See-through, so the gunmetal and its glow show under it. */
+#stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: url("crystals.jpg") center / cover no-repeat;
+  opacity: 0.15;
+}
+#stage {
+  background:
+    radial-gradient(ellipse at 0% 100%, rgba(143, 92, 240, 0.16), transparent 55%),
+    radial-gradient(ellipse at 100% 0%, rgba(53, 198, 212, 0.11), transparent 50%),
+    radial-gradient(ellipse at 100% 100%, rgba(242, 195, 91, 0.06), transparent 45%),
+    var(--canvas);
+}
+
+.ov-name { fill: #cbc3dc; }
+.ov-builder { fill: rgba(143, 92, 240, 0.3); }
+.ov-marquee { fill: rgba(54, 196, 216, 0.08); stroke: #1d1a25; }
+.ov-textsel { fill: rgba(54, 196, 216, 0.35); }
+
+#ft-widget, #notice { background: var(--bg); border-color: var(--line); }
+#notice { background-image: var(--iri); background-size: 100% 2px; background-repeat: no-repeat; }
+#ft-widget button { color: #e0daea; }
+#ft-widget button:hover { background: var(--bi-raised-hover); }
+#ft-widget button.on { background: #15121b; }
+
+/* ---------- fields and buttons ---------- */
+
+input[type="number"], input[type="text"], select, input[type="color"], #claude-key,
+.combo, .loading-track, .prefs-list, .font-menu { border-color: #0f0c14; }
+input[type="number"], input[type="text"], select, .combo { box-shadow: inset 0 1px 0 rgba(0, 0, 0, 0.35); }
+
+button.small, dialog button, .loading-cancel, .claude-ask button, .claude-plan button {
+  background: var(--bi-raised);
+  border-color: #0f0c14;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+button.small:hover, dialog button:hover, .loading-cancel:hover { background: var(--bi-raised-hover); }
+dialog button.default, button.small.default, .claude-ask button.default, .claude-plan button.default {
+  background: linear-gradient(135deg, #8f5cf0, #4a7cf0 55%, #36c4d8);
+  border-color: #1b1430;
+  color: #fff;
+}
+dialog button.default:hover, button.small.default:hover { filter: brightness(1.12); }
+
+.qa button.small, .psec button.small { background: var(--bi-raised); border-color: var(--bi-edge); }
+.qa button.small:hover, .psec button.small:hover { background: var(--bi-raised-hover); border-color: #6a5b8a; }
+
+.icons .ic.active, #properties .ic.active, .dock-panel .ic.active, .popover .ic.active,
+#trace-panel .ic.active, .claude-head .ic.active, .pp-tabs button.active {
+  background: var(--sheen), var(--bg-deep);
+  box-shadow: inset 0 0 0 1px rgba(143, 92, 240, 0.6);
+}
+
+.combo .drop, .stepper button { background: #221e2b; color: #cbc3dc; border-color: #0f0c14; }
+.stepper { border-right-color: #0f0c14; }
+
+.refpt button { border-color: #9a8fb8; }
+.refpt button:hover { border-color: #fff; }
+.refpt button.active { background: var(--bi-gold); border-color: var(--bi-gold); }
+
+.tr-slider input[type="range"], .op-slider input { accent-color: var(--accent); }
+input.c-slider::-webkit-slider-runnable-track { border-color: #0f0c14; }
+input.c-slider::-webkit-slider-thumb { border-bottom-color: #ece6f6; }
+
+/* ---------- dialogs ---------- */
+
+dialog, #loading .loading-box {
+  border-color: #0f0c14;
+  background: var(--iri) top / 100% 2px no-repeat, var(--bg);
+  box-shadow: 0 10px 34px rgba(8, 4, 20, 0.6), 0 0 0 1px rgba(143, 92, 240, 0.18);
+}
+dialog::backdrop { background: rgba(14, 8, 28, 0.35); }
+dialog.picker::backdrop { background: rgba(14, 8, 28, 0.2); }
+dialog.graph-data p { color: #c3bad6; }
+dialog.graph-data textarea { background: var(--field); color: #ece6f6; border-color: var(--bi-edge); }
+.picker-row mark { color: var(--bi-teal); }
+.picker-row.missing .picker-when { color: var(--bi-gold); }
+dialog.pdf-export fieldset, dialog.pn-dialog fieldset { border-color: #3a3150; }
+dialog.print-dialog .print-preview { background: #1d1a25; border-color: #0f0c14; }
+dialog.print-dialog .print-sum { color: #d4cde2; }
+.loading-fill { background: var(--iri); }
+.loading-rest > div { background: linear-gradient(90deg, transparent, rgba(143, 92, 240, 0.9), rgba(54, 196, 216, 0.9), transparent); }
+
+/* ---------- Properties ---------- */
+
+.props-tab { border-bottom: 0; box-shadow: none; background: var(--iri) bottom / 100% 1px no-repeat, var(--bg-deep); }
+.props-tab span { color: #f2eefa; }
+.psec { border-bottom-color: #1c1824; }
+.psec h3 { color: #d4cde2; }
+.psec-kind, .tf-grid label, .xywh label, .gl, .char-grid label, .sub-head, .to-name, .form .lab, .form .sub,
+.c-row > span:first-child, .gp-line .lab, button.more, .pp-tabs button { color: #cbc3dc; }
+.ap-name, .ap-link { color: #e0daea; }
+.ap-sw { box-shadow: 0 0 0 1px #8a7fa5; }
+.ap-sw.active { box-shadow: 0 0 0 1px var(--accent); }
+.ap-op { border-color: #5e5672; background: repeating-conic-gradient(#a49cba 0 25%, #5e5672 0 50%) 0 0 / calc(8rem / 12) calc(8rem / 12); }
+.gp-thumb.empty { background: repeating-linear-gradient(135deg, #433a58 0 4px, #3a3250 4px 8px); }
+
+/* ---------- Layers, Artboards ---------- */
+
+#layers .row, #ab-list .row { border-bottom-color: #211d2a; }
+#layers .row:hover, #ab-list .row:hover { background: #332c42; }
+#layers .layer { background: #2c2738; }
+#layers .section { background: #231f2d; }
+#layers .layer.active { box-shadow: inset 3px 0 0 var(--bi-gold); }
+#layers .obj.selected, #ab-list .row.selected, .picker-row.active { background: linear-gradient(90deg, #5a3486, #3b3378); }
+
+/* ---------- dock and its panels ---------- */
+
+#dock { background: #221e2b; }
+.dock-group { border-bottom-color: #15121b; }
+.dock-btn { color: #d4cde2; }
+.dock-btn.active, body.claude-open #dock-backdoor {
+  background: var(--iri-v) left / 2px 100% no-repeat, #3a3150;
+  color: #fff;
+  box-shadow: none;
+}
+
+.dock-panel, .popover {
+  border-color: #0f0c14;
+  box-shadow: 0 6px 20px rgba(8, 4, 20, 0.55), 0 0 0 1px rgba(143, 92, 240, 0.14);
+}
+.dp-head { border-bottom: 0; background: var(--iri) bottom / 100% 1px no-repeat, var(--bg-deep); }
+.dp-title, .pop-title { color: #f2eefa; }
+.popover { background: var(--iri) top / 100% 1px no-repeat, var(--bg); }
+
+.sw:hover { outline-color: #e0daea; }
+.sw.picked { outline-color: var(--bi-gold); }
+
+/* ---------- status bar ---------- */
+
+#statusbar { border-top: 1px solid transparent; border-image: var(--iri) 1; }
+#status-msg { color: var(--bi-gold); }
+
+/* ---------- warm notes stay warm, but bismuth-gold ---------- */
+
+dialog.pdf-export .pdf-size, dialog.print-dialog .print-sum b, .prefs-row.missing .prefs-look,
+.prefs-status.warn, .pn-status.warn, #tr-status { color: var(--bi-gold); }
+.prefs-row.active .prefs-look { color: #d9ccff; }
+.asset-name, .panel-note { color: #c3bad6; }
+button.link { color: #e0daea; }
+
+/* ---------- Agent Backdoor ---------- */
+
+.claude-head { background: var(--iri) bottom / 100% 1px no-repeat; border-bottom-color: transparent; }
+.claude-head h2 { color: #f2eefa; }
+.claude-user { background: linear-gradient(135deg, #3b2f55, #2f3550); color: #f2eefa; }
+.claude-text, .claude-plan span, .claude-door-row, #claude-connect h4, .claude-found b { color: #e6e1f0; }
+.claude-tool-head { color: #d4cde2; }
+.claude-tool-head em { background: var(--bi-raised); color: #c3bad6; }
+.claude-thinking div { border-left-color: #5a4a7a; }
+.claude-box { border-color: var(--bi-edge); }
+.claude-context circle { stroke: var(--bi-edge); }
+.claude-model { background: var(--bi-raised); color: #e0daea; }
+.claude-model:hover, .claude-chip:hover { background: var(--bi-raised-hover); }
+.claude-chip { color: #e0daea; }
+.claude-go { background: linear-gradient(135deg, #8f5cf0, #36c4d8); }
+.claude-menu { background: #241f2f; border-color: #0f0c14; }
+.claude-menu kbd { background: var(--bi-raised); }
+.claude-menu button { color: #e0daea; }
+.claude-menu button:hover, .claude-menu button.active { background: var(--bi-raised); }
+.claude-seg { border-color: #0f0c14; }
+.claude-seg button.active { background: var(--sheen), #3e3555; color: #fff; }
+.claude-switch span { background: #4d4363; }
+.claude-switch input:checked + span { background: linear-gradient(90deg, #8f5cf0, #36c4d8); }
+.claude-tool.done i, .claude-found.yes i { background: var(--bi-green); }
+.claude-tool.asking i { background: var(--bi-gold); }
+.claude-ask { border-color: #6a5130; background: #352c2a; }
+#claude-setup code, #claude-connect code, .claude-text code { color: #ece6f6; }
+/* Stop Backdoor Processes: the crystal's oxide run rather than the app's pink. */
+#claude-stop-all { background: var(--iri); border-color: #1b1430; color: #fff; text-shadow: 0 1px 2px rgba(20, 10, 40, 0.85), 0 0 6px rgba(20, 10, 40, 0.5); }
+#claude-stop-all:hover { background: var(--iri); filter: brightness(1.12); }
+#claude-stop-all:disabled { background: var(--iri); filter: saturate(0.45) brightness(0.7); border-color: #1b1430; color: #f2eefa; }
+
+/* ---------- the shipped extensions' own panels ---------- */
+
+#side-tabs button { background: var(--bi-raised); }
+.page-tile.none .page-thumb { background: repeating-linear-gradient(135deg, #433a58 0 4px, #3a3250 4px 8px); }
+.page-tile.chosen .page-thumb { outline-color: var(--accent); }
+#pf-issues li:hover { background: #332c42; }
+.pf-row i { background: #1d1a25; }
+.vs-body button:hover { background: var(--bi-raised-hover); }

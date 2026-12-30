@@ -1,0 +1,16 @@
+{
+  "id": "simplify",
+  "name": "Simplify",
+  "category": "Drawing",
+  "version": "1.0.0",
+  "description": "Path clean-up: Simplify takes anchor points away while keeping the shape, Average lines anchors up, and the Smooth tool smooths the part of a path you drag over.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Object > Path > Simplify…: Simplify Curve, Corner Point Angle Threshold, Convert to Straight Lines and Show Original, with a live preview and the point counts",
+    "Object > Path > Average… (Ctrl+Alt+J): Horizontal, Vertical or Both",
+    "Smooth Tool in the Pencil's group, with Fidelity from Accurate to Smooth (double-click the tool)"
+  ]
+}

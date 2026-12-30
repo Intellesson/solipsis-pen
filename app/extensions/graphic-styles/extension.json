@@ -1,0 +1,17 @@
+{
+  "id": "graphic-styles",
+  "name": "Graphic Styles",
+  "category": "Drawing",
+  "version": "1.0.0",
+  "description": "The Graphic Styles panel: named appearances kept in the document and applied with a click.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Window > Graphic Styles (Shift+F5), in the dock beside Appearance",
+    "A style keeps fill, stroke, weight, dashes, caps and joins, opacity, blending mode and effects",
+    "New Graphic Style from the selection; click a style to apply it",
+    "Duplicate, Delete and Graphic Style Options (double-click) in the panel's menu"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "mini-map",
+  "name": "Mini Map",
+  "category": "View",
+  "version": "1.0.0",
+  "description": "A small map in the corner of the canvas: the whole drawing, with a box round the part you are looking at.",
+  "author": "Intellesson Software",
+  "apiVersion": 1,
+  "main": "index.js",
+  "icon": "icon.svg",
+  "features": [
+    "Every artboard and what is on it, bottom left of the canvas",
+    "A box shows where you are, and stays on the map when you wander off the artboards",
+    "Click or drag on it to go somewhere; the wheel zooms",
+    "Minimises to a button in the same corner",
+    "View > Mini Map turns it on and off"
+  ]
+}
