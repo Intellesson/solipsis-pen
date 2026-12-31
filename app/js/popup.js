@@ -3,7 +3,8 @@
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
 // items: [label, fn] or null for a line, or [label, null, items] for a
-// submenu. A label starting with a tick is on.
+// submenu; { label, run, disabled, items } says the same. A label starting with
+// a tick is on.
 export function popup(x, y, items) {
   for (const old of document.querySelectorAll('.flyout.menu')) old.remove();
   const menus = [];
@@ -19,8 +20,9 @@ export function popup(x, y, items) {
     const el = document.createElement('div');
     el.className = `flyout menu${depth ? ' sub' : ''}`;
     menus[depth] = el;
-    for (const it of list) {
-      if (!it) { el.append(document.createElement('hr')); continue; }
+    for (const given of list) {
+      if (!given) { el.append(document.createElement('hr')); continue; }
+      const it = Array.isArray(given) ? given : [given.label, given.disabled ? null : given.run, given.items];
       const row = document.createElement('button');
       row.className = 'flyout-row';
       row.innerHTML = `<span>${esc(it[0])}</span>${it[2] ? '<kbd>▸</kbd>' : ''}`;

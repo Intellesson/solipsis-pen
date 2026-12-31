@@ -4,13 +4,14 @@
 // and nothing stays where it was. The mouse moving, a press or a key ends it:
 // asking for a window is this page's one way to say so (electron/burn-ward.js).
 
-const canvas = document.querySelector('canvas'), g = canvas.getContext('2d');
+const canvas = document.querySelector('canvas'), g = canvas.getContext('2d', { alpha: false });
 const COLOURS = ['#f2c35b', '#ff9a5c', '#e65a8c', '#c45be8', '#8f5cf0', '#4a7cf0', '#35c6d4', '#4fe0a8'];
 const rnd = (a, b) => a + Math.random() * (b - a), pick = (list) => list[Math.floor(Math.random() * list.length)];
-const TAU = Math.PI * 2, HOW_MANY = 16, FPS = 30;
+const TAU = Math.PI * 2, HOW_MANY = 16, FPS = 20;
 let W = 0, H = 0;
 function size() {
-  const k = devicePixelRatio || 1;
+  // Half as fine as the screen, and few frames: other programs need the graphics card meanwhile.
+  const k = (devicePixelRatio || 1) / 2;
   W = innerWidth; H = innerHeight;
   canvas.width = Math.round(W * k); canvas.height = Math.round(H * k);
   g.setTransform(k, 0, 0, k, 0, 0);
