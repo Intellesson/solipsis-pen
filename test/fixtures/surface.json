@@ -480,7 +480,8 @@
   "writeDxf"
  ],
  "/ext/format-dxf/index.js": [
-  "activate"
+  "activate",
+  "dxfFrom"
  ],
  "/ext/format-emf/emf-file.js": [
   "isEmf",
@@ -651,6 +652,7 @@
   "connect",
   "connectMachine",
   "disconnect",
+  "findBoard",
   "languages",
   "laser",
   "lookForPorts",
@@ -716,10 +718,22 @@
   "activate",
   "addMaterial"
  ],
+ "/ext/laser-network/index.js": [
+  "activate"
+ ],
  "/ext/laser-offset-fill/index.js": [
   "activate"
  ],
  "/ext/laser-order/index.js": [
+  "activate"
+ ],
+ "/ext/laser-other-gcode/index.js": [
+  "activate"
+ ],
+ "/ext/laser-other-gcode/plain.js": [
+  "plain"
+ ],
+ "/ext/laser-own-software/index.js": [
   "activate"
  ],
  "/ext/laser-preview/index.js": [
@@ -1501,38 +1515,13 @@
   "WHOLE",
   "joined"
  ],
- "/ext/voice-calls/menu.js": [
-  "voiceMenu"
- ],
  "/ext/voice-calls/recorder.js": [
   "openMic"
  ],
- "/ext/voice-calls/speech.js": [
-  "SPEEDS",
-  "currentVoice",
-  "debug",
-  "defaultVoice",
-  "getChoice",
-  "isSpeaking",
-  "sentences",
-  "setChoice",
-  "speak",
-  "spoken",
-  "stopSpeaking",
-  "voices",
-  "warm"
- ],
  "/ext/voice-calls/vad.js": [
-  "BargeIn",
-  "Detector",
   "FRAME",
   "RATE",
   "wavOf"
- ],
- "/ext/voice-calls/words.js": [
-  "defaultVoice",
-  "sentences",
-  "spoken"
  ],
  "/ext/web-layout/bar.js": [
   "mountBar"
@@ -1653,6 +1642,9 @@
  ],
  "/ext/write-extensions/index.js": [
   "activate"
+ ],
+ "/js/agent-ways.js": [
+  "makeWays"
  ],
  "/js/ai-file.js": [
   "LineReader",

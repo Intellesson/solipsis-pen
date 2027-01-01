@@ -1,6 +1,6 @@
-// Speech to text for voice calls with the agent (app/extensions/voice-calls),
+// Speech to text for dictation (app/extensions/voice-calls),
 // on this computer: whisper.cpp's whisper-cli and its English model. The page
-// records, finds where the user stopped talking and sends the utterance here
+// records and sends what was said here
 // as a WAV (16 kHz, mono, 16-bit); it is written to a temporary file, read by
 // whisper-cli (execFile, no shell) and deleted, and the words go back.
 //

@@ -222,7 +222,11 @@ window.addEventListener('keydown', (e) => {
     run(e.shiftKey ? 'edit.redo' : 'edit.undo');
     return;
   }
-  if ((loading.busy() && !loading.quiet()) || isTyping(e.target) || document.querySelector('dialog[open]') || resumeType(e)) return;
+  if ((loading.busy() && !loading.quiet()) || isTyping(e.target) || document.querySelector('dialog[open]') || resumeType(e)) {
+    // Left alone, Chromium would highlight the words on the page.
+    if ((e.ctrlKey || e.metaKey) && !e.altKey && e.key.toLowerCase() === 'a' && !isTyping(e.target)) e.preventDefault();
+    return;
+  }
   if (e.key === 'Control') syncTemp(true);
   if (tools[ed.tool].key?.(e)) { e.preventDefault(); return; }
   if (e.code === 'Space') {

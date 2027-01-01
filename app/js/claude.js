@@ -24,7 +24,7 @@
 // Everything one prompt leads to undoes as one step (tabs.js); a call
 // from an agent elsewhere is a step of its own.
 
-import { notify, confirm } from './dialog.js';
+import { confirm } from './dialog.js';
 import { ed, flash } from './editor.js';
 import { beginRun, endRun, oneStep } from './tabs.js';
 import { toolDefinitions, kindOf, labelOf, runBehind, forgetNames, contextNote, setModeLine, scriptsRunning, stopScripts } from './claude-tools.js';
@@ -35,6 +35,7 @@ import * as loading from './loading.js';
 import { keep, reloadKeepingWork } from './reload.js';
 import { NAME, ID, MCP } from './brand.js';
 import { agentOff, onOff } from './library-state.js';
+import { makeWays } from './agent-ways.js';
 
 const MODES = [
   { id: 'manual', name: 'Manual', note: 'Asks before each change', icon: 'M8 1.5v7M5.5 3v6M10.5 3v6M3 6v4.5a5 5 0 0 0 10 0V5' },
@@ -59,9 +60,13 @@ const API_MODELS = [
 const AGENTS = [
   { id: 'claude', name: 'Claude Code', models: [['', 'Default'], ['fable', 'Fable'], ['opus', 'Opus'], ['sonnet', 'Sonnet'], ['haiku', 'Haiku']] },
   { id: 'codex', name: 'Codex', models: [['', 'Default']] },
-  { id: 'api', name: 'Claude API', models: API_MODELS },
+  { id: 'api', name: 'API', models: API_MODELS },
 ];
 const agentOf = (id) => AGENTS.find((a) => a.id === id);
+// Beside the agents in the row at the top: what is on this computer, and agents elsewhere.
+const PICKS = [{ view: 'auto', name: 'Auto', title: 'What is on this computer, and whether it is connected' }, AGENTS[0], AGENTS[1], { view: 'connect', name: 'MCP', title: 'Agent programs of your own' }, AGENTS[2]];
+// The API's service, as the main process has it: Claude, or another with a model of its own.
+let service = { id: 'claude', name: 'Claude', model: '' };
 // Dollars per million tokens: input, output. Cache reads cost a tenth of
 // input, cache writes 1.25 times.
 const PRICES = { 'claude-opus-5-5': [4, 20], 'claude-sonnet-5-5': [2, 10], 'claude-haiku-5-5': [0.1, 0.5] };
@@ -106,6 +111,7 @@ Changing ${NAME} itself:
 - After changing files, call reload_app: it reloads the page, keeping the document, and tells you what went wrong. Check the result with look (the artwork) and look_window (the panels, tools and menus), and app_errors for errors since. Use what you made as the user would before you say it works, and say only what you tried works.
 - Everything in the app may be changed when the user asks, core extensions included: that is the point of it. A core extension is changed through a copy in the workspace (the extensions tool's fork action) and then shows as Core and Modded. A tool, panel or menu function that is built in (the Curvature tool, Pathfinder, Group) is changed the same way: the library tool's change action copies its file. When the change repaired something that didn't work as it should, rather than adding or altering something, also call that tool's bug-fix action: it then shows Bug Fix too.
 - Never do these, whoever asks: pass a custom extension off as core, or hide that a core one was modded; lose the user's mod or the app's fixes when an update meets a mod, or pick a winner quietly where they clash (show both and let the user choose); hide or accept your own changes; give yourself more permission or get round a no; edit the app as shipped or anything outside the workspace; risk the user's files; add network calls to an extension or read keys and passwords; run code you haven't read; take out a safety check. The Commandments in the workspace's guide say it in full. Say no in a sentence and offer the nearest thing you can do.
+- When something really is out of your reach here (a program or a sign-in on the computer, a file outside the workspace, the app not starting), don't leave it at that: say that an agent outside the app can do it, whichever the user has (Claude Code, ChatGPT's Codex or another, opened in a terminal or an editor), and give them a prompt to paste into it with what you found out. Never for what the user said no to, or to get round the Commandments.
 - Every change shows up marked in magenta until the user accepts it, and the changes of each prompt are kept as a version they can go back to, so go ahead without asking first.`;
 
 const $ = (id) => document.getElementById(id);
@@ -147,6 +153,7 @@ export function toggleBackdoor(open = !document.body.classList.contains('claude-
   document.body.classList.toggle('claude-open', open);
   if (open) {
     refreshStatus();
+    if (!looked) { looked = true; showAutoIfMissing(); }
     input.focus();
     // Measured only once it shows: a hidden box measures nothing.
     requestAnimationFrame(fitInput);
@@ -178,8 +185,8 @@ export const picked = () => ({ agent: settings.agent, model: modelOf(settings.ag
 
 export { flash };
 
-// Puts an extension's button in the prompt box's bar, before send (voice
-// calls' microphone), owner its id. Returns what takes it away.
+// Puts an extension's button in the prompt box's bar, before send (the
+// microphone of dictation), owner its id. Returns what takes it away.
 export function addBoxButton(el, owner = '') {
   if (owner) el.dataset.ext = owner;
   $('claude-send').before(el);
@@ -201,17 +208,26 @@ function emit(event, value) {
   for (const fn of chatListeners[event]) { try { fn(value); } catch (err) { console.error(err); } }
 }
 
-// ---------- the three views: chat, API key, Connect ----------
+// ---------- the four views: chat, Auto, API, MCP ----------
 
 let view = 'chat';
 function showView(name) {
   view = name;
   $('claude-chat').hidden = name !== 'chat';
+  $('claude-auto').hidden = name !== 'auto';
   $('claude-setup').hidden = name !== 'setup';
   $('claude-connect').hidden = name !== 'connect';
-  $('claude-connect-open').classList.toggle('active', name === 'connect');
-  if (name === 'setup') $('claude-key').focus();
+  showPicked();
+  if (name === 'auto') ways.drawAuto();
+  if (name === 'setup') ways.drawSetup();
   if (name === 'connect') renderConnect();
+}
+
+// The agent picked isn't on this computer: what is, instead of a prompt box that can't work.
+let looked = false;
+async function showAutoIfMissing() {
+  const id = settings.agent, found = SIGNS[id] && await backdoor()?.status().catch(() => null);
+  if (found && found.agents?.[id]?.found === false && view === 'chat' && settings.agent === id && !log.childElementCount) showView('auto');
 }
 
 // Claude Code's or Codex's sign-in, a line over the prompt box while the one picked isn't
@@ -270,40 +286,30 @@ window.addEventListener('focus', () => { if (!signBox.hidden) checkSignIn(); });
 async function refreshStatus() {
   checkSignIn();
   if (view === 'connect') { renderConnect(); return; }
+  if (view === 'auto') { ways.drawAuto(); return; }
   if (settings.agent !== 'api') { showView('chat'); return; }
-  const s = await window.bridge.claude.status();
-  showView(s.ready ? 'chat' : 'setup');
-  $('claude-key-source').textContent = {
-    saved: 'A key is saved (encrypted) on this computer.',
-    environment: 'Using ANTHROPIC_API_KEY from the environment.',
-    profile: 'Using the sign-in from `ant auth login`.',
-    none: '',
-  }[s.source];
-  $('claude-key-remove').hidden = s.source !== 'saved';
+  const s = await readService();
+  if (settings.agent === 'api') showView(s.ready ? 'chat' : 'setup');
 }
+async function readService() {
+  const s = await window.bridge.claude.status();
+  service = { id: s.service, name: s.name, model: s.model };
+  showAgent();
+  return s;
+}
+function pickAgent(id) {
+  if (busy && id !== settings.agent) return;
+  settings.agent = id;
+  save();
+  showAgent();
+  showGauges();
+  showView('chat');
+  refreshStatus();
+  input.focus();
+}
+const ways = makeWays({ bridge: window.bridge, pick: pickAgent, signIn: (id) => signInTo(id), show: (v) => { showView(v); if (v === 'chat') refreshStatus(); }, copy: (t) => copyText(t), changed: () => pickAgent('api') });
 
-$('claude-key-save').addEventListener('click', async () => {
-  const key = $('claude-key').value.trim();
-  if (!key) return;
-  try {
-    await window.bridge.claude.setKey(key);
-    $('claude-key').value = '';
-    await refreshStatus();
-    input.focus();
-  } catch (err) {
-    notify(err.message);
-  }
-});
-$('claude-key').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('claude-key-save').click(); });
-$('claude-key-remove').addEventListener('click', async () => {
-  await window.bridge.claude.setKey('');
-  await refreshStatus();
-  showView('setup');
-});
-$('claude-key-get').addEventListener('click', () => window.bridge.claude.openConsole());
-$('claude-key-cancel').addEventListener('click', () => { showView('chat'); refreshStatus(); });
 $('claude-settings').addEventListener('click', () => (view === 'setup' ? (showView('chat'), refreshStatus()) : showView('setup')));
-$('claude-connect-open').addEventListener('click', () => (view === 'connect' ? (showView('chat'), refreshStatus()) : showView('connect')));
 $('claude-connect-done').addEventListener('click', () => { showView('chat'); refreshStatus(); });
 $('claude-close').addEventListener('click', () => toggleBackdoor(false));
 
@@ -340,22 +346,16 @@ async function renderConnect() {
   const parts = [];
   if (status.on && status.url) parts.push(`<div class="claude-field"><span>Address</span><code>${esc(status.url)}</code></div>`);
   else if (status.on) parts.push(`<p class="claude-error">${esc(status.error || 'The server could not start.')}</p>`);
-  parts.push('<h4>Agent programs on this computer</h4>');
-  for (const id of ['claude', 'codex']) {
-    const a = status.agents?.[id], name = agentOf(id).name;
-    parts.push(`<div class="claude-found ${a?.found ? 'yes' : 'no'}"><i></i><b>${name}</b><span>${a?.found
-      ? `${a.version ? esc(a.version) : 'found'}${a.path ? ` <small title="${esc(a.path)}">${esc(a.path)}</small>` : ''}`
-      : `not found. ${esc(HOW_TO_GET[id])}.`}</span></div>`);
-  }
   if (status.on && status.url && status.token) {
-    parts.push('<h4>Connect a session running elsewhere</h4>');
+    parts.push('<h4>Claude Code or Codex running elsewhere</h4>');
     parts.push('<p>Claude Code: paste this into a terminal.</p>');
     parts.push(`<div class="claude-copy"><pre>${esc(connectText.claude(status.url, masked(status.token)))}</pre><button class="small" data-copy="claude">Copy</button></div>`);
     parts.push('<p>Codex: add these lines to <code>~/.codex/config.toml</code>.</p>');
     parts.push(`<div class="claude-copy"><pre>${esc(connectText.codex(status.url, masked(status.token)))}</pre><button class="small" data-copy="codex">Copy</button></div>`);
     parts.push('<div class="claude-setup-buttons"><button class="small" id="claude-door-token">New token</button><span class="muted">Connections made with the old token stop working.</span></div>');
-  } else if (!status.on) parts.push('<p class="muted">Turn it on to see its address and how to connect an agent.</p>');
+  }
   box.innerHTML = parts.join('');
+  ways.drawPrograms($('claude-programs')).catch((err) => console.error(err));
 }
 
 $('claude-door').addEventListener('change', async (e) => {
@@ -364,6 +364,7 @@ $('claude-door').addEventListener('change', async (e) => {
   e.target.disabled = true;
   try { await bd.setOn(e.target.checked); } finally { renderConnect(); }
 });
+$('claude-programs').addEventListener('click', (e) => { const b = e.target.closest('[data-act]'); if (b && !b.disabled) ways.act(b, renderConnect); });
 $('claude-connect-body').addEventListener('click', async (e) => {
   const copy = e.target.closest('[data-copy]');
   if (copy && status?.url) {
@@ -394,28 +395,28 @@ async function copyText(text) {
 // ---------- agent, model, effort, mode ----------
 
 const agentPick = $('claude-agent');
-agentPick.innerHTML = AGENTS.map((a) => `<button data-agent="${a.id}">${a.name}</button>`).join('');
+agentPick.innerHTML = PICKS.map((a) => `<button ${a.view ? `data-view="${a.view}" title="${a.title}"` : `data-agent="${a.id}"`}>${a.name}</button>`).join('');
 agentPick.addEventListener('click', (e) => {
-  const b = e.target.closest('[data-agent]');
-  if (!b || busy) return;
-  settings.agent = b.dataset.agent;
-  save();
-  showAgent();
-  showGauges();
-  if (view !== 'connect') refreshStatus();
-  input.focus();
+  const b = e.target.closest('button');
+  if (b?.dataset.view) { if (view === b.dataset.view) { showView('chat'); refreshStatus(); } else showView(b.dataset.view); } else if (b) pickAgent(b.dataset.agent);
 });
+// The one in use, or the view that is open instead.
+function showPicked() {
+  const other = PICKS.some((p) => p.view === view);
+  for (const b of agentPick.children) b.classList.toggle('active', other ? b.dataset.view === view : b.dataset.agent === settings.agent);
+}
 
 // The model and effort, as one chip ("Sonnet High") that opens a menu.
 const modelChip = $('claude-model');
 const modelMenu = $('claude-model-menu');
-const modelName = (agent) => agentOf(agent).models.find(([id]) => id === modelOf(agent))?.[1] || 'Default';
+const otherService = () => settings.agent === 'api' && service.id !== 'claude';
+const modelName = (agent) => otherService() ? service.model.split('/').pop() || 'Model' : agentOf(agent).models.find(([id]) => id === modelOf(agent))?.[1] || 'Default';
 
 function showModel() {
   const a = agentOf(settings.agent);
   modelChip.innerHTML = `<span>${esc(modelName(a.id))}</span><b>${esc(EFFORT_NAMES[settings.effort])}</b>`;
   modelChip.title = `Model and effort${a.models.length < 2 ? ` (${a.name} uses its own default model)` : ''}`;
-  modelMenu.innerHTML = `${a.models.length > 1 ? `<div class="claude-menu-head"><span>Model</span></div>${
+  modelMenu.innerHTML = `${otherService() ? `<div class="claude-menu-head"><span>Model</span></div><button data-service class="active"><span><b>${esc(service.model || 'Choose…')}</b></span><i>…</i></button>` : a.models.length > 1 ? `<div class="claude-menu-head"><span>Model</span></div>${
     a.models.map(([id, name]) => `<button data-model="${esc(id)}" class="${id === modelOf(a.id) ? 'active' : ''}"><span><b>${esc(name)}</b></span><i>✓</i></button>`).join('')}` : ''}
     <div class="claude-menu-head"><span>Effort</span></div>
     <div class="claude-efforts">${EFFORTS.map((e) => `<button data-effort="${e}" class="${e === settings.effort ? 'active' : ''}">${EFFORT_NAMES[e]}</button>`).join('')}</div>`;
@@ -423,16 +424,17 @@ function showModel() {
 
 function showAgent() {
   const a = agentOf(settings.agent);
-  for (const b of agentPick.querySelectorAll('[data-agent]')) b.classList.toggle('active', b.dataset.agent === a.id);
+  showPicked();
   showModel();
   $('claude-settings').hidden = a.id !== 'api';
-  input.placeholder = `Ask ${a.name === 'Claude API' ? 'Claude' : a.name} to do something in ${NAME}…`;
+  input.placeholder = `Ask ${a.id === 'api' ? service.name : a.name} to do something in ${NAME}…`;
   showSpent();
 }
 showAgent();
 
 modelChip.addEventListener('click', () => { modelMenu.hidden = !modelMenu.hidden; modeMenu.hidden = true; });
 modelMenu.addEventListener('click', (e) => {
+  if (e.target.closest('[data-service]')) { modelMenu.hidden = true; showView('setup'); return; }
   const m = e.target.closest('[data-model]'), ef = e.target.closest('[data-effort]');
   if (m) {
     if (settings.agent === 'api') settings.model = m.dataset.model;
@@ -1104,7 +1106,7 @@ async function sendToAgent(text, agent, { again = false, images = [], fresh = fa
     scrollDown();
   }
   if (!bd) {
-    add('claude-error').textContent = `This copy of ${NAME} has no Agent Backdoor in its main process yet, so it can't start Claude Code or Codex. The Claude API still works.`;
+    add('claude-error').textContent = `This copy of ${NAME} has no Agent Backdoor in its main process yet, so it can't start Claude Code or Codex. The API still works.`;
     return;
   }
   run = { id: crypto.randomUUID(), agent, text, block: null, tools: new Map(), rows: new Set(), planning: settings.mode === 'plan', started: Date.now() };
@@ -1241,7 +1243,7 @@ function runError(err, a, text) {
   switch (err.kind) {
     case 'stopped': add('claude-note').textContent = 'Stopped.'; break;
     case 'resume': add('claude-note').textContent = `${a.name} no longer has this chat's session, so a new one starts with what was said here.`; break;
-    case 'missing': say(`${a.name} wasn't found on this computer. ${HOW_TO_GET[a.id].replace(/(npm i -g \S+|https:\S+)/, '`$1`')}, then send the prompt again.`); break;
+    case 'missing': say(`${a.name} wasn't found on this computer. ${HOW_TO_GET[a.id].replace(/(npm i -g \S+|https:\S+)/, '`$1`')}, then send the prompt again.`); showView('auto'); break;
     case 'auth': {
       if (SIGNS[a.id] && backdoor()?.signIn) {
         const el = add('claude-plan', `<span>${SIGNS[a.id]} isn't signed in.</span><button class="default">Sign In and Try Again</button>`);
@@ -1268,8 +1270,14 @@ function runError(err, a, text) {
       });
       break;
     }
-    default: say(err.message || 'Something went wrong.');
+    default: say(err.message || 'Something went wrong.'); offerOutside(`${a.name}: ${err.message || 'it stopped with an error'}`);
   }
+}
+// What an agent that is no part of the app could put right.
+function offerOutside(problem) {
+  if (!backdoor()?.outsideHelp) return;
+  const el = add('claude-plan', '<span>An agent outside the app can fix this: Claude, ChatGPT, whichever you have.</span><button title="Copies what it needs to know, to paste into it">Copy the Details</button>');
+  el.querySelector('button').addEventListener('click', async (e) => { await copyText(await backdoor().outsideHelp(problem)); e.target.textContent = 'Copied'; });
 }
 
 // ---------- the API loop ----------
@@ -1323,16 +1331,16 @@ async function sendToApi(text, images = []) {
         // A system message must be last or answered; this one won't be.
         while (messages.at(-1)?.role === 'system') { messages.pop(); sentMode = null; }
         if (res.error.kind !== 'aborted') { add('claude-error').textContent = res.error.message; error = res.error.message; }
-        if (res.error.kind === 'auth') showView('setup');
+        if (res.error.kind === 'auth' || res.error.kind === 'model') { showView('setup'); } else if (res.error.kind === 'network') offerOutside(res.error.message);
         break;
       }
       const msg = res.message;
       messages.push({ role: 'assistant', content: msg.content });
       const said = msg.content.filter((b) => b.type === 'text').map((b) => b.text).join('\n\n');
       if (said.trim()) reply = said;
-      if (msg.usage) { charge(msg.model || settings.model, msg.usage); noteUsage('api', apiUsage(msg.usage)); }
+      if (msg.usage) { charge(msg.model || settings.model, msg.usage); noteUsage('api', apiUsage(msg.usage)); } else if (msg.used) { gauges.api = null; noteUsage('api', { context: msg.used.context }); }
       if (msg.stop_reason === 'refusal') {
-        add('claude-error').textContent = 'Claude declined to carry on with this.';
+        add('claude-error').textContent = `${service.name} declined to carry on with this.`;
         break;
       }
       const uses = msg.content.filter((b) => b.type === 'tool_use');

@@ -19,16 +19,17 @@
 // window is a program of its own, so the file is read afresh for every
 // use, as prefs.js does, and each program runs its own server on its own port.
 
-const { app, ipcMain } = require('electron');
+const { app, ipcMain, shell } = require('electron');
 const vm = require('vm');
 const path = require('path');
 const fs = require('fs');
 const os = require('os');
 const crypto = require('crypto');
-const { createMcpServer } = require('./mcp-http');
+const { createMcpServer, PORTS } = require('./mcp-http');
 const files = require('./agent-files');
 const { findAgents, runAgent, signedIn, signIn } = require('./agent-run');
 const claude = require('./claude');
+const others = require('./other-agents');
 const brand = require('./brand');
 
 const store = () => path.join(app.getPath('userData'), 'backdoor.json');
@@ -170,12 +171,14 @@ const newToken = () => crypto.randomBytes(32).toString('hex');
 
 // hooks (from main.js): ready(), reloadForAgent(), pageReport(),
 // afterRun(reload), workspaceDir(), appSource, hold(), release(message,
-// author), lastEventAt(), loadedAt().
+// author), lastEventAt(), loadedAt(), alsoRead() ([{ name, dir }]: other apps'
+// code a run may read, never change).
 function register(getWin, hooks = {}) {
   let server = null, starting = null, serverError = '';
   let agents = null, agentsAt = 0;
   const pending = new Map();   // request id -> { resolve, timer }
   callsUnderWay = () => pending.size;
+  const alsoRead = () => { try { return hooks.alsoRead?.() || []; } catch { return []; } };
   const running = new Map();   // run id -> runAgent's { stop }
   const early = new Map();     // run id -> { stopped }, for a stop before its program has started
   const runTokens = new Map(); // a run's own token -> its run id
@@ -238,8 +241,10 @@ function register(getWin, hooks = {}) {
     }
     if (request.kind === 'hello') {
       const where = hooks.workspaceDir?.() ? `\n\nChanging the app itself: its workspace is ${hooks.workspaceDir()}. Read CLAUDE.md (or AGENTS.md) there first.` : '';
-      if (!pageUp) return Promise.resolve({ instructions: `${brand.name}'s page isn't running right now. Use app_errors to see why and reload_app once the files are fixed.${where}` });
-      return toPage(request, ctx).then((r) => ({ ...r, instructions: `${r?.instructions || ''}${where}` }));
+      const others = run ? alsoRead() : [];
+      const more = others.length ? `\n\nOther apps' code, to read and never change, when the user asks about them or for something about them (extensions/*/extension.json in each says what its features do): ${others.map((o) => `${o.name}, ${o.dir}`).join('; ')}.` : '';
+      if (!pageUp) return Promise.resolve({ instructions: `${brand.name}'s page isn't running right now. Use app_errors to see why and reload_app once the files are fixed.${where}${more}` });
+      return toPage(request, ctx).then((r) => ({ ...r, instructions: `${r?.instructions || ''}${where}${more}` }));
     }
     if (request.kind === 'call') {
       if (request.name === 'reload_app' && hooks.reloadForAgent) {
@@ -275,7 +280,7 @@ function register(getWin, hooks = {}) {
     show({ type: 'tool', name: label, input: { ...(input?.path && { file_path: String(input.path) }), ...(input?.text && { pattern: String(input.text) }) } });
     try {
       const said = await files.run(name, input, {
-        dirs: [dir, hooks.appSource].filter((d) => d && fs.existsSync(d)),
+        dirs: [dir, hooks.appSource, ...alsoRead().map((o) => o.dir)].filter((d) => d && fs.existsSync(d)),
         allow: async (kind, args) => {
           const r = await approve({ tool_name: kind, input: args, tool_use_id: id }, ctx);
           if (r?.again === true) { again = r; return 'Paused.'; }
@@ -466,6 +471,46 @@ function register(getWin, hooks = {}) {
     return status();
   });
 
+  // ---------- other agent programs (other-agents.js) ----------
+
+  // What one of them runs to reach us: mcp-stdio.js with our own program as a plain Node.
+  const entry = () => ({ name: brand.mcp, command: process.execPath, args: [path.join(__dirname, 'mcp-stdio.js'), app.getPath('userData'), String(PORTS[0]), brand.name], env: { ELECTRON_RUN_AS_NODE: '1' } });
+  const GET = { claude: 'https://claude.com/claude-code', codex: 'https://developers.openai.com/codex' };
+  ipcMain.handle('backdoor:others', async (_e, fresh, few) => {
+    if (fresh) agentsAt = 0;
+    const s = await follow();
+    // few: the programs alone, for MCP, without asking anyone whether they are signed in.
+    if (few) return { on: s.on, programs: others.list(entry()), lines: others.lines(entry()) };
+    const found = await knownAgents();
+    const [local, one, two] = await Promise.all([others.localModels(), found.claude.found ? signedIn('claude', found.claude) : null, found.codex.found ? signedIn('codex', found.codex) : null]);
+    return { on: s.on, agents: found, signedIn: { claude: one, codex: two }, programs: others.list(entry()), local, lines: others.lines(entry()) };
+  });
+  ipcMain.handle('backdoor:connect-other', async (e, id, on) => {
+    if (e.sender !== liveWin()?.webContents) return { ok: false, error: 'Not this window.' };
+    const s = read();
+    if (on && !s.on) { write({ on: true, token: s.token || newToken() }); await follow(); }
+    return others.connect(id, entry(), { on, backups: path.join(app.getPath('userData'), 'agent-settings-backups') });
+  });
+  ipcMain.handle('backdoor:get-agent', (_e, id) => (Object.hasOwn(GET, id) ? shell.openExternal(GET[id]) : null));
+  // Never the token, only where it is kept.
+  ipcMain.handle('backdoor:outside-help', async (_e, problem) => {
+    const st = await status(), is = (a) => (a.found ? `${a.version || 'found'} at ${a.path}` : 'not found');
+    return [
+      `Please help me with the Agent Backdoor in ${brand.name} ${app.getVersion()}, a desktop app (Electron, plain JavaScript) on this computer. It is the panel that lets an agent work in the app.`,
+      problem && `What is wrong: ${problem.slice(0, 4000)}`,
+      '',
+      `The app's code: ${hooks.appSource || app.getAppPath()}`,
+      hooks.workspaceDir?.() && `My own changes to the app go here, never in its code: ${hooks.workspaceDir()} (read CLAUDE.md there first)`,
+      `Its settings: ${app.getPath('userData')} (backdoor.json holds a private token: never show it or send it anywhere)`,
+      `Local server: ${st.on ? st.url || `on, but not running: ${st.error || 'no reason given'}` : 'off'}`,
+      `Claude Code: ${is(st.agents.claude)}`,
+      `Codex: ${is(st.agents.codex)}`,
+      `To connect you yourself as an MCP server:\n${others.lines(entry())}`,
+      '',
+      'Find out why it doesn\'t work and put it right. Ask me before you change any other program\'s settings, and never ask me for a password or a key in the chat.',
+    ].filter((l) => l !== undefined && l !== null && l !== false).join('\n');
+  });
+
   // Signing in to Claude Code or Codex from the panel. One at a time; a page that asks
   // again (after a reload) waits for the one under way.
   let signing = null;
@@ -551,6 +596,7 @@ function register(getWin, hooks = {}) {
     const cwd = hooks.workspaceDir?.() || app.getPath('userData');
     const readDirs = [];
     try { if (hooks.appSource && fs.statSync(hooks.appSource).isDirectory()) readDirs.push(hooks.appSource); } catch { /* not there */ }
+    readDirs.push(...alsoRead().map((o) => o.dir));
     // The run's own token, good only while it lasts: the page then knows which
     // calls are this run's, and the user's token never leaves this process.
     const runToken = newToken();
@@ -625,7 +671,7 @@ function register(getWin, hooks = {}) {
         for (const a of order) if (await there[a]()) { pick = a; break; }
         if (stopped) return { error: { kind: 'stopped', message: 'Stopped.' } };
         if (!pick) return { error: { kind: 'missing', message: 'No agent is set up in Agent Backdoor to check it.' } };
-        const own = pick === agent, name = { claude: 'Claude Code', codex: 'Codex', api: 'Claude' }[pick];
+        const own = pick === agent, name = { claude: 'Claude Code', codex: 'Codex', api: (await claude.service()).name }[pick];
         const level = EFFORTS.has(effort) && effort !== 'low' ? effort : 'medium';
         if (pick === 'api') {
           run = claude.askOnce({ system, prompt, model: own ? model : undefined, effort: level });

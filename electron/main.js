@@ -1687,8 +1687,7 @@ app.commandLine.appendSwitch('js-flags', '--expose-gc');
 // Interface and accessibility settings, shared by every window (prefs.json).
 require('./prefs').register();
 require('./printinfo').register();
-// Speech to text and text to speech for voice calls (electron/voice.js,
-// electron/speak.js), for our window only.
+// Speech to text for dictation (electron/voice.js), for our window only.
 ipcMain.handle('load:measure', (e) => (win && e.sender === win.webContents ? require('./load').load(app) : null));
 require('./burn-ward').register(() => win, () => `app://${brand.id}/ext/burn-ward/ward.html`);
 // Where an agent's saves go (its save_file tool).
@@ -1705,11 +1704,10 @@ require('./sharing').register({
   installed: () => { modsSeen = ''; reloadPage(true); },
 });
 require('./voice').register((e) => !!win && e.sender === win.webContents);
-require('./speak').register((e) => !!win && e.sender === win.webContents);
 // The Agent Backdoor's past conversations (backdoor-chats/), for our page only.
 require('./chats').register((e) => !!win && e.sender === win.webContents);
 
-// The microphone, for voice calls with the agent (app/extensions/voice-calls):
+// The microphone, for dictation (app/extensions/voice-calls):
 // sound only, never the camera or the screen, and only for our own page.
 // Every other permission is answered as Electron does without a handler.
 const ourPage = (url) => { try { const u = new URL(url); return u.protocol === 'app:' && u.host === brand.id; } catch { return false; } };

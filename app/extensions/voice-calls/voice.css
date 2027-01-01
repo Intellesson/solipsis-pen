@@ -1,32 +1,12 @@
-/* The voice buttons in the Agent Backdoor's prompt box. The microphone
-   (dictation) is lit red while it listens, its ring swelling with the sound.
-   The phone (a call) is lit green while a call is on (the prompt box says what the call is doing),
-   a ring that swells with the sound it hears, a blink while it transcribes, a
-   slow pulse while it speaks, and the download's progress round it while the
-   speech model comes. The triangle in its corner, as on the toolbar's
-   buttons that hold more tools, says it has a menu (right-click, or click
-   the triangle): the voices and speeds, in the prompt box's menu style. */
-.voice-call { position: relative; display: flex; align-items: center; justify-content: center; gap: 4px; flex: none; min-width: 26px; height: 26px; padding: 0 5px; border: 0; border-radius: 6px; background: none; color: #ddd; font-size: calc(11rem / 12); white-space: nowrap; transition: background 0.1s, box-shadow 0.06s linear; }
-.voice-call:hover { background: #3d3d3d; }
-.voice-call svg { width: 15px; height: 15px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-.voice-call .voice-state:empty { display: none; }
-.voice-call.on { background: #2b8a57; color: #fff; box-shadow: 0 0 0 calc(var(--level, 0) * 5px) rgba(60, 190, 120, 0.4); }
-.voice-call.on:hover { background: #31995f; }
-.voice-call[data-state="transcribing"] svg { animation: voice-blink 0.8s ease-in-out infinite alternate; }
-.voice-call[data-state="speaking"] { animation: voice-speak 1.1s ease-in-out infinite; }
-.voice-call.downloading { background: conic-gradient(rgba(60, 190, 120, 0.55) calc(var(--progress, 0) * 1turn), #3a3a3a 0); }
-.voice-call[hidden] { display: none; }
-.voice-mute.on { background: #b8433a; color: #fff; }
-.voice-mute.on:hover { background: #c94c42; }
-.voice-dictate.on { background: #b8433a; box-shadow: 0 0 0 calc(var(--level, 0) * 5px) rgba(230, 90, 80, 0.4); }
+/* The microphone in the Agent Backdoor's prompt box: red while it listens, its
+   ring swelling with the sound, a blink while the words are worked out, and
+   the download's progress round it while the speech model comes. */
+.voice-dictate { position: relative; display: flex; align-items: center; justify-content: center; gap: 4px; flex: none; min-width: 26px; height: 26px; padding: 0 5px; border: 0; border-radius: 6px; background: none; color: #ddd; font-size: calc(11rem / 12); white-space: nowrap; transition: background 0.1s, box-shadow 0.06s linear; }
+.voice-dictate:hover { background: #3d3d3d; }
+.voice-dictate svg { width: 15px; height: 15px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.voice-dictate .voice-state:empty { display: none; }
+.voice-dictate.on { background: #b8433a; color: #fff; box-shadow: 0 0 0 calc(var(--level, 0) * 5px) rgba(230, 90, 80, 0.4); }
 .voice-dictate.on:hover { background: #c94c42; }
+.voice-dictate[data-state="transcribing"] svg { animation: voice-blink 0.8s ease-in-out infinite alternate; }
+.voice-dictate.downloading { background: conic-gradient(rgba(60, 190, 120, 0.55) calc(var(--progress, 0) * 1turn), #3a3a3a 0); }
 @keyframes voice-blink { from { opacity: 1; } to { opacity: 0.35; } }
-@keyframes voice-speak { 0%, 100% { box-shadow: 0 0 0 0 rgba(60, 190, 120, 0.45); } 50% { box-shadow: 0 0 0 4px rgba(60, 190, 120, 0.2); } }
-.voice-more { position: absolute; right: 0; bottom: 0; width: 11px; height: 11px; border-radius: 0 0 6px 0; }
-.voice-more::after { content: ""; position: absolute; right: 2px; bottom: 2px; border: 2.5px solid transparent; border-right-color: currentColor; border-bottom-color: currentColor; opacity: 0.75; }
-.voice-more:hover::after { opacity: 1; }
-.voice-menu { max-height: 70vh; overflow-y: auto; }
-.voice-menu button span small { margin-top: 1px; }
-/* What is being said in a call, as it is heard. */
-.voice-live { max-height: calc(72rem / 12); margin: 4px 8px 0; padding: 0 4px; overflow: hidden; color: #9fd8b8; font-size: calc(12rem / 12); line-height: 1.4; overflow-wrap: anywhere; }
-.voice-live[hidden] { display: none; }

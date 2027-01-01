@@ -717,12 +717,13 @@ body.claude-open #claude { display: flex; }
 .claude-head select { flex: none; width: auto; height: calc(20rem / 12); font-size: calc(11rem / 12); }
 #claude-spent { flex: 1; text-align: right; color: var(--muted); font-size: calc(11rem / 12); }
 #claude-new:disabled { opacity: 0.35; }
-#claude-setup, #claude-connect { padding: 10px; color: var(--muted); line-height: 1.45; }
-#claude-connect { flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: thin; user-select: text; }
-#claude-setup p, #claude-connect p { margin: 0 0 8px; }
+#claude-setup, #claude-connect, #claude-auto { padding: 10px; color: var(--muted); line-height: 1.45; }
+#claude-connect, #claude-auto { flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: thin; user-select: text; }
+#claude-setup p, #claude-connect p, #claude-auto p { margin: 0 0 8px; }
 #claude-setup code, #claude-connect code, .claude-text code { padding: 0 3px; border-radius: 2px; background: var(--bg-deep); color: #e6e6e6; font: 11px Consolas, monospace; }
 #claude-key { width: 100%; height: calc(24rem / 12); padding: 0 6px; border: 1px solid #151515; border-radius: 2px; background: var(--field); color: var(--text); font: inherit; user-select: text; }
-.claude-setup-buttons { display: flex; gap: 6px; margin: 8px 0; }
+.claude-setup-buttons button { white-space: nowrap; }
+.claude-setup-buttons { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
 .grow { flex: 1; }
 button.small.default, .claude-ask button.default, .claude-plan button.default { background: var(--accent); color: #fff; }
 #claude-chat { flex: 1; min-height: 0; display: flex; flex-direction: column; }
@@ -850,7 +851,8 @@ button.small.default, .claude-ask button.default, .claude-plan button.default { 
 .claude-seg button { height: calc(20rem / 12); padding: 0 calc(8rem / 12); border: 0; border-radius: 3px; background: none; color: var(--muted); font-size: calc(11rem / 12); white-space: nowrap; }
 .claude-seg button:hover { color: var(--text); }
 .claude-seg button.active { background: #464646; color: #fff; }
-.claude-seg.busy button:not(.active) { opacity: 0.4; pointer-events: none; }
+.claude-seg.busy button:not(.active, [data-view]) { opacity: 0.4; pointer-events: none; }
+#claude:has(.claude-seg.busy) .claude-found :is([data-act=use], [data-act=sign-in], [data-act=local]) { opacity: 0.4; pointer-events: none; }
 .claude-tool-head em { flex: none; padding: 0 5px; border-radius: 8px; background: #3d3d3d; color: #bbb; font-style: normal; font-size: calc(10rem / 12); }
 .claude-tool.own .claude-tool-head { color: var(--muted); }
 .claude-tool.own .claude-tool-head i { width: 6px; height: 6px; margin: 0 1px; border-radius: 1px; }
@@ -869,14 +871,19 @@ button.small.default, .claude-ask button.default, .claude-plan button.default { 
 .claude-switch input:checked + span::after { transform: translateX(16px); background: #fff; }
 .claude-switch input:focus-visible + span { outline: 1px solid var(--accent); outline-offset: 2px; }
 .claude-switch input:disabled + span { opacity: 0.4; }
-#claude-connect h4 { margin: 12px 0 6px; font-size: 1rem; font-weight: 600; color: #e2e2e2; }
+#claude-connect h4, #claude-auto h4 { margin: 12px 0 6px; font-size: 1rem; font-weight: 600; color: #e2e2e2; }
 .claude-field { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; }
 .claude-field code { user-select: all; }
 .claude-found { display: flex; align-items: baseline; gap: 6px; margin: 0 0 4px; }
 .claude-found i { flex: none; width: 7px; height: 7px; border-radius: 50%; background: #666; }
 .claude-found.yes i { background: #4caf6a; }
 .claude-found b { flex: none; font-weight: 600; color: #e2e2e2; }
-.claude-found span { min-width: 0; }
+.claude-found span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.claude-found button { flex: none; }
+.claude-way { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; }
+.claude-way span { flex: 0 0 calc(52rem / 12); }
+.claude-way select, .claude-way input { flex: 1; min-width: 0; }
+.claude-way[hidden], .claude-way [hidden] { display: none; }
 .claude-found small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #808080; font-size: calc(10rem / 12); }
 .claude-copy { position: relative; margin: 0 0 10px; }
 .claude-copy pre { margin: 0; padding: 6px 6px 26px; border-radius: 3px; background: var(--bg-deep); color: #e6e6e6; font: 11px/1.4 Consolas, monospace; white-space: pre-wrap; word-break: break-all; user-select: text; }

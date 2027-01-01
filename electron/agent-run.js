@@ -421,6 +421,8 @@ function runAgent(options, onEvent = () => {}) {
       const env = childEnv({ [TOKEN_VAR]: String(o.token || '') });
       // Claude Code's own limit on an MCP call; ours can wait on the user.
       if (!env.MCP_TOOL_TIMEOUT) env.MCP_TOOL_TIMEOUT = String(24 * 3600 * 1000);
+      // It also gives up a call that says nothing for five minutes: 0 is never.
+      if (!env.CLAUDE_CODE_MCP_TOOL_IDLE_TIMEOUT) env.CLAUDE_CODE_MCP_TOOL_IDLE_TIMEOUT = '0';
       if (program.recipe.electronNode) env.ELECTRON_RUN_AS_NODE = '1';
       const [command, list] = program.recipe.viaCmd ? cmdLine(program.recipe.command, args) : [program.recipe.command, [...program.recipe.args, ...args]];
       if (!command) return { session, cost, error: { kind: 'other', message: `${brand.name} can't start ${found.path} safely.` } };

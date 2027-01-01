@@ -9,8 +9,6 @@ const elementOf = (n) => (n?.nodeType === 1 ? n : n?.parentElement) || null;
 const readable = (el) => !!el && /^(text|all)$/.test(getComputedStyle(el).userSelect);
 const isField = (el) => !!el?.closest?.('input, textarea, select, [contenteditable]');
 
-let pressed = null;   // the text last pressed on, for Select All
-
 const highlighted = () => {
   const s = getSelection();
   return !!s && !s.isCollapsed && !!String(s).trim() && readable(elementOf(s.anchorNode));
@@ -26,7 +24,7 @@ function selectAll(holder) {
 // Does an Edit command on the page's text, if it is what the user is on.
 // Returns whether it was.
 export function onPageText(id) {
-  if (id === 'edit.select-all' && pressed?.isConnected) { selectAll(pressed); return true; }
+  if (id === 'edit.select-all') { const holder = highlighted() && elementOf(getSelection().anchorNode).closest(HOLDERS); if (holder) selectAll(holder); return !!holder; }
   if (id !== 'edit.copy' && id !== 'edit.cut') return false;
   if (!highlighted()) return false;
   document.execCommand('copy');
@@ -44,8 +42,8 @@ export function pageTextKey(e) {
 document.addEventListener('pointerdown', (e) => {
   const el = elementOf(e.target);
   if (el?.closest('.flyout.menu')) return;
-  pressed = readable(el) && !isField(el) ? el.closest(HOLDERS) : null;
-  if (!pressed && !el?.closest('#claude') && highlighted()) getSelection().removeAllRanges();
+  const on = readable(el) && !isField(el) && el.closest(HOLDERS);
+  if (!on && !el?.closest('#claude') && highlighted()) getSelection().removeAllRanges();
 }, true);
 
 document.addEventListener('contextmenu', (e) => {

@@ -36,6 +36,25 @@
     "/ext/maps/controls.js": "/ext/role-play/controls.js"
   },
   "removed": [
-    { "name": "export:/ext/bismuth-theme/crystals.js#motifs", "until": "gone", "note": "The Bismuth theme has no crystal drawings any more: draw your own." }
+    { "name": "export:/ext/bismuth-theme/crystals.js#motifs", "until": "gone", "note": "The Bismuth theme has no crystal drawings any more: draw your own." },
+    { "name": "export:/ext/voice-calls/menu.js#voiceMenu", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/speech.js#SPEEDS", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/speech.js#currentVoice", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/speech.js#debug", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/speech.js#defaultVoice", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/speech.js#getChoice", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/speech.js#isSpeaking", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/speech.js#sentences", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/speech.js#setChoice", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/speech.js#speak", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/speech.js#spoken", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/speech.js#stopSpeaking", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/speech.js#voices", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/speech.js#warm", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/vad.js#BargeIn", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/vad.js#Detector", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/words.js#defaultVoice", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/words.js#sentences", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." },
+    { "name": "export:/ext/voice-calls/words.js#spoken", "until": "gone", "note": "Voice calls are gone and nothing in the app reads aloud any more." }
   ]
 }

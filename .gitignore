@@ -9,7 +9,7 @@ native/build/
 *.log
 .DS_Store
 
-# Speech recognition for voice calls: whisper.cpp and its model (downloaded, not ours).
+# Speech recognition for dictation: whisper.cpp and its model (downloaded, not ours).
 native/whisper/
-# Speech for voice calls: Piper and its voices (downloaded, not ours).
+# Piper and its voices: no longer used, but may still be in the folder.
 native/piper/

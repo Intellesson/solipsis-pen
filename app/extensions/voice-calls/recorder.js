@@ -1,10 +1,10 @@
-// The microphone during a voice call: getUserMedia (sound only; the main
+// The microphone for dictation: getUserMedia (sound only; the main
 // process allows nothing else), through an audio worklet that makes it 16 kHz
 // mono in 20 ms frames (capture-worklet.js), or a ScriptProcessor on the page
 // where there is no worklet. Each frame goes to onFrame.
 //
 // feed(bytes) plays a sound file into the same place, mixed with the
-// microphone, and mute(true) silences the microphone: for trying calls
+// microphone, and mute(true) silences the microphone: for trying it
 // without speaking (from DevTools, through debug in index.js); muted starts
 // it so, before any sound is heard.
 
@@ -30,7 +30,7 @@ export async function openMic(onFrame, workletUrl, { muted = false } = {}) {
       node = new AudioWorkletNode(ctx, 'voice-capture', { numberOfInputs: 1, numberOfOutputs: 1, channelCount: 1, channelCountMode: 'explicit', processorOptions: { rate: RATE, frame: FRAME } });
       node.port.onmessage = (e) => onFrame(e.data);
     } catch (err) {
-      console.warn('Voice calls: no audio worklet, listening on the page instead:', err);
+      console.warn('Dictation: no audio worklet, listening on the page instead:', err);
       const down = new Downsampler(ctx.sampleRate, RATE, FRAME, onFrame);
       node = ctx.createScriptProcessor(2048, 1, 1);
       node.onaudioprocess = (e) => down.push([e.inputBuffer.getChannelData(0)]);

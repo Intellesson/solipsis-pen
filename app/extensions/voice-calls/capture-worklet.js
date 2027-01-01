@@ -1,4 +1,4 @@
-// The audio worklet that hears the microphone during a voice call: it makes
+// The audio worklet that hears the microphone for dictation: it makes
 // the sound 16 kHz mono in 20 ms frames and posts each to the page
 // (recorder.js). It writes nothing to its output, which only keeps it running.
 

@@ -19,12 +19,12 @@ What would need doing, deciding or checking before Solipsis runs on Linux. Start
 - Plan: ship UK and American dictionaries with the app and check against those. Outline Spellcheck uses the same ones, so it is one job for both.
 - Code: `electron/spell.js`, `spell` in `electron/preload.js`.
 
-### Voice calls and dictation
-**Known.** The programs that turn speech into text (whisper) and read replies aloud (Piper) are shipped as Windows programs only. The code already looks for Linux ones by name.
+### Dictation
+**Known.** The program that turns speech into text (whisper) is shipped as a Windows program only. The code already looks for Linux ones by name.
 
 - Words while still speaking come from `whisper-server`, beside `whisper-cli`: build and ship both. Without it the words come when the speech ends.
-- Plan: ship the Linux builds of both. The speech model and Jenny's voice are plain data; try the same files.
-- Code: `electron/voice.js`, `electron/speak.js`, `extraResources` in `electron-builder.config.js`.
+- Plan: ship the Linux build. The speech model is plain data; try the same file.
+- Code: `electron/voice.js`, `extraResources` in `electron-builder.config.js`.
 
 ## Would go wrong
 
@@ -69,6 +69,7 @@ What would need doing, deciding or checking before Solipsis runs on Linux. Start
 - **Alt-dragging:** some desktops use Alt-drag to move windows, which would take over Alt-drag to duplicate.
 - **Shortcuts:** some desktops keep Ctrl+Alt combinations for themselves.
 - **The Claude API key:** it is locked with the system's password store. Some Linux setups have none, so it may be refused or kept less safely.
+- **Other agent programs:** where each keeps its settings (`electron/other-agents.js`) has Linux places written down but never tried. From an AppImage the program's own path changes at every start, so what was connected would stop working.
 - **Agent Backdoor:** finding Claude Code and Codex when Solipsis is started from an icon, not a terminal.
 - **Starting at all:** some newer systems, Ubuntu included, block the browser engine's sandbox for apps not installed the usual way. Never answer this by turning the sandbox off.
 - **Copy and paste** of files from the file manager, and pictures from other programs.

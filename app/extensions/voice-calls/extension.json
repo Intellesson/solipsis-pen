@@ -1,18 +1,14 @@
 {
   "id": "voice-calls",
-  "name": "Voice Calls",
+  "name": "Dictation",
   "category": "Agents",
-  "version": "1.0.0",
-  "description": "Talk to the agent in the Agent Backdoor and hear its answers read aloud, all on this computer.",
+  "version": "2.0.0",
+  "description": "Speak instead of typing in the Agent Backdoor. Speech is turned into text on this computer.",
   "icon": "icon.svg",
   "features": [
     "The microphone in the Agent Backdoor's prompt box writes what you say into it as you speak",
-    "The phone beside it starts and ends a call",
-    "In a call, what you say becomes a prompt once you stop talking, turned into text on this computer",
-    "The agent's reply is read aloud, then it listens again",
-    "Talk over the reading to interrupt it; Esc or the phone stops it too",
-    "Right-click the phone for the voice and the speed",
-    "Prompts sent while the agent works wait their turn",
+    "Press it again to stop, then read it over and send it",
+    "Esc drops what was said",
     "Offers to download the speech model (148 MB) the first time"
   ],
   "author": "Intellesson Software",

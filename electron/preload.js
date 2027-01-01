@@ -191,7 +191,12 @@ contextBridge.exposeInMainWorld('bridge', {
     status: () => ipcRenderer.invoke('claude:status'),
     // Saves the key encrypted ('' removes it). Resolves the new status.
     setKey: (key) => ipcRenderer.invoke('claude:set-key', String(key)),
-    openConsole: () => ipcRenderer.invoke('claude:open-console'),
+    openConsole: (service) => ipcRenderer.invoke('claude:open-console', service),
+    // Which service answers (other-api.js). status has { service, name, model, services } too.
+    // { service, address, key, model } (key '' removes the saved one). Resolves the new status.
+    setService: (p) => ipcRenderer.invoke('claude:set-service', p),
+    // { service, address, key }: { models: [id] } or { error: { kind, message } }.
+    models: (p) => ipcRenderer.invoke('claude:models', p),
     // params: { model, effort, system, tools, messages }. Resolves { message }
     // or { error: { kind, message } }; stream events go to onEvent meanwhile.
     send: (id, params) => ipcRenderer.invoke('claude:send', String(id), params),
@@ -208,6 +213,14 @@ contextBridge.exposeInMainWorld('bridge', {
     status: () => ipcRenderer.invoke('backdoor:status'),
     // Turns the server on or off (a token is made the first time). Resolves the new status.
     setOn: (on) => ipcRenderer.invoke('backdoor:set-on', !!on),
+    // What is on this computer (other-agents.js): { on, agents, signedIn, programs: [{ id,
+    // name, connected }], local: [{ id, name, address, models }], lines }. fresh looks again; few is only on, programs and lines.
+    others: (fresh, few) => ipcRenderer.invoke('backdoor:others', !!fresh, !!few),
+    // Puts our tools in that program's settings, or takes them out. { ok } or { ok: false, error, lines }.
+    connectOther: (id, on) => ipcRenderer.invoke('backdoor:connect-other', String(id), !!on),
+    getAgent: (id) => ipcRenderer.invoke('backdoor:get-agent', String(id)),
+    // What an agent outside the app needs to know to put this right, as text.
+    outsideHelp: (problem) => ipcRenderer.invoke('backdoor:outside-help', String(problem || '')),
     // Replaces the token; the old one stops working at once. Resolves the new status.
     newToken: () => ipcRenderer.invoke('backdoor:new-token'),
     // Claude Code's or Codex's sign-in (id: 'claude' or 'codex'), by the program itself in the browser. signedIn resolves true,
@@ -263,18 +276,9 @@ contextBridge.exposeInMainWorld('bridge', {
     save: (id, chat) => ipcRenderer.invoke('chats:save', id == null ? null : String(id), chat),
     remove: (id) => ipcRenderer.invoke('chats:delete', String(id)),
   },
-  // Speech to text (electron/voice.js) and text to speech (electron/speak.js)
-  // for voice calls (app/extensions/voice-calls).
+  // Speech to text (electron/voice.js), for dictation
+  // (app/extensions/voice-calls).
   voice: {
-    // Resolves [{ id, name, engine: 'sapi' | 'piper', lang }].
-    voices: () => ipcRenderer.invoke('voice:voices'),
-    // { voice: an id from voices(), text, speed (0.5 to 3) }. Resolves
-    // { wav: bytes of a 16-bit WAV, rate: the playback rate } | { error } | { cancelled }.
-    speak: (req) => ipcRenderer.invoke('voice:speak', { voice: String(req?.voice || ''), text: String(req?.text || ''), speed: Number(req?.speed) || 1 }),
-    // { voice, speed }: gets that voice ready, so speaking starts quickly.
-    warm: (req) => ipcRenderer.invoke('voice:warm', { voice: String(req?.voice || ''), speed: Number(req?.speed) || 1 }),
-    // Drops every piece of speech asked for and not yet made.
-    hush: () => ipcRenderer.invoke('voice:hush'),
     // Resolves { whisper, model, size, downloading: { done, total } | null }.
     status: () => ipcRenderer.invoke('voice:status'),
     // wav: the bytes of a 16 kHz mono 16-bit WAV. Resolves { text } ('' when
